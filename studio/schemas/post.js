@@ -20,9 +20,14 @@ export default {
       type: 'string',
     },
     {
-      name: 'body',
-      title: 'Body',
+      name: 'content',
+      title: 'Content',
       type: 'portableText',
+    },
+    {
+      name: 'excerpt',
+      title: 'Excerpt',
+      type: 'string',
     },
     {
       name: 'publishedAt',
@@ -37,7 +42,7 @@ export default {
       required: 'true',
       fieldset: 'detail',
       options: {
-        source: 'name',
+        source: 'title',
         maxLength: 200,
         isUnique: isUniqueAcrossAllDocuments,
         slugify: (input) => input.toLowerCase().replace(/\s+/g, '-').slice(0, 200),
@@ -46,20 +51,20 @@ export default {
     {
       name: 'author',
       title: 'Author',
-      type: 'array',
+      type: 'reference',
+      to: {type: 'author'},
       fieldset: 'detail',
-      of: [{type: 'reference', to: {type: 'author'}}],
     },
     {
       name: 'categories',
       title: 'Categories',
-      type: 'array',
+      type: 'reference',
+      to: {type: 'category'},
       fieldset: 'detail',
-      of: [{type: 'reference', to: {type: 'category'}}],
     },
     {
       name: 'mainImage',
-      title: 'Main image',
+      title: 'Main Image',
       type: 'image',
       options: {
         hotspot: true,
