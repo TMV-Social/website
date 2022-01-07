@@ -83,12 +83,4 @@ export default {
       of: [{type: 'reference', to: {type: 'project'}}],
     },
   ],
-  preview: {
-    select: {
-      title: 'title',
-      publishedAt: 'publishedAt',
-      slug: 'slug',
-      media: 'mainImage',
-    },
-  },
 };
