@@ -1,0 +1,18 @@
+/* Future darkmode by default
+add this into sanity.json to use this style sheet
+
+ {
+   "implements": "part:@sanity/base/theme/variables/override-style",
+   "path": "./variableOverrides.css"
+ } */
+
+:root {
+  --body-bg: #333;
+  --text-color: #eee;
+  --brand-primary: #81a76d;
+  --brand-secondary: #95bf6f;
+  --component-bg: #555;
+  --component-border-color: #777;
+  --component-box-shadow: 0 1px 3px color(var(--black) a(50%));
+  --state-danger-color: #f8495f;
+}
