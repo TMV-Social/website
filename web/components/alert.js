@@ -1,11 +1,10 @@
-import Container from './container'
-import cn from 'classnames'
-import { EXAMPLE_PATH } from '../lib/constants'
+import Container from './container';
+import cn from 'classnames';
 
-export default function Alert({ preview }) {
+export default function Alert({preview}) {
   return (
     <div
-      className={cn('border-b', {
+      className={cn('dark:bg-black dark:text-white dark:border-gray-900 border-b', {
         'bg-accent-7 border-accent-7 text-white': preview,
         'bg-accent-1 border-accent-2': !preview,
       })}
@@ -25,12 +24,12 @@ export default function Alert({ preview }) {
             </>
           ) : (
             <>
-              The source code for this blog is{' '}
+              TMV Social is rebranding,{' '}
               <a
-                href={`https://github.com/vercel/next.js/tree/canary/examples/${EXAMPLE_PATH}`}
+                href={`https://github.com/vercel/next.js/tree/canary/examples/`}
                 className="underline hover:text-success duration-200 transition-colors"
               >
-                available on GitHub
+                read more here
               </a>
               .
             </>
@@ -38,5 +37,5 @@ export default function Alert({ preview }) {
         </div>
       </Container>
     </div>
-  )
+  );
 }

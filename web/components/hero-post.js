@@ -11,18 +11,18 @@ export default function HeroPost({title, mainImage, publishedAt, excerpt, author
       </div>
       <div className="md:grid md:grid-cols-2 md:col-gap-16 lg:col-gap-8 mb-20 md:mb-28">
         <div>
-          <h3 className="mb-4 text-4xl lg:text-6xl leading-tight">
-            <Link href={`/blog/${slug}`}>
+          <h3 className="dark:text-white mb-4 mr-4 text-4xl lg:text-6xl leading-tight font-semibold">
+            <Link href={`/${slug}`}>
               <a className="hover:underline">{title}</a>
             </Link>
           </h3>
-          <div className="mb-4 md:mb-0 text-lg">
+          <div className="dark:text-gray-400 mb-4 md:mb-0 text-md">
+            {/* <Avatar name={author?.name} image={author?.image} /> */}
             <Date dateString={publishedAt} />
           </div>
         </div>
         <div>
-          <p className="text-lg leading-relaxed mb-4">{excerpt}</p>
-          <Avatar name={author?.name} image={author?.image} />
+          <p className="dark:text-slate-500 text-lg leading-relaxed mb-4">{excerpt}</p>
         </div>
       </div>
     </section>

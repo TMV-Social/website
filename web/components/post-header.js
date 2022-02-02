@@ -17,7 +17,7 @@ export default function PostHeader({title, mainImage, publishedAt, author}) {
         <div className="block md:hidden mb-6">
           <Avatar name={author?.name} image={author?.image} />
         </div>
-        <div className="mb-6 text-lg">
+        <div className="dark:text-gray-400 mb-6 text-lg">
           <Date dateString={publishedAt} />
         </div>
       </div>
