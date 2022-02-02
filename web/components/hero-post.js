@@ -17,12 +17,11 @@ export default function HeroPost({title, mainImage, publishedAt, excerpt, author
             </Link>
           </h3>
           <div className="dark:text-gray-400 mb-4 md:mb-0 text-md">
-            {/* <Avatar name={author?.name} image={author?.image} /> */}
             <Date dateString={publishedAt} />
           </div>
         </div>
         <div>
-          <p className="dark:text-slate-500 text-lg leading-relaxed mb-4">{excerpt}</p>
+          <p className="dark:text-slate-200 text-lg leading-relaxed mb-4">{excerpt}</p>
         </div>
       </div>
     </section>
