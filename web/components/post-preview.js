@@ -17,7 +17,7 @@ export default function PostPreview({title, mainImage, publishedAt, excerpt, aut
       <div className="dark:text-gray-400 text-lg mb-4">
         <Date dateString={publishedAt} />
       </div>
-      <p className="dark:text-slate-500 text-lg leading-relaxed mb-4">{excerpt}</p>
+      <p className="dark:text-slate-200 text-lg leading-relaxed mb-4">{excerpt}</p>
     </div>
   );
 }
