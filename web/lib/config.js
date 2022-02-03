@@ -8,4 +8,4 @@ export const sanityConfig = {
   // data always (potentially slightly slower and a bit more expensive).
   apiVersion: '2021-03-25',
   // see https://www.sanity.io/docs/api-versioning for how versioning works
-}
+};

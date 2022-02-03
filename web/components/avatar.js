@@ -6,7 +6,7 @@ export default function Avatar({name, image}) {
     <div className="flex items-center">
       <div className="w-12 h-12 relative mr-4">
         <Image
-          src={urlForImage(image).height(96).width(96).fit('crop').url()}
+          src={urlForImage(image).height(48).width(48).fit('crop').url()}
           layout="fill"
           placeholder="blur"
           blurDataURL={urlForImage(image).height(10).width(10).url()}

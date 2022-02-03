@@ -1,9 +1,8 @@
-import Avatar from '../components/avatar';
 import Date from '../components/date';
 import CoverImage from './cover-image';
 import Link from 'next/link';
 
-export default function PostPreview({title, mainImage, publishedAt, excerpt, author, slug}) {
+export default function PostPreview({title, mainImage, publishedAt, excerpt, slug}) {
   return (
     <div>
       <div className="mb-5">
