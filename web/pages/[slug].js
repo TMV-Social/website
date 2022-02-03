@@ -83,6 +83,7 @@ export async function getStaticProps({params, preview = false}) {
         post,
         morePosts: overlayDrafts(morePosts),
       },
+      revalidate: 30,
     },
   };
 }
