@@ -1,10 +1,9 @@
-import markdownStyles from './markdown-styles.module.css';
-import BlockContent from '@sanity/block-content-to-react';
+import ProseableText from './portableText';
 
 export default function PostBody({content}) {
   return (
-    <div className="dark:text-slate-200 max-w-2xl mx-auto">
-      <BlockContent blocks={content} className={markdownStyles.markdown} />
+    <div className="max-w-2xl mx-auto">
+      <ProseableText blocks={content} />
     </div>
   );
 }

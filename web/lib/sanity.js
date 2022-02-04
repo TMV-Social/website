@@ -15,7 +15,9 @@ export const PortableText = createPortableTextComponent({
   ...sanityConfig,
   // Serializers passed to @sanity/block-content-to-react
   // (https://github.com/sanity-io/block-content-to-react)
-  serializers: {},
+  serializers: {
+    container: ({children}) => children,
+  },
 });
 
 export const usePreviewSubscription = createPreviewSubscriptionHook(sanityConfig);
