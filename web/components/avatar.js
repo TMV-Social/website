@@ -14,7 +14,6 @@ export default function Avatar({name, image}) {
           alt={name}
         />
       </div>
-      <div className="dark:text-gray-300">{name}</div>
     </div>
   );
 }

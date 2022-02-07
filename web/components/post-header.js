@@ -12,7 +12,7 @@ export default function PostHeader({title, mainImage, publishedAt, author}) {
       </div>
       <div className="max-w-2xl mx-auto pb-8">
         <div className="flex flex-wrap flex-row place-items-center">
-          <Avatar image={author?.image} />
+          <Avatar image={author?.image} name={author?.name} />
           <div className="dark:text-gray-300">{author?.name}</div>
           <div className="dark:text-gray-300 before:content-['・']">
             <Date dateString={publishedAt} />
