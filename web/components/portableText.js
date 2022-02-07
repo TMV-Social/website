@@ -40,7 +40,7 @@ export default function ProseableText({blocks = []}) {
     group[0]._type === 'block' ? (
       <div
         key={group[0]._key}
-        className="prose prose-img:rounded-md prose-a:text-blue-600 hover:prose-a:text-blue-500 md:prose-lg lg:prose-xl prose-slate dark:prose-invert"
+        className="prose prose-slate md:prose-lg lg:prose-xl dark:prose-invert prose-img:rounded-md prose-a:text-blue-600 hover:prose-a:text-blue-500"
       >
         <PortableText blocks={group} />
       </div>

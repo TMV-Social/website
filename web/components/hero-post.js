@@ -1,12 +1,11 @@
-import Avatar from '../components/avatar';
 import Date from '../components/date';
 import CoverImage from '../components/cover-image';
 import Link from 'next/link';
 
-export default function HeroPost({title, mainImage, publishedAt, excerpt, author, slug}) {
+export default function HeroPost({title, mainImage, publishedAt, excerpt, slug}) {
   return (
     <section>
-      <div className="mb-8 md:mb-16">
+      <div className="mb-8 md:mb-16 shadow-md">
         <CoverImage slug={slug} title={title} image={mainImage} />
       </div>
       <div className="md:grid md:grid-cols-2 md:col-gap-16 lg:col-gap-8 mb-20 md:mb-28">

@@ -7,18 +7,16 @@ export default function PostHeader({title, mainImage, publishedAt, author}) {
   return (
     <>
       <PostTitle>{title}</PostTitle>
-      <div className="hidden md:block md:mb-12">
-        <Avatar name={author?.name} image={author?.image} />
-      </div>
-      <div className="mb-8 md:mb-16 sm:mx-0">
+      <div className="mb-8 md:mb-16 sm:mx-0 shadow-md">
         <CoverImage title={title} image={mainImage} />
       </div>
-      <div className="max-w-2xl mx-auto">
-        <div className="block md:hidden mb-6">
-          <Avatar name={author?.name} image={author?.image} />
-        </div>
-        <div className="dark:text-gray-400 mb-6 text-lg">
-          <Date dateString={publishedAt} />
+      <div className="max-w-2xl mx-auto pb-8">
+        <div className="flex flex-wrap flex-row place-items-center">
+          <Avatar image={author?.image} />
+          <div className="dark:text-gray-400">{author?.name}</div>
+          <div className="dark:text-gray-400 before:content-['・']">
+            <Date dateString={publishedAt} />
+          </div>
         </div>
       </div>
     </>

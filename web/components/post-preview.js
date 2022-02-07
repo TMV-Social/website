@@ -1,22 +1,28 @@
 import Date from '../components/date';
 import CoverImage from './cover-image';
 import Link from 'next/link';
+import Avatar from '../components/avatar';
 
-export default function PostPreview({title, mainImage, publishedAt, excerpt, slug}) {
+export default function PostPreview({title, mainImage, publishedAt, slug, author}) {
   return (
-    <div>
-      <div className="mb-5">
-        <CoverImage slug={slug} title={title} image={mainImage} />
-      </div>
-      <h3 className="dark:text-white text-3xl mb-3 leading-snug font-semibold">
-        <Link href={`/${slug}`}>
-          <a className="hover:underline">{title}</a>
-        </Link>
-      </h3>
-      <div className="dark:text-gray-400 text-lg mb-4">
-        <Date dateString={publishedAt} />
-      </div>
-      <p className="dark:text-slate-200 text-lg leading-relaxed mb-4">{excerpt}</p>
-    </div>
+    <Link href={`/${slug}`}>
+      <a aria-label={title}>
+        <div className="dark:bg-gradient-to-tr from-black via-zinc-800 to-zinc-900 rounded-md pb-6 shadow hover:shadow-xl">
+          <div className="mb-3">
+            <CoverImage title={title} image={mainImage} />
+          </div>
+          <h3 className="dark:text-white text-3xl mx-4 mb-2 leading-tight font-semibold">
+            {title}
+          </h3>
+          <div className="flex flex-wrap flex-row place-items-center mx-4">
+            <Avatar image={author?.image} />
+            <div className="dark:text-gray-400">{author?.name}</div>
+            <div className="dark:text-gray-400 before:content-['・']">
+              <Date dateString={publishedAt} />
+            </div>
+          </div>
+        </div>
+      </a>
+    </Link>
   );
 }

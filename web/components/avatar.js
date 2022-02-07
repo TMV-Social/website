@@ -3,10 +3,10 @@ import {urlForImage} from '../lib/sanity';
 
 export default function Avatar({name, image}) {
   return (
-    <div className="flex items-center">
-      <div className="w-12 h-12 relative mr-4">
+    <div>
+      <div className="w-6 h-6 relative mr-2">
         <Image
-          src={urlForImage(image).height(48).width(48).fit('crop').url()}
+          src={urlForImage(image).height(24).width(24).fit('crop').url()}
           layout="fill"
           placeholder="blur"
           blurDataURL={urlForImage(image).height(10).width(10).url()}
@@ -14,7 +14,7 @@ export default function Avatar({name, image}) {
           alt={name}
         />
       </div>
-      <div className="dark:text-gray-300 text-xl font-bold">{name}</div>
+      <div className="dark:text-gray-300">{name}</div>
     </div>
   );
 }

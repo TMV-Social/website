@@ -13,7 +13,7 @@ export default function CoverImage({title, slug, image: source}) {
       height={480}
       alt={`Cover Image for ${title}`}
       src={urlForImage(source).width(1496).height(748).url()}
-      className={cn('rounded shadow-small', {
+      className={cn('rounded-t shadow-small', {
         'hover:shadow-medium transition-shadow duration-200': slug,
       })}
     />
