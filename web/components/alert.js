@@ -1,5 +1,6 @@
 import Container from './container';
 import cn from 'classnames';
+import Link from 'next/link';
 
 export default function Alert({preview}) {
   return (
@@ -14,23 +15,23 @@ export default function Alert({preview}) {
           {preview ? (
             <>
               This page is a preview.{' '}
-              <a
+              <Link
                 href="/api/exit-preview"
                 className="underline hover:text-cyan duration-200 transition-colors"
               >
                 Click here
-              </a>{' '}
+              </Link>{' '}
               to exit preview mode.
             </>
           ) : (
             <>
               TMV Social is rebranding,{' '}
-              <a
+              <Link
                 href={`https://github.com/vercel/next.js/tree/canary/examples/`}
                 className="underline hover:text-success duration-200 transition-colors"
               >
                 read more here
-              </a>
+              </Link>
               .
             </>
           )}

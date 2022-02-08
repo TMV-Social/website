@@ -7,11 +7,11 @@ export default function PostPreview({title, mainImage, publishedAt, slug, author
   return (
     <Link href={`/${slug}`}>
       <a aria-label={title}>
-        <div className="dark:bg-gradient-to-tr from-black via-zinc-800 to-zinc-900 rounded-md pb-6 shadow hover:shadow-xl">
+        <div className="dark:bg-gradient-to-r from-zinc-900 to-slate-900 rounded-md pb-6 dark:ring-2 dark:ring-white/10">
           <div className="mb-3">
             <CoverImage title={title} image={mainImage} />
           </div>
-          <h3 className="dark:text-white text-2xl mx-4 mb-2 leading-tight font-semibold">
+          <h3 className="dark:text-slate-50 text-2xl mx-4 mb-2 leading-tight font-medium">
             {title}
           </h3>
           <div className="flex flex-wrap flex-row place-items-center mx-4">
