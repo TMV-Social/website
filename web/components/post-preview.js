@@ -5,7 +5,7 @@ import Avatar from '../components/avatar';
 
 export default function PostPreview({title, mainImage, publishedAt, slug, author}) {
   return (
-    <Link href={`/${slug}`}>
+    <Link href={`/blog/${slug}`}>
       <a aria-label={title}>
         <div className="dark:bg-gradient-to-r from-zinc-900 to-slate-900 rounded-md pb-6 dark:ring-2 dark:ring-white/10">
           <div className="mb-3">

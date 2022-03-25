@@ -6,12 +6,12 @@ export default {
   fieldsets: [{name: 'footer', title: 'Footer'}],
   fields: [
     {
-      name: 'name',
-      title: 'Site Name',
+      name: 'title',
+      title: 'Site title',
       type: 'string',
     },
     {
-      name: 'domain',
+      name: 'url',
       title: 'Site Domain',
       type: 'url',
       description: 'The main site url. Used to create canonical url',
@@ -73,7 +73,7 @@ export default {
     },
     {
       name: 'footerText',
-      type: 'text',
+      type: 'simplePortableText',
       fieldset: 'footer',
     },
   ],

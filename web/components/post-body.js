@@ -1,4 +1,4 @@
-import ProseableText from './portableText';
+import ProseableText from './proseableText';
 
 export default function PostBody({content}) {
   return (

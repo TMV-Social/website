@@ -1,46 +1,55 @@
-import Head from 'next/head';
-import Container from '../components/container';
-import HeroPost from '../components/hero-post';
-import Intro from '../components/intro';
-import Layout from '../components/layout';
-import {indexQuery} from '../lib/queries';
-import {getClient, overlayDrafts} from '../lib/sanity.server';
-import dynamic from 'next/dynamic';
+import HeroSection from '../components/sections/HeroSection';
+import FeatureSection from '../components/sections/FeatureSection';
+import BlogLayout from '../components/blog-layout';
+import CTA from '../components/sections/CTA';
+import LogoCloud from '../components/sections/LogoCloud';
+import Testimony from '../components/sections/Testimonies';
+import TechCloud from '../components/sections/TechCloud';
+import {NextSeo} from 'next-seo';
 
-const MoreStories = dynamic(() => import('../components/more-stories'));
-
-export default function Index({allPosts, preview}) {
-  const heroPost = allPosts[0];
-  const morePosts = allPosts.slice(1);
+export default function Home() {
   return (
-    <>
-      <Layout preview={preview}>
-        <Head>
-          <title>Blog | TMV Social </title>
-        </Head>
-        <Container>
-          <Intro />
-          {heroPost && (
-            <HeroPost
-              title={heroPost.title}
-              mainImage={heroPost.mainImage}
-              publishedAt={heroPost.publishedAt}
-              author={heroPost.author}
-              slug={heroPost.slug}
-              excerpt={heroPost.excerpt}
-            />
-          )}
-          {morePosts.length > 0 && <MoreStories posts={morePosts} />}
-        </Container>
-      </Layout>
-    </>
+    <BlogLayout>
+      <NextSeo
+        title="New Homepage - TMV - Social"
+        description="This example uses more of the available config options."
+        canonical="https://www.canonical.ie/"
+        openGraph={{
+          url: 'https://www.url.ie/a',
+          title: 'Open Graph Title',
+          description: 'Open Graph Description',
+          images: [
+            {
+              url: 'https://www.example.ie/og-image-01.jpg',
+              width: 800,
+              height: 600,
+              alt: 'Og Image Alt',
+              type: 'image/jpeg',
+            },
+            {
+              url: 'https://www.example.ie/og-image-02.jpg',
+              width: 900,
+              height: 800,
+              alt: 'Og Image Alt Second',
+              type: 'image/jpeg',
+            },
+            {url: 'https://www.example.ie/og-image-03.jpg'},
+            {url: 'https://www.example.ie/og-image-04.jpg'},
+          ],
+          site_name: 'SiteName',
+        }}
+        twitter={{
+          handle: '@handle',
+          site: '@site',
+          cardType: 'summary_large_image',
+        }}
+      />
+      <HeroSection />
+      <FeatureSection />
+      <CTA />
+      <TechCloud />
+      <LogoCloud />
+      <Testimony />
+    </BlogLayout>
   );
-}
-
-export async function getStaticProps({preview = false}) {
-  const allPosts = overlayDrafts(await getClient(preview).fetch(indexQuery));
-  return {
-    props: {allPosts, preview},
-    revalidate: 30,
-  };
 }

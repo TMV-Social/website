@@ -1,9 +1,9 @@
 import Link from 'next/link';
 
-export default function Header() {
+export default function BlogHeader() {
   return (
     <h2 className="dark:text-white text-2xl md:text-4xl font-bold tracking-tight md:tracking-tighter leading-tight mb-20 mt-8">
-      <Link href="/">
+      <Link href="/blog">
         <a className="hover:underline">Blog</a>
       </Link>
       .

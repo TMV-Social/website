@@ -17,8 +17,8 @@ import embedHTML from './objects/embedHTML';
 import hero from './objects/hero';
 import cta from './objects/cta';
 import imageSection from './objects/imageSection';
-import mailchimp from './objects/mailchimp';
 import textSection from './objects/textSection';
+import guide from './guide';
 
 // Then we give our schema to the builder and provide the result to Sanity
 export default createSchema({
@@ -33,6 +33,7 @@ export default createSchema({
     post,
     project,
     page,
+    guide,
     //objects
     portableText,
     simplePortableText,
@@ -41,7 +42,6 @@ export default createSchema({
     hero,
     cta,
     imageSection,
-    mailchimp,
     textSection,
     //settings
     siteSettings,

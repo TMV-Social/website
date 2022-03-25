@@ -26,11 +26,10 @@ export default function Alert({preview}) {
           ) : (
             <>
               TMV Social is rebranding,{' '}
-              <Link
-                href={`https://github.com/vercel/next.js/tree/canary/examples/`}
-                className="underline hover:text-success duration-200 transition-colors"
-              >
-                read more here
+              <Link href={`https://github.com/vercel/next.js/tree/canary/examples/`}>
+                <a className="underline hover:text-success duration-200 transition-colors">
+                  read more here
+                </a>
               </Link>
               .
             </>

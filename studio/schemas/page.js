@@ -1,7 +1,10 @@
+import {MasterDetailIcon} from '@sanity/icons';
+
 export default {
   name: 'page',
-  title: 'Page',
   type: 'document',
+  title: 'Page',
+  icon: MasterDetailIcon,
   fieldsets: [
     {
       title: 'SEO & metadata',
@@ -11,26 +14,26 @@ export default {
   fields: [
     {
       name: 'title',
-      title: 'Title',
       type: 'string',
+      title: 'Title',
     },
     {
       name: 'content',
-      title: 'Page sections',
       type: 'array',
-      of: [{type: 'hero'}, {type: 'imageSection'}, {type: 'mailchimp'}, {type: 'textSection'}],
+      title: 'Page sections',
+      of: [{type: 'hero'}, {type: 'imageSection'}, {type: 'textSection'}],
     },
     {
       name: 'description',
-      title: 'Description',
       type: 'text',
+      title: 'Description',
       description: 'This description populates meta-tags on the webpage',
       fieldset: 'metadata',
     },
     {
       name: 'openGraphImage',
-      title: 'Open Graph Image',
       type: 'image',
+      title: 'Open Graph Image',
       description: 'Image for sharing previews on Facebook, Twitter etc.',
       fieldset: 'metadata',
     },

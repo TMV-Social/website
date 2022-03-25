@@ -6,7 +6,9 @@ export const deskStructure = [
     .child(S.document().schemaType('siteSettings').documentId('siteSettings')),
   ...S.documentTypeListItems().filter(
     (listItem) =>
-      !['project', 'siteSettings', 'post', 'category', 'author'].includes(listItem.getId())
+      !['project', 'siteSettings', 'post', 'category', 'author', 'guide'].includes(
+        listItem.getId()
+      )
   ),
   // Make a new list item
   S.listItem()
@@ -19,7 +21,7 @@ export const deskStructure = [
         .items([
           // Add the first list item
           S.listItem()
-            .title('Post')
+            .title('Posts')
             // This automatically gives it properties from the project type
             .schemaType('post')
             // When you open this list item, list out the documents
@@ -27,12 +29,19 @@ export const deskStructure = [
             .child(S.documentTypeList('post').title('Posts')),
           // Add a second list item
           S.listItem()
+            .title('Guides')
+            .schemaType('guide')
+            // When you open this list item, list out the documents
+            // of the type category"
+            .child(S.documentTypeList('guide').title('Guides')),
+          // 3rd Item
+          S.listItem()
             .title('Categories')
             .schemaType('category')
             // When you open this list item, list out the documents
             // of the type category"
             .child(S.documentTypeList('category').title('Categories')),
-          // 3rd Item
+          // 4th Item
           S.listItem()
             .title('Authors')
             .schemaType('author')
