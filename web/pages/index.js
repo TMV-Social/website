@@ -16,7 +16,7 @@ export default function Home() {
         canonical="https://www.canonical.ie/"
         openGraph={{
           url: 'https://www.url.ie/a',
-          title: 'Open Graph Title',
+          title: 'Open Graph Title ',
           description: 'Open Graph Description',
           images: [
             {
