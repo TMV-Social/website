@@ -1,5 +1,5 @@
 import Alert from './alert';
-import Footer from './Footer';
+import Footer from './footer';
 import Meta from './meta';
 
 export default function BlogLayout({preview, children}) {
