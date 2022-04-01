@@ -49,10 +49,6 @@
     {
       "implements": "part:@sanity/base/tool",
       "path": "./tools/board.js"
-    },
-    {
-      "implements": "part:@sanity/base/theme/variables/override-style",
-      "path": "variableOverrides.css"
     }
   ]
 }

@@ -22,12 +22,11 @@ export default function TechCloud() {
                 </Link>
               </div>
               <div className="mt-3 sm:mt-0 sm:ml-3">
-                <a
-                  href="#"
-                  className="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-indigo-100 hover:bg-indigo-200"
-                >
-                  Contact Us
-                </a>
+                <Link href="/contact">
+                  <a className="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-white hover:bg-indigo-200">
+                    Contact Us
+                  </a>
+                </Link>
               </div>
             </div>
           </div>

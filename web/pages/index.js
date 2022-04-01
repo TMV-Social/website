@@ -11,12 +11,12 @@ export default function Home() {
   return (
     <BlogLayout>
       <NextSeo
-        title="New Homepage - TMV - Social"
+        title="Using More of Config"
         description="This example uses more of the available config options."
         canonical="https://www.canonical.ie/"
         openGraph={{
           url: 'https://www.url.ie/a',
-          title: 'Open Graph Title ',
+          title: 'Open Graph Title',
           description: 'Open Graph Description',
           images: [
             {
