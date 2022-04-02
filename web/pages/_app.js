@@ -9,9 +9,9 @@ function MyApp({Component, pageProps}) {
         titleTemplate="%s - TMV"
         defaultTitle="Avneesh Agarwal"
         description="A full stack web developer, who loves to design and develop beautiful websites. I have been coding for over a year now. One of my hobbies is writing, I love to document my journey by writing blog posts and also teach others through them."
-        canonical="https://www.avneesh.tech/"
+        canonical="https://tmvsocial.com/"
         openGraph={{
-          url: 'https://www.avneesh.tech/',
+          url: 'https://tmvsocial.com/',
           title: 'Avneesh Agarwal',
           description:
             'A full stack web developer, who loves to design and develop beautiful websites. I have been coding for over a year now. One of my hobbies is writing, I love to document my journey by writing blog posts and also teach others through them.',
@@ -20,13 +20,13 @@ function MyApp({Component, pageProps}) {
               url: '/og-image.png',
               width: 800,
               height: 420,
-              alt: 'Avneesh Agarwal',
+              alt: 'TMV Social',
             },
           ],
         }}
         twitter={{
-          handle: '@avneesh0612',
-          site: '@avneesh0612',
+          handle: '@cody_tmv',
+          site: '@TMVSocial',
           cardType: 'summary_large_image',
         }}
       />
