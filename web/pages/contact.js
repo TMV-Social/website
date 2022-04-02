@@ -2,14 +2,15 @@ import BlogLayout from '../components/blog-layout';
 import {NextSeo} from 'next-seo';
 import Form from '../components/form';
 import Image from 'next/image';
+import {MailIcon, PhoneIcon} from '@heroicons/react/outline';
 
 export default function Contact() {
   return (
     <BlogLayout>
       <NextSeo
-        title="Contact - TMV - Social"
+        title="Contact"
         description="This example uses more of the available config options."
-        canonical="https://www.canonical.ie/"
+        canonical="https://tmvsocial.com/contact"
         openGraph={{
           url: 'https://www.url.ie/a',
           title: 'Open Graph Title ',
@@ -47,7 +48,9 @@ export default function Contact() {
               className="h-56 w-full object-cover lg:absolute lg:h-full"
               src="https://images.unsplash.com/photo-1556761175-4b46a572b786?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1567&q=80"
               alt=""
-              layout="fill"
+              layout="raw"
+              width={1567}
+              height={1175}
               priority
             />
           </div>
@@ -63,6 +66,70 @@ export default function Contact() {
               </p>
               <Form />
               <hr className="dark:border-zinc-700 border-accent-2 mt-16" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-indigo-700">
+        <div className="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-lg mx-auto md:max-w-none md:grid md:grid-cols-2 md:gap-8">
+            <div>
+              <h2 className="text-2xl font-extrabold sm:text-3xl text-white">Sales</h2>
+              <div className="mt-3">
+                <p className="text-lg text-gray-300">
+                  Nullam risus blandit ac aliquam justo ipsum. Quam mauris volutpat massa dictumst
+                  amet. Sapien tortor lacus arcu.
+                </p>
+              </div>
+              <div className="mt-9">
+                <div className="flex">
+                  <div className="flex-shrink-0">
+                    <PhoneIcon className="h-6 w-6 text-gray-300" aria-hidden="true" />
+                  </div>
+                  <div className="ml-3 text-base text-gray-300">
+                    <p>+1 (555) 123 4567</p>
+                    <p className="mt-1">Mon-Fri 8am to 6pm PST</p>
+                  </div>
+                </div>
+                <div className="mt-6 flex">
+                  <div className="flex-shrink-0">
+                    <MailIcon className="h-6 w-6 text-gray-300" aria-hidden="true" />
+                  </div>
+                  <div className="ml-3 text-base text-gray-300">
+                    <p>info@tmvsocial.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="mt-12 sm:mt-16 md:mt-0">
+              <h2 className="text-2xl font-extrabold text-white sm:text-3xl">
+                Technical Support
+              </h2>
+              <div className="mt-3">
+                <p className="text-lg text-gray-300">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni, repellat error
+                  corporis doloribus similique, voluptatibus numquam quam, quae officiis facilis.
+                </p>
+              </div>
+              <div className="mt-9">
+                <div className="flex">
+                  <div className="flex-shrink-0">
+                    <PhoneIcon className="h-6 w-6 text-gray-300" aria-hidden="true" />
+                  </div>
+                  <div className="ml-3 text-base text-gray-300">
+                    <p>+1 (555) 123 4567</p>
+                    <p className="mt-1">Mon-Fri 8am to 6pm PST</p>
+                  </div>
+                </div>
+                <div className="mt-6 flex">
+                  <div className="flex-shrink-0">
+                    <MailIcon className="h-6 w-6 text-gray-300" aria-hidden="true" />
+                  </div>
+                  <div className="ml-3 text-base text-gray-300">
+                    <p>support@tmvsocial.com</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>

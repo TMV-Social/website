@@ -11,4 +11,5 @@ module.exports = {
   images: {
     domains: ['cdn.sanity.io', 'tailwindui.com', 'images.unsplash.com'],
   },
+  experimental: {images: {layoutRaw: true}},
 };
