@@ -19,6 +19,9 @@ import cta from './objects/cta';
 import imageSection from './objects/imageSection';
 import textSection from './objects/textSection';
 import guide from './guide';
+import solution from './solution';
+import featureItem from './objects/featureItem';
+import featureSection from './objects/featureSection';
 
 // Then we give our schema to the builder and provide the result to Sanity
 export default createSchema({
@@ -34,6 +37,7 @@ export default createSchema({
     project,
     page,
     guide,
+    solution,
     //objects
     portableText,
     simplePortableText,
@@ -43,6 +47,8 @@ export default createSchema({
     cta,
     imageSection,
     textSection,
+    featureItem,
+    featureSection,
     //settings
     siteSettings,
     route,

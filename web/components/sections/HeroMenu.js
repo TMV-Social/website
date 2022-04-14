@@ -5,9 +5,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 const navigation = [
-  {name: 'Something', href: '#'},
+  {name: 'Solutions', href: '#'},
   {name: 'Features', href: '#'},
-  {name: 'Marketplace', href: '#'},
+  {name: 'Contact', href: '/contact'},
   {name: 'Blog', href: '/blog'},
 ];
 
@@ -21,7 +21,7 @@ export default function HeroMenu() {
         >
           <div className="flex items-center flex-grow flex-shrink-0 lg:flex-grow-0">
             <div className="flex items-center justify-between w-full md:w-auto">
-              <span className="sr-only">Workflow</span>
+              <span className="sr-only">TMV Social</span>
               <Link href="/">
                 <a>
                   <Image
@@ -51,7 +51,7 @@ export default function HeroMenu() {
               </Link>
             ))}
             <Link href="#">
-              <a className="font-medium text-indigo-600 hover:text-indigo-500 dark:text-violet-400 dark:hover:text-violet-500">
+              <a className="cursor-not-allowed font-medium text-indigo-600 hover:text-indigo-500 dark:text-violet-400 dark:hover:text-violet-500">
                 Log in
               </a>
             </Link>

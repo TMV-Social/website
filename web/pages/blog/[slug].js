@@ -12,6 +12,7 @@ import {postQuery, postSlugsQuery} from '../../lib/queries';
 import {urlForImage, usePreviewSubscription} from '../../lib/sanity';
 import {sanityClient, getClient, overlayDrafts} from '../../lib/sanity.server';
 import dynamic from 'next/dynamic';
+import {NextSeo, ArticleJsonLd} from 'next-seo';
 
 const MoreStories = dynamic(() => import('../../components/more-stories'));
 
@@ -42,6 +43,49 @@ export default function Post({data = {}, preview}) {
             <article>
               <Head>
                 <title>{post.title} | TMV Social</title>
+                <NextSeo
+                  title="Using More of Config"
+                  description="This example uses more of the available config options."
+                  canonical={post.title}
+                  openGraph={{
+                    url: 'https://www.url.ie/a',
+                    title: 'Open Graph Title',
+                    description: 'Open Graph Description',
+                    images: [
+                      {
+                        url: 'https://www.example.ie/og-image-01.jpg',
+                        width: 800,
+                        height: 600,
+                        alt: 'Og Image Alt',
+                        type: 'image/jpeg',
+                      },
+                      {
+                        url: 'https://www.example.ie/og-image-02.jpg',
+                        width: 900,
+                        height: 800,
+                        alt: 'Og Image Alt Second',
+                        type: 'image/jpeg',
+                      },
+                      {url: 'https://www.example.ie/og-image-03.jpg'},
+                      {url: 'https://www.example.ie/og-image-04.jpg'},
+                    ],
+                  }}
+                />
+                <ArticleJsonLd
+                  url="https://example.com/article"
+                  title="Article headline"
+                  images={[
+                    'https://example.com/photos/1x1/photo.jpg',
+                    'https://example.com/photos/4x3/photo.jpg',
+                    'https://example.com/photos/16x9/photo.jpg',
+                  ]}
+                  datePublished="2015-02-05T08:00:00+08:00"
+                  dateModified="2015-02-05T09:00:00+08:00"
+                  authorName={['Jane Blogs', 'Mary Stone']}
+                  publisherName="Gary Meehan"
+                  publisherLogo="https://www.example.com/photos/logo.jpg"
+                  description="This is a mighty good description of this article."
+                />
                 {post.mainImage && (
                   <meta
                     key="ogImage"

@@ -44,8 +44,10 @@ export default function Testimony() {
                   />
                 </div>
                 <div className="ml-4">
-                  <div className="text-base font-medium text-white">Judith Black</div>
-                  <div className="text-base font-medium text-indigo-200">CEO, Tuple</div>
+                  <div className="text-base font-medium text-white">Mariah Brunz</div>
+                  <div className="text-base font-medium text-indigo-200">
+                    CEO, Farm Fresh Content
+                  </div>
                 </div>
               </div>
             </footer>

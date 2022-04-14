@@ -25,13 +25,13 @@ export default function Alert({preview}) {
             </>
           ) : (
             <>
-              TMV Social is rebranding,{' '}
-              <Link href={`https://github.com/vercel/next.js/tree/canary/examples/`}>
+              TMV is currently rebranding, thus some links will not yet work.{' '}
+              {/* <Link href={`https://github.com/vercel/next.js/tree/canary/examples/`}>
                 <a className="underline hover:text-success duration-200 transition-colors">
                   read more here
                 </a>
               </Link>
-              .
+              . */}
             </>
           )}
         </div>

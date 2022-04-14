@@ -14,7 +14,7 @@ export default {
   ],
   fields: [
     {
-      title: 'Title',
+      title: 'Link Title',
       name: 'title',
       type: 'string',
     },
