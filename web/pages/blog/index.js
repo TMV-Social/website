@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import Container from '../../components/container';
 import HeroPost from '../../components/hero-post';
 import Intro from '../../components/intro';
@@ -6,6 +5,7 @@ import BlogLayout from '../../components/blog-layout';
 import {indexQuery} from '../../lib/queries';
 import {getClient, overlayDrafts} from '../../lib/sanity.server';
 import dynamic from 'next/dynamic';
+import {NextSeo, ArticleJsonLd} from 'next-seo';
 
 const MoreStories = dynamic(() => import('../../components/more-stories'));
 
@@ -14,10 +14,35 @@ export default function Index({allPosts, preview}) {
   const morePosts = allPosts.slice(1);
   return (
     <>
+      <NextSeo
+        title="Blog"
+        description="TMV's Blog on MarTech, development and culture."
+        canonical="https://tmvsocial.com/blog"
+        openGraph={{
+          url: 'https://tmvsocial.com/blog',
+          title: 'Blog',
+          description: "TMV's Blog on MarTech, development and culture.",
+          images: [
+            {
+              url: '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
+              width: 1200,
+              height: 800,
+              alt: 'image of a person infront of a whiteboard',
+              type: 'image/jpg',
+            },
+          ],
+        }}
+      />
+      <ArticleJsonLd
+        type="Blog"
+        url="https://tmvsocial.com/blog"
+        title="Blog"
+        images={['/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg']}
+        authorName="Cody W Tucker"
+        description="TMV's Blog on MarTech, development and culture."
+        datePublished={heroPost.publishedAt}
+      />
       <BlogLayout preview={preview}>
-        <Head>
-          <title>Blog | TMV Social </title>
-        </Head>
         <Container>
           <Intro />
           {heroPost && (

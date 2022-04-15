@@ -38,7 +38,7 @@ export default function Contact() {
               url: '/images/headway-5QgIuuBxKwM-unsplash.jpg',
               width: 1200,
               height: 800,
-              alt: 'image of a man gesturing infront of computer',
+              alt: 'image of a person gesturing infront of computer',
               type: 'image/jpg',
             },
             {url: '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg'},
@@ -53,6 +53,7 @@ export default function Contact() {
         description="MarTech and Full Stack Web Developers"
         url="https://tmvsocial.com/contact"
         telephone="+13082242800"
+        priceRange="$$$$$"
         address={{
           streetAddress: '5400 Coal Chute Rd',
           addressLocality: 'Kearney',

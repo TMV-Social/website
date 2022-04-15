@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import {useRouter} from 'next/router';
 import ErrorPage from 'next/error';
 import Container from '../../components/container';
@@ -27,91 +26,68 @@ export default function Post({data = {}, preview}) {
     initialData: data,
     enabled: preview && slug,
   });
-
   if (!router.isFallback && !slug) {
     return <ErrorPage statusCode={404} />;
   }
-
   return (
-    <BlogLayout preview={preview}>
-      <Container>
-        <BlogHeader />
-        {router.isFallback ? (
-          <PostTitle>Loading…</PostTitle>
-        ) : (
-          <>
-            <article>
-              <Head>
-                <title>{post.title} | TMV Social</title>
-                <NextSeo
-                  title="Using More of Config"
-                  description="This example uses more of the available config options."
-                  canonical={post.title}
-                  openGraph={{
-                    url: 'https://www.url.ie/a',
-                    title: 'Open Graph Title',
-                    description: 'Open Graph Description',
-                    images: [
-                      {
-                        url: 'https://www.example.ie/og-image-01.jpg',
-                        width: 800,
-                        height: 600,
-                        alt: 'Og Image Alt',
-                        type: 'image/jpeg',
-                      },
-                      {
-                        url: 'https://www.example.ie/og-image-02.jpg',
-                        width: 900,
-                        height: 800,
-                        alt: 'Og Image Alt Second',
-                        type: 'image/jpeg',
-                      },
-                      {url: 'https://www.example.ie/og-image-03.jpg'},
-                      {url: 'https://www.example.ie/og-image-04.jpg'},
-                    ],
-                  }}
+    <>
+      <NextSeo
+        title={post.title}
+        description={post.excerpt}
+        canonical={`https://tmvsocial.com/blog/${post.slug}`}
+        openGraph={{
+          title: `${post.title}`,
+          description: `${post.excerpt}`,
+          url: `https://tmvsocial.com/blog/${post.slug}`,
+          type: 'article',
+          article: {
+            publishedTime: `${post.publishedAt}`,
+            modifiedTime: `${post.publishedAt}`,
+          },
+          images: [
+            {
+              url: `${urlForImage(post.mainImage).width(1200).height(627).fit('crop').url()}`,
+              width: 1200,
+              height: 627,
+              alt: `Photo of ${post.title}`,
+              type: 'image/webp',
+            },
+          ],
+        }}
+      />
+      <ArticleJsonLd
+        url={`https://tmvsocial.com/blog/${post.slug}`}
+        title={post.title}
+        images={[`${urlForImage(post.mainImage).width(1200).height(627).fit('crop').url()}`]}
+        datePublished={post.publishedAt}
+        dateModified={post.publishedAt}
+        authorName={post.author}
+        publisherName="TMV Social"
+        description={post.excerpt}
+      />
+      <BlogLayout preview={preview}>
+        <Container>
+          <BlogHeader />
+          {router.isFallback ? (
+            <PostTitle>Loading…</PostTitle>
+          ) : (
+            <>
+              <article>
+                <PostHeader
+                  title={post.title}
+                  mainImage={post.mainImage}
+                  publishedAt={post.publishedAt}
+                  author={post.author}
                 />
-                <ArticleJsonLd
-                  url="https://example.com/article"
-                  title="Article headline"
-                  images={[
-                    'https://example.com/photos/1x1/photo.jpg',
-                    'https://example.com/photos/4x3/photo.jpg',
-                    'https://example.com/photos/16x9/photo.jpg',
-                  ]}
-                  datePublished="2015-02-05T08:00:00+08:00"
-                  dateModified="2015-02-05T09:00:00+08:00"
-                  authorName={['Jane Blogs', 'Mary Stone']}
-                  publisherName="Gary Meehan"
-                  publisherLogo="https://www.example.com/photos/logo.jpg"
-                  description="This is a mighty good description of this article."
-                />
-                {post.mainImage && (
-                  <meta
-                    key="ogImage"
-                    property="og:image"
-                    content={urlForImage(post.mainImage)
-                      .width(1200)
-                      .height(627)
-                      .fit('crop')
-                      .url()}
-                  />
-                )}
-              </Head>
-              <PostHeader
-                title={post.title}
-                mainImage={post.mainImage}
-                publishedAt={post.publishedAt}
-                author={post.author}
-              />
-              <PostBody content={post.content} />
-            </article>
-            <SectionSeparator />
-            {morePosts.length > 0 && <MoreStories posts={morePosts} />}
-          </>
-        )}
-      </Container>
-    </BlogLayout>
+                <PostBody content={post.content} />
+              </article>
+              <SectionSeparator />
+              {morePosts.length > 0 && <MoreStories posts={morePosts} />}
+            </>
+          )}
+        </Container>
+      </BlogLayout>
+    </>
   );
 }
 
