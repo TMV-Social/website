@@ -30,64 +30,68 @@ export default function Post({data = {}, preview}) {
     return <ErrorPage statusCode={404} />;
   }
   return (
-    <>
-      <NextSeo
-        title={post.title}
-        description={post.excerpt}
-        canonical={`https://tmvsocial.com/blog/${post.slug}`}
-        openGraph={{
-          title: `${post.title}`,
-          description: `${post.excerpt}`,
-          url: `https://tmvsocial.com/blog/${post.slug}`,
-          type: 'article',
-          article: {
-            publishedTime: `${post.publishedAt}`,
-            modifiedTime: `${post.publishedAt}`,
-          },
-          images: [
-            {
-              url: `${urlForImage(post.mainImage).width(1200).height(627).fit('crop').url()}`,
-              width: 1200,
-              height: 627,
-              alt: `Photo of ${post.title}`,
-              type: 'image/webp',
-            },
-          ],
-        }}
-      />
-      <ArticleJsonLd
-        url={`https://tmvsocial.com/blog/${post.slug}`}
-        title={post.title}
-        images={[`${urlForImage(post.mainImage).width(1200).height(627).fit('crop').url()}`]}
-        datePublished={post.publishedAt}
-        dateModified={post.publishedAt}
-        authorName={post.author}
-        publisherName="TMV Social"
-        description={post.excerpt}
-      />
-      <BlogLayout preview={preview}>
-        <Container>
-          <BlogHeader />
-          {router.isFallback ? (
-            <PostTitle>Loading…</PostTitle>
-          ) : (
-            <>
-              <article>
-                <PostHeader
-                  title={post.title}
-                  mainImage={post.mainImage}
-                  publishedAt={post.publishedAt}
-                  author={post.author}
-                />
-                <PostBody content={post.content} />
-              </article>
-              <SectionSeparator />
-              {morePosts.length > 0 && <MoreStories posts={morePosts} />}
-            </>
-          )}
-        </Container>
-      </BlogLayout>
-    </>
+    <BlogLayout preview={preview}>
+      <Container>
+        <BlogHeader />
+        {router.isFallback ? (
+          <PostTitle>Loading…</PostTitle>
+        ) : (
+          <>
+            <article>
+              <PostHeader
+                title={post.title}
+                mainImage={post.mainImage}
+                publishedAt={post.publishedAt}
+                author={post.author}
+              />
+              <PostBody content={post.content} />
+              <NextSeo
+                title={post.title}
+                description={post.excerpt}
+                canonical={`https://tmvsocial.com/blog/${post.slug}`}
+                openGraph={{
+                  title: `${post.title}`,
+                  description: `${post.excerpt}`,
+                  url: `https://tmvsocial.com/blog/${post.slug}`,
+                  type: 'article',
+                  article: {
+                    publishedTime: `${post.publishedAt}`,
+                    modifiedTime: `${post.publishedAt}`,
+                  },
+                  images: [
+                    {
+                      url: `${urlForImage(post.mainImage)
+                        .width(1200)
+                        .height(627)
+                        .fit('crop')
+                        .url()}`,
+                      width: 1200,
+                      height: 627,
+                      alt: `Photo of ${post.title}`,
+                      type: 'image/webp',
+                    },
+                  ],
+                }}
+              />
+              <ArticleJsonLd
+                url={`https://tmvsocial.com/blog/${post.slug}`}
+                title={post.title}
+                images={[
+                  `${urlForImage(post.mainImage).width(1200).height(627).fit('crop').url()}`,
+                ]}
+                datePublished={post.publishedAt}
+                dateModified={post.publishedAt}
+                authorName={post.author}
+                publisherName="TMV Social"
+                description={post.excerpt}
+              />
+            </article>
+            <SectionSeparator />
+            {morePosts.length > 0 && <MoreStories posts={morePosts} />}
+          </>
+        )}
+      </Container>
+    </BlogLayout>
   );
 }
 
