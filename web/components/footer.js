@@ -192,8 +192,10 @@ export default function Footer() {
               <Link key={item.name} href={item.href}>
                 <a className="text-gray-400 hover:text-gray-300">
                   <ul>
-                    <span className="sr-only">{item.name}</span>
-                    <item.icon className="h-6 w-6" aria-hidden="true" />
+                    <li>
+                      <span className="sr-only">{item.name}</span>
+                      <item.icon className="h-6 w-6" aria-hidden="true" />
+                    </li>
                   </ul>
                 </a>
               </Link>
