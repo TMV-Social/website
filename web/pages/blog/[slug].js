@@ -5,7 +5,7 @@ import PostBody from '../../components/post-body';
 import BlogHeader from '../../components/blog-header';
 import PostHeader from '../../components/post-header';
 import SectionSeparator from '../../components/section-separator';
-import BlogLayout from '../../components/blog-layout';
+import Layout from '../../components/layout';
 import PostTitle from '../../components/post-title';
 import {postQuery, postSlugsQuery} from '../../lib/queries';
 import {urlForImage, usePreviewSubscription} from '../../lib/sanity';
@@ -30,7 +30,7 @@ export default function Post({data = {}, preview}) {
     return <ErrorPage statusCode={404} />;
   }
   return (
-    <BlogLayout preview={preview}>
+    <Layout preview={preview}>
       <Container>
         <BlogHeader />
         {router.isFallback ? (
@@ -91,7 +91,7 @@ export default function Post({data = {}, preview}) {
           </>
         )}
       </Container>
-    </BlogLayout>
+    </Layout>
   );
 }
 

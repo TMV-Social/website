@@ -61,6 +61,8 @@ export default function HeroSection() {
           width={748}
           height={590}
           priority
+          placeholder="blur"
+          blurDataURL="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=10&q=80"
         />
       </div>
     </div>

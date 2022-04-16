@@ -36,11 +36,13 @@ export default function Testimony() {
                 <div className="flex-shrink-0 inline-flex rounded-full border-2 border-white">
                   <Image
                     className="h-12 w-12 rounded-full"
-                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
-                    alt=""
+                    src="/images/Mariah-Brunz2.jpg"
+                    alt="image of Mariah Brunz"
                     layout="intrinsic"
                     width={48}
                     height={48}
+                    blurDataURL
+                    placeholder="blur"
                   />
                 </div>
                 <div className="ml-4">
@@ -84,16 +86,18 @@ export default function Testimony() {
                 <div className="flex-shrink-0 inline-flex rounded-full border-2 border-white">
                   <Image
                     className="h-12 w-12 rounded-full"
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
-                    alt=""
+                    src="/images/Victor-Jenkins.jpg"
+                    alt="image of Victor Jenkins"
                     layout="intrinsic"
                     width={48}
                     height={48}
+                    placeholder="blur"
+                    blurDataURL
                   />
                 </div>
                 <div className="ml-4">
-                  <div className="text-base font-medium text-white">Joseph Rodriguez</div>
-                  <div className="text-base font-medium text-indigo-200">CEO, Workcation</div>
+                  <div className="text-base font-medium text-white">Victor Jenkins</div>
+                  <div className="text-base font-medium text-indigo-200">CEO, View Attitudes</div>
                 </div>
               </div>
             </footer>

@@ -1,4 +1,4 @@
-import BlogLayout from '../components/blog-layout';
+import Layout from '../components/layout';
 import {NextSeo, LocalBusinessJsonLd} from 'next-seo';
 import Form from '../components/form';
 import Image from 'next/image';
@@ -128,7 +128,7 @@ export default function Contact() {
           },
         ]}
       />
-      <BlogLayout>
+      <Layout>
         <div className="dark:bg-zinc-900 relative">
           <div className="lg:absolute lg:inset-0">
             <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
@@ -140,6 +140,8 @@ export default function Contact() {
                 width={1567}
                 height={1175}
                 priority
+                placeholder="blur"
+                blurDataURL="https://images.unsplash.com/photo-1556761175-4b46a572b786?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=10&q=80"
               />
             </div>
           </div>
@@ -212,7 +214,7 @@ export default function Contact() {
           </div>
         </div>
         <Testimony />
-      </BlogLayout>
+      </Layout>
     </>
   );
 }

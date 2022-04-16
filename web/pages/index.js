@@ -1,6 +1,6 @@
 import HeroSection from '../components/sections/HeroSection';
 import FeatureSection from '../components/sections/FeatureSection';
-import BlogLayout from '../components/blog-layout';
+import Layout from '../components/layout';
 import CTA from '../components/sections/CTA';
 import LogoCloud from '../components/sections/LogoCloud';
 import Testimony from '../components/sections/Testimonies';
@@ -9,7 +9,7 @@ import {NextSeo, LocalBusinessJsonLd} from 'next-seo';
 
 export default function Home() {
   return (
-    <BlogLayout>
+    <Layout>
       <NextSeo
         title="" //intentionally blank as work-around to not use titleTemplate in app.js. edit defaultTitle in app.js.
         description="TMV Social empowers marketing teams by developing marketing tech for medium to large businesses. Connected marketing leads to a better customer experience."
@@ -118,6 +118,6 @@ export default function Home() {
       <TechCloud />
       <LogoCloud />
       <Testimony />
-    </BlogLayout>
+    </Layout>
   );
 }

@@ -1,7 +1,7 @@
 import Container from '../../components/container';
 import HeroPost from '../../components/hero-post';
 import Intro from '../../components/intro';
-import BlogLayout from '../../components/blog-layout';
+import Layout from '../../components/layout';
 import {indexQuery} from '../../lib/queries';
 import {getClient, overlayDrafts} from '../../lib/sanity.server';
 import dynamic from 'next/dynamic';
@@ -42,7 +42,7 @@ export default function Index({allPosts, preview}) {
         description="TMV's Blog on MarTech, development and culture."
         datePublished={heroPost.publishedAt}
       />
-      <BlogLayout preview={preview}>
+      <Layout preview={preview}>
         <Container>
           <Intro />
           {heroPost && (
@@ -57,7 +57,7 @@ export default function Index({allPosts, preview}) {
           )}
           {morePosts.length > 0 && <MoreStories posts={morePosts} />}
         </Container>
-      </BlogLayout>
+      </Layout>
     </>
   );
 }

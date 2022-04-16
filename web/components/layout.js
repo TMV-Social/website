@@ -1,8 +1,15 @@
 import Alert from './alert';
 import Footer from './footer';
 import Meta from './meta';
+import React from 'react';
+import Router from 'next/router';
 
-export default function BlogLayout({preview, children}) {
+// Track client-side page views with Segment
+Router.events.on('routeChangeComplete', (url) => {
+  window.analytics.page(url);
+});
+
+export default function Layout({preview, children}) {
   return (
     <>
       <Meta />
