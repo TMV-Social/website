@@ -19,7 +19,6 @@ function renderSnippet() {
 
   return snippet.min(opts);
 }
-
 function MyApp({Component, pageProps}) {
   return (
     <>
@@ -45,6 +44,15 @@ function MyApp({Component, pageProps}) {
         }}
       />
       <Script id="segment-script" dangerouslySetInnerHTML={{__html: renderSnippet()}} />
+      <Script id="ortto" strategy="afterInteractive">{`window.ap3c = window.ap3c || {};
+    var ap3c = window.ap3c;
+    ap3c.cmd = ap3c.cmd || [];
+    ap3c.cmd.push(function() {
+        ap3c.init('YjTuM3lMGWIfgJdfdG12c29jaWFs', 'https://capture-api.autopilotapp.com/');
+        ap3c.track({v: 0});
+    });
+    var s, t; s = document.createElement('script'); s.type = 'text/javascript'; s.src = "https://cdn3l.ink/app.js";
+    t = document.getElementsByTagName('script')[0]; t.parentNode.insertBefore(s, t);`}</Script>
       <Component {...pageProps} />
     </>
   );
