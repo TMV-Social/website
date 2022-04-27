@@ -56,7 +56,10 @@ function Form() {
       className="mt-9 grid grid-cols-1 gap-y-6 sm:grid-cols-2 sm:gap-x-8"
     >
       <div>
-        <label htmlFor="firstName" className="block font-medium dark:text-gray-400 text-gray-700">
+        <label
+          htmlFor="firstName"
+          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+        >
           First name
         </label>
         <div className="mt-3">
@@ -73,7 +76,10 @@ function Form() {
         </div>
       </div>
       <div>
-        <label htmlFor="lastName" className="block font-medium dark:text-gray-400 text-gray-700">
+        <label
+          htmlFor="lastName"
+          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+        >
           Last name
         </label>
         <div className="mt-3">
@@ -90,7 +96,10 @@ function Form() {
         </div>
       </div>
       <div className="sm:col-span-2">
-        <label htmlFor="email" className="block font-medium dark:text-gray-400 text-gray-700">
+        <label
+          htmlFor="email"
+          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+        >
           Email
         </label>
         <div className="mt-3">
@@ -107,7 +116,10 @@ function Form() {
         </div>
       </div>
       <div className="sm:col-span-2">
-        <label htmlFor="company" className="block font-medium dark:text-gray-400 text-gray-700">
+        <label
+          htmlFor="company"
+          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+        >
           Company
         </label>
         <div className="mt-3">
@@ -125,7 +137,10 @@ function Form() {
       </div>
       <div className="sm:col-span-2">
         <div className="flex justify-between">
-          <label htmlFor="phone" className="block font-medium dark:text-gray-400 text-gray-700">
+          <label
+            htmlFor="phone"
+            className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          >
             Phone
           </label>
         </div>
@@ -145,12 +160,12 @@ function Form() {
       </div>
       <div className="sm:col-span-2">
         <div className="flex justify-between">
-          <label htmlFor="message" className="block font-medium dark:text-gray-400 text-gray-700">
-            How can we help you?
+          <label
+            htmlFor="message"
+            className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          >
+            How can we help?
           </label>
-          <span id="message-description" className="text-gray-400">
-            Max. 500 characters
-          </span>
         </div>
         <div className="mt-3">
           <textarea
@@ -166,7 +181,7 @@ function Form() {
         </div>
       </div>
       <fieldset className="sm:col-span-2">
-        <legend className="block font-medium dark:text-gray-400 text-gray-700">
+        <legend className="block text-lg font-medium dark:text-gray-400 text-gray-700">
           Expected budget
         </legend>
         <div className="mt-4 grid grid-cols-1 gap-y-4">
