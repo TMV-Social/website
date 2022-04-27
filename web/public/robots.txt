@@ -2,5 +2,3 @@ User-agent: *
 Allow: /*
 
 Disallow: /api/*
-Disallow: /_next/*
-Disallow: /js
