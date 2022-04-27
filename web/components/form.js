@@ -62,7 +62,7 @@ function Form() {
         >
           First name
         </label>
-        <div className="mt-3">
+        <div className="mt-1">
           <input
             type="text"
             name="firstName"
@@ -71,7 +71,7 @@ function Form() {
             onChange={(e) => setFirstName(e.target.value)}
             autoComplete="given-name"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
+            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
           />
         </div>
       </div>
@@ -82,7 +82,7 @@ function Form() {
         >
           Last name
         </label>
-        <div className="mt-3">
+        <div className="mt-1">
           <input
             type="text"
             name="lastName"
@@ -91,7 +91,7 @@ function Form() {
             onChange={(e) => setLastName(e.target.value)}
             autoComplete="family-name"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
+            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
           />
         </div>
       </div>
@@ -102,7 +102,7 @@ function Form() {
         >
           Email
         </label>
-        <div className="mt-3">
+        <div className="mt-1">
           <input
             type="email"
             name="email"
@@ -111,7 +111,7 @@ function Form() {
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
+            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
           />
         </div>
       </div>
@@ -122,7 +122,7 @@ function Form() {
         >
           Company
         </label>
-        <div className="mt-3">
+        <div className="mt-1">
           <input
             type="text"
             name="company"
@@ -131,7 +131,7 @@ function Form() {
             onChange={(e) => setCompany(e.target.value)}
             autoComplete="organization"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
+            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
           />
         </div>
       </div>
@@ -144,7 +144,7 @@ function Form() {
             Phone
           </label>
         </div>
-        <div className="mt-3">
+        <div className="mt-1">
           <input
             type="text"
             name="phone"
@@ -154,7 +154,7 @@ function Form() {
             autoComplete="tel"
             required
             aria-describedby="phone-description"
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
+            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
           />
         </div>
       </div>
@@ -167,7 +167,7 @@ function Form() {
             How can we help?
           </label>
         </div>
-        <div className="mt-3">
+        <div className="mt-1">
           <textarea
             name="message"
             id="message"
@@ -176,11 +176,11 @@ function Form() {
             aria-describedby="how-can-we-help-description"
             rows={4}
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border border-gray-300 rounded-md"
+            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border border-gray-300 rounded-md mb-3"
           />
         </div>
       </div>
-      <fieldset className="sm:col-span-2">
+      <fieldset className="sm:col-span-2 mb-3">
         <legend className="block text-lg font-medium dark:text-gray-400 text-gray-700">
           Expected budget
         </legend>
@@ -195,7 +195,9 @@ function Form() {
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
             <label htmlFor="budget-under-5k" className="ml-3">
-              <span className="block dark:text-gray-400 text-gray-700">Less than $5K</span>
+              <span className="block text-lg dark:text-gray-400 text-gray-700">
+                Less than $5K
+              </span>
             </label>
           </div>
           <div className="flex items-center">
@@ -208,7 +210,7 @@ function Form() {
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
             <label htmlFor="budget-5k-10k" className="ml-3">
-              <span className="block dark:text-gray-400 text-gray-700">$5K – $10K</span>
+              <span className="block text-lg dark:text-gray-400 text-gray-700">$5K – $10K</span>
             </label>
           </div>
           <div className="flex items-center">
@@ -221,7 +223,7 @@ function Form() {
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
             <label htmlFor="budget-10k-25k" className="ml-3">
-              <span className="block dark:text-gray-400 text-gray-700">$10K – $25K</span>
+              <span className="block text-lg dark:text-gray-400 text-gray-700">$10K – $25K</span>
             </label>
           </div>
           <div className="flex items-center">
@@ -234,7 +236,7 @@ function Form() {
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
             <label htmlFor="budget-over-25k" className="ml-3">
-              <span className="block dark:text-gray-400 text-gray-700">$25K+</span>
+              <span className="block text-lg dark:text-gray-400 text-gray-700">$25K+</span>
             </label>
           </div>
         </div>
@@ -242,11 +244,11 @@ function Form() {
       <div className="sm:col-span-2">
         <label
           htmlFor="referredBy"
-          className="block font-medium dark:text-gray-400 text-gray-700"
+          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
         >
           How did you hear about us?
         </label>
-        <div className="mt-3">
+        <div className="mt-1">
           <input
             type="text"
             name="referredBy"
