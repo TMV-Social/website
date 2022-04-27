@@ -14,6 +14,7 @@
     "@segment/snippet": "^4.15.3",
     "classnames": "2.3.1",
     "date-fns": "2.22.1",
+    "mongodb": "^4.5.0",
     "next": "latest",
     "next-sanity": "0.3.0",
     "next-sanity-image": "^3.2.1",

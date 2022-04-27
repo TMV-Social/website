@@ -177,7 +177,9 @@ export default function Contact() {
                       </div>
                       <div className="mt-1">
                         <dt className="sr-only">Phone number</dt>
-                        <a href="tel:13082242800">+1 (308) 224 2800</a>
+                        <dd>
+                          <a href="tel:13082242800">+1 (308) 224 2800</a>
+                        </dd>
                       </div>
                     </dl>
                   </div>
@@ -192,7 +194,9 @@ export default function Contact() {
                       </div>
                       <div className="mt-1">
                         <dt className="sr-only">Phone number</dt>
-                        <a href="tel:13082242800">+1 (308) 224 2800</a>
+                        <dd>
+                          <a href="tel:13082242800">+1 (308) 224 2800</a>
+                        </dd>
                       </div>
                     </dl>
                   </div>

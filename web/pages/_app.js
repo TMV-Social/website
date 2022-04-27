@@ -43,7 +43,9 @@ function MyApp({Component, pageProps}) {
           cardType: 'summary_large_image',
         }}
       />
-      <Script id="segment-script" dangerouslySetInnerHTML={{__html: renderSnippet()}} />
+      <Script id="segment-script" strategy="afterInteractive">
+        {renderSnippet()}
+      </Script>
       <Script id="ortto" strategy="afterInteractive">{`window.ap3c = window.ap3c || {};
     var ap3c = window.ap3c;
     ap3c.cmd = ap3c.cmd || [];

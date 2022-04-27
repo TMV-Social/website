@@ -163,14 +163,13 @@ export default function Footer() {
               The latest news, articles, and resources, sent to your inbox weekly.
             </p>
             <form action="" method="post" className="mt-4 sm:flex sm:max-w-md">
-              <label htmlFor="email-address" className="sr-only">
+              <label htmlFor="subscribe" className="sr-only">
                 Email address
               </label>
               <input
                 type="email"
-                name="email-address"
-                id="email-address"
-                autoComplete="email"
+                name="subscribe"
+                id="subscribe"
                 required
                 className="ring-1 ring-zinc-700 appearance-none min-w-0 w-full bg-zinc-200 dark:bg-neutral-900 border border-transparent rounded-md py-2 px-4 text-base dark:text-gray-300 text-gray-900 dark:placeholder:-gray-200 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:placeholder-gray-400"
                 placeholder="Enter your email"

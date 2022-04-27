@@ -1,96 +1,143 @@
-export default function Form() {
+import {useState} from 'react';
+import {useRouter} from 'next/router';
+
+function Form() {
+  const [firstName, setFirstName] = useState('');
+  const [lastName, setLastName] = useState('');
+  const [email, setEmail] = useState('');
+  const [company, setCompany] = useState('');
+  const [phone, setPhone] = useState('');
+  const [message, setMessage] = useState('');
+  const [budget, setBudget] = useState('');
+  const [referredBy, setReferredBy] = useState('');
+  const router = useRouter();
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    router.push(`/thank-you`);
+
+    const lead = {
+      firstName,
+      lastName,
+      email,
+      company,
+      phone,
+      message,
+      budget,
+      referredBy,
+    };
+
+    const response = await fetch('/api/db', {
+      method: 'POST',
+      headers: {
+        Accept: 'Content-Type',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(lead),
+    });
+    const data = await response.json();
+    console.log(data);
+
+    //clearing the form
+    setFirstName('');
+    setLastName('');
+    setEmail('');
+    setCompany('');
+    setPhone('');
+    setMessage('');
+    setBudget('');
+    setReferredBy('');
+  };
   return (
     <form
-      action="#"
-      method="POST"
+      id="contactForm"
+      action="https://tmvsocial.com/thank-you"
+      onSubmit={handleSubmit}
       className="mt-9 grid grid-cols-1 gap-y-6 sm:grid-cols-2 sm:gap-x-8"
     >
       <div>
-        <label
-          htmlFor="first-name"
-          className="block text-sm font-medium dark:text-gray-400 text-gray-700"
-        >
+        <label htmlFor="firstName" className="block font-medium dark:text-gray-400 text-gray-700">
           First name
         </label>
-        <div className="mt-1">
+        <div className="mt-3">
           <input
             type="text"
-            name="first-name"
-            id="first-name"
+            name="firstName"
+            id="firstName"
+            value={firstName}
+            onChange={(e) => setFirstName(e.target.value)}
             autoComplete="given-name"
+            required
             className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
           />
         </div>
       </div>
       <div>
-        <label
-          htmlFor="last-name"
-          className="block text-sm font-medium dark:text-gray-400 text-gray-700"
-        >
+        <label htmlFor="lastName" className="block font-medium dark:text-gray-400 text-gray-700">
           Last name
         </label>
-        <div className="mt-1">
+        <div className="mt-3">
           <input
             type="text"
-            name="last-name"
-            id="last-name"
+            name="lastName"
+            id="lastName"
+            value={lastName}
+            onChange={(e) => setLastName(e.target.value)}
             autoComplete="family-name"
+            required
             className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
           />
         </div>
       </div>
       <div className="sm:col-span-2">
-        <label
-          htmlFor="email"
-          className="block text-sm font-medium dark:text-gray-400 text-gray-700"
-        >
+        <label htmlFor="email" className="block font-medium dark:text-gray-400 text-gray-700">
           Email
         </label>
-        <div className="mt-1">
+        <div className="mt-3">
           <input
-            id="email"
-            name="email"
             type="email"
+            name="email"
+            id="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"
+            required
             className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
           />
         </div>
       </div>
       <div className="sm:col-span-2">
-        <label
-          htmlFor="company"
-          className="block text-sm font-medium dark:text-gray-400 text-gray-700"
-        >
+        <label htmlFor="company" className="block font-medium dark:text-gray-400 text-gray-700">
           Company
         </label>
-        <div className="mt-1">
+        <div className="mt-3">
           <input
             type="text"
             name="company"
             id="company"
+            value={company}
+            onChange={(e) => setCompany(e.target.value)}
             autoComplete="organization"
+            required
             className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
           />
         </div>
       </div>
       <div className="sm:col-span-2">
         <div className="flex justify-between">
-          <label
-            htmlFor="phone"
-            className="block text-sm font-medium dark:text-gray-400 text-gray-700"
-          >
+          <label htmlFor="phone" className="block font-medium dark:text-gray-400 text-gray-700">
             Phone
           </label>
-          <span id="phone-description" className="text-sm text-gray-400">
-            Optional
-          </span>
         </div>
-        <div className="mt-1">
+        <div className="mt-3">
           <input
             type="text"
             name="phone"
             id="phone"
+            value={phone}
+            onChange={(e) => setPhone(e.target.value)}
             autoComplete="tel"
+            required
             aria-describedby="phone-description"
             className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md"
           />
@@ -98,96 +145,99 @@ export default function Form() {
       </div>
       <div className="sm:col-span-2">
         <div className="flex justify-between">
-          <label
-            htmlFor="how-can-we-help"
-            className="block text-sm font-medium dark:text-gray-400 text-gray-700"
-          >
+          <label htmlFor="message" className="block font-medium dark:text-gray-400 text-gray-700">
             How can we help you?
           </label>
-          <span id="how-can-we-help-description" className="text-sm text-gray-400">
+          <span id="message-description" className="text-gray-400">
             Max. 500 characters
           </span>
         </div>
-        <div className="mt-1">
+        <div className="mt-3">
           <textarea
-            id="how-can-we-help"
-            name="how-can-we-help"
+            name="message"
+            id="message"
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
             aria-describedby="how-can-we-help-description"
             rows={4}
+            required
             className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border border-gray-300 rounded-md"
-            defaultValue={''}
           />
         </div>
       </div>
       <fieldset className="sm:col-span-2">
-        <legend className="block text-sm font-medium dark:text-gray-400 text-gray-700">
+        <legend className="block font-medium dark:text-gray-400 text-gray-700">
           Expected budget
         </legend>
         <div className="mt-4 grid grid-cols-1 gap-y-4">
           <div className="flex items-center">
             <input
-              id="budget-under-5k"
               name="budget"
+              id="budget-under-5k"
+              onChange={(e) => setBudget(e.target.value)}
               defaultValue="under_5k"
               type="radio"
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
-            <label htmlFor="budget-under-25k" className="ml-3">
-              <span className="block text-sm dark:text-gray-400 text-gray-700">
-                Less than $5K
-              </span>
+            <label htmlFor="budget-under-5k" className="ml-3">
+              <span className="block dark:text-gray-400 text-gray-700">Less than $5K</span>
             </label>
           </div>
           <div className="flex items-center">
             <input
-              id="budget-5k-10k"
               name="budget"
+              id="budget-5k-10k"
+              onChange={(e) => setBudget(e.target.value)}
               defaultValue="5k-10k"
               type="radio"
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
-            <label htmlFor="budget-25k-50k" className="ml-3">
-              <span className="block text-sm dark:text-gray-400 text-gray-700">$5K – $10K</span>
+            <label htmlFor="budget-5k-10k" className="ml-3">
+              <span className="block dark:text-gray-400 text-gray-700">$5K – $10K</span>
             </label>
           </div>
           <div className="flex items-center">
             <input
-              id="budget-10k-25k"
               name="budget"
+              id="budget-10k-25k"
+              onChange={(e) => setBudget(e.target.value)}
               defaultValue="10k-25k"
               type="radio"
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
             <label htmlFor="budget-10k-25k" className="ml-3">
-              <span className="block text-sm dark:text-gray-400 text-gray-700">$10K – $25K</span>
+              <span className="block dark:text-gray-400 text-gray-700">$10K – $25K</span>
             </label>
           </div>
           <div className="flex items-center">
             <input
-              id="budget-over-25k"
               name="budget"
+              id="budget-over-25k"
+              onChange={(e) => setBudget(e.target.value)}
               defaultValue="over_25k"
               type="radio"
               className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
             />
             <label htmlFor="budget-over-25k" className="ml-3">
-              <span className="block text-sm dark:text-gray-400 text-gray-700">$25K+</span>
+              <span className="block dark:text-gray-400 text-gray-700">$25K+</span>
             </label>
           </div>
         </div>
       </fieldset>
       <div className="sm:col-span-2">
         <label
-          htmlFor="how-did-you-hear-about-us"
-          className="block text-sm font-medium dark:text-gray-400 text-gray-700"
+          htmlFor="referredBy"
+          className="block font-medium dark:text-gray-400 text-gray-700"
         >
           How did you hear about us?
         </label>
-        <div className="mt-1">
+        <div className="mt-3">
           <input
             type="text"
-            name="how-did-you-hear-about-us"
-            id="how-did-you-hear-about-us"
+            name="referredBy"
+            id="referredBy"
+            value={referredBy}
+            onChange={(e) => setReferredBy(e.target.value)}
             className="shadow-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border-gray-300 rounded-md"
           />
         </div>
@@ -203,3 +253,4 @@ export default function Form() {
     </form>
   );
 }
+export default Form;
