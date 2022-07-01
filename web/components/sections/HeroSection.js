@@ -20,17 +20,14 @@ export default function HeroSection() {
           <main className="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-12 lg:px-8 xl:mt-12">
             <div className="sm:text-center lg:text-left">
               <h1 className="text-6xl tracking-tight leading-tight font-extrabold text-gray-900 md:text-7xl">
-                <span className="block xl:inline dark:text-slate-200">
-                  We develop
-                  <br />
-                </span>{' '}
+                <span className="block xl:inline dark:text-slate-200">We Support</span>{' '}
                 <span className="block text-indigo-600 dark:text-transparent bg-clip-text bg-gradient-to-tl from-rose-600 via-fuchsia-400 to-violet-600 xl:inline">
-                  Marketing Tech
+                  Marketing Teams
                 </span>
               </h1>
               <p className="mt-3 text-base dark:text-gray-400 text-gray-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
-                Maximize your business potential with scalable systems built with the latest, most
-                innovative technologies.
+                Maximize business potential by augmenting your marketing team with experts in the
+                latest, most innovative technologies.
               </p>
               <div className="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
                 <div className="rounded-md shadow">

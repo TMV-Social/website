@@ -7,8 +7,8 @@ export default {
   type: 'document',
   fieldsets: [
     {
-      name: 'social',
-      title: 'Social',
+      name: 'links',
+      title: 'Links',
       options: {collapsible: true},
     },
   ],
@@ -38,25 +38,36 @@ export default {
       type: 'simplePortableText',
     },
     {
+      title: "Author's URL",
+      name: 'url',
+      type: 'url',
+      description: 'https://example.com/',
+      fieldset: 'links',
+      validation: (Rule) =>
+        Rule.uri({
+          scheme: ['http', 'https', 'mailto', 'tel'],
+        }),
+    },
+    {
       title: 'Twitter',
       name: 'twitter',
       type: 'string',
       description: '@Twitter',
-      fieldset: 'social',
+      fieldset: 'links',
     },
     {
       title: 'Instagram',
       name: 'instagram',
       type: 'string',
       description: '@Instagram',
-      fieldset: 'social',
+      fieldset: 'links',
     },
     {
       title: 'Facebook',
       name: 'facebook',
       type: 'string',
       description: 'Profile or page name.',
-      fieldset: 'social',
+      fieldset: 'links',
     },
     {
       name: 'image',

@@ -45,7 +45,7 @@ export default function HeroMenu() {
           <div className="hidden md:block md:ml-10 md:pr-4 md:space-x-8">
             {navigation.map((item) => (
               <Link href={item.href} key={item.name}>
-                <a className="font-medium text-slate-500 dark:text-slate-400 dark:hover:text-gray-300 hover:text-gray-900">
+                <a className="font-medium text-slate-500 dark:text-slate-300 dark:hover:text-gray-300 hover:text-gray-900">
                   {item.name}
                 </a>
               </Link>

@@ -6,7 +6,7 @@ const postFields = `
   excerpt,
   mainImage,
   "slug": slug.current,
-  "author": author->{name, image},
+  "author": author->{name, image, url},
 `;
 
 export const indexQuery = `
