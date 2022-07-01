@@ -44,7 +44,7 @@ export default function FeatureSection() {
           </p>
           <p className="mt-4 max-w-2xl text-lg dark:text-gray-400 text-gray-500 lg:mx-auto">
             Marketing teams need significant support and feedback for better results, but most
-            businesses have no one that speaks their language. We're experts in what matters.
+            businesses have no one that speaks their language. We&apos;re experts in what matters.
           </p>
         </div>
 
