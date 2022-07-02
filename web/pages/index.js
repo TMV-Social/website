@@ -11,14 +11,13 @@ export default function Home() {
   return (
     <Layout>
       <NextSeo
-        title="" //intentionally blank as work-around to not use titleTemplate in app.js. edit defaultTitle in app.js.
-        description="TMV Social empowers marketing teams by developing marketing tech for medium to large businesses. Connected marketing leads to a better customer experience."
+        title="" //intentionally blank as work-around to not use titleTemplate in app.js. to change, edit defaultTitle in app.js.
+        description="TMV Social empowers marketing and creative teams by providing support and mentorship."
         canonical="https://tmvsocial.com/"
         openGraph={{
           url: 'https://tmvsocial.com/',
-          title: 'Full Stack Web Developers specializing in MarTech',
-          description:
-            'Empowering marketing teams by developing marketing tech for medium to large businesses. Connected marketing leads to a better customer experience.',
+          title: 'Marketing support for marketers and creatives',
+          description: 'Support and mentorship for marketing and creative teams.',
           images: [
             {
               url: '/images/tim-van-der-kuip-CPs2X8JYmS8-unsplash.jpg',
@@ -34,7 +33,7 @@ export default function Home() {
         type="LocalBusiness"
         id="https://tmvsocial.com/"
         name="TMV Social"
-        description="MarTech and Full Stack Web Developers"
+        description="Marketing Consultants"
         url="https://tmvsocial.com/contact"
         telephone="+13082242800"
         priceRange="$$$$$"
@@ -65,10 +64,8 @@ export default function Home() {
         ]}
         sameAs={[
           'https://www.facebook.com/TMVSocial',
-          'https://www.instagram.com/codywtucker/',
           'https://www.linkedin.com/company/tmv-social',
           'https://twitter.com/tmvsocial',
-          'https://www.pinterest.com/TMV_Social',
           'https://www.youtube.com/channel/UCtxV71Em_Bu9YYTVap-N_vA',
           'https://maps.google.com/?cid=11293463233304598960',
         ]}
