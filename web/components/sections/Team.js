@@ -4,7 +4,7 @@ const people = [
   {
     name: 'Cody Tucker',
     role: 'Founder / CEO',
-    imageUrl: '/images/Cody-Tucker.jpeg',
+    imageUrl: '/images/Cody-Tucker.jpg',
     imageAlt: 'image of Cody Tucker founder of TMV Social',
     bio: 'Cody is a creative professional with over a decade of experience in web design, advertising, sales, and marketing.',
     twitterUrl: 'https://twitter.com/theCodyWTucker',
@@ -42,7 +42,7 @@ export default function Team() {
                         className="object-cover shadow-lg rounded-lg"
                         src={person.imageUrl}
                         alt={person.imageAlt}
-                        layout="responsive"
+                        layout="raw"
                         width={500}
                         height={500}
                       />
