@@ -7,32 +7,27 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@headlessui/react": "^1.4.3",
-    "@heroicons/react": "^1.0.5",
-    "@portabletext/react": "^1.0.2",
-    "@sanity/block-content-to-react": "2.0.7",
+    "@headlessui/react": "^1.6.5",
+    "@heroicons/react": "^1.0.6",
     "@segment/snippet": "^4.15.3",
     "classnames": "2.3.1",
-    "date-fns": "2.22.1",
-    "mongodb": "^4.5.0",
+    "mongodb": "^4.7.0",
     "next": "latest",
-    "next-sanity": "0.3.0",
-    "next-sanity-image": "^3.2.1",
-    "next-seo": "^5.1.0",
-    "react": "^17.0.2",
-    "react-calendly": "^3.0.1",
-    "react-dom": "^17.0.2",
-    "react-inlinesvg": "^2.3.0",
-    "sharp": "^0.30.0"
+    "next-seo": "^5.4.0",
+    "react": "^18.2.0",
+    "react-calendly": "^4.0.1",
+    "react-dom": "^18.2.0",
+    "react-inlinesvg": "^3.0.0",
+    "sharp": "^0.30.7"
   },
   "devDependencies": {
-    "@tailwindcss/forms": "^0.5.0",
-    "@tailwindcss/typography": "^0.5.1",
-    "autoprefixer": "^10.4.2",
-    "eslint": "8.8.0",
-    "eslint-config-next": "12.0.10",
-    "eslint-config-prettier": "^8.3.0",
-    "postcss": "^8.4.6",
-    "tailwindcss": "^3.0.18"
+    "@tailwindcss/forms": "^0.5.2",
+    "@tailwindcss/aspect-ratio": "^0.4.0",
+    "autoprefixer": "^10.4.7",
+    "eslint": "8.19.0",
+    "eslint-config-next": "12.2.0",
+    "eslint-config-prettier": "^8.5.0",
+    "postcss": "^8.4.14",
+    "tailwindcss": "^3.1.4"
   }
 }

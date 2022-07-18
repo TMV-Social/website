@@ -5,7 +5,7 @@ export default class MyDocument extends Document {
     return (
       <Html lang="en">
         <Head />
-        <body className="dark:bg-gradient-to-r from-zinc-900 via-slate-800 to-slate-900">
+        <body className="dark:bg-gradient-to-br from-zinc-900 to-zinc-800">
           <Main />
           <NextScript />
         </body>

@@ -21,7 +21,7 @@ export default function HeroSection() {
             <div className="sm:text-center lg:text-left">
               <h1 className="text-6xl tracking-tight leading-tight font-extrabold text-gray-900 md:text-7xl">
                 <span className="block xl:inline dark:text-slate-200">We Support</span>{' '}
-                <span className="block text-indigo-600 dark:text-transparent bg-clip-text bg-gradient-to-tl from-rose-600 via-fuchsia-400 to-violet-600 xl:inline">
+                <span className="text-indigo-600 dark:text-transparent bg-clip-text bg-gradient-to-tl from-rose-600 via-fuchsia-400 to-violet-600 inline">
                   Marketing Teams
                 </span>
               </h1>
@@ -38,8 +38,8 @@ export default function HeroSection() {
                   </Link>
                 </div>
                 <div className="mt-3 sm:mt-0 sm:ml-3">
-                  <Link href="#">
-                    <a className="hidden cursor-not-allowed w-full md:flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md dark:text-violet-400 dark:bg-slate-800 dark:hover:bg-slate-700 text-indigo-700 bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10">
+                  <Link href="#services">
+                    <a className="hidden w-full md:flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md dark:text-violet-400 dark:bg-slate-800 dark:hover:bg-slate-700 text-indigo-700 bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10">
                       What we do
                     </a>
                   </Link>

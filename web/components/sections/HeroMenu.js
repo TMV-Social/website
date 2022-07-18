@@ -5,10 +5,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 const navigation = [
-  {name: 'Solutions', href: '#'},
-  {name: 'Features', href: '#'},
+  // {name: 'Solutions', href: '#'},
+  {name: 'Services', href: '#services'},
   {name: 'Contact', href: '/contact'},
-  {name: 'Blog', href: '/blog'},
+  {name: 'Founder Blog', href: 'https://codywtucker.com/'},
 ];
 
 export default function HeroMenu() {
@@ -50,9 +50,9 @@ export default function HeroMenu() {
                 </a>
               </Link>
             ))}
-            <Link href="#">
-              <a className="cursor-not-allowed font-medium text-indigo-600 hover:text-indigo-500 dark:text-violet-400 dark:hover:text-violet-500">
-                Log in
+            <Link href="/contact">
+              <a className="font-medium text-indigo-600 hover:text-indigo-500 dark:text-violet-400 dark:hover:text-violet-500">
+                Discovery
               </a>
             </Link>
           </div>
@@ -100,9 +100,9 @@ export default function HeroMenu() {
                 </Link>
               ))}
             </div>
-            <Link href="#">
+            <Link href="/contact">
               <a className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100">
-                Log in
+                Discovery
               </a>
             </Link>
           </div>

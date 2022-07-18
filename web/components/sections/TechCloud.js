@@ -10,14 +10,14 @@ export default function TechCloud() {
               Need tech stack advice?
             </h2>
             <p className="mt-3 max-w-3xl text-lg dark:text-gray-400 text-gray-500">
-              View free guides, training, and comparisons, or contact us for on-site training and
-              documentation.
+              Request free guides, training, and comparisons, or contact us for on-site training
+              and documentation.
             </p>
             <div className="mt-8 sm:flex">
               <div className="rounded-md shadow">
-                <Link href="/blog">
+                <Link href="/contact">
                   <a className="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700">
-                    View Guides
+                    Request Guide
                   </a>
                 </Link>
               </div>

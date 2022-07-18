@@ -33,18 +33,18 @@ export default function FeatureSection() {
     },
   ];
   return (
-    <div className="py-12">
+    <div id="services" className="py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 sm:m lg:px-8">
         <div className="lg:text-center">
           <h2 className="text-base dark:text-violet-400 text-indigo-600 font-semibold tracking-wide uppercase">
-            Marketing Consultant for Hire
+            Marketing Consultants for Hire
           </h2>
           <p className="mt-2 text-3xl leading-8 font-bold tracking-tight dark:text-slate-200 text-gray-900 sm:text-4xl">
-            Marketers and Creatives need Mentors.
+            Growth causes marketing lag. We create modern solutions.
           </p>
           <p className="mt-4 max-w-2xl text-lg dark:text-gray-400 text-gray-500 lg:mx-auto">
-            Marketing teams need significant support and feedback for better results, but most
-            businesses have no one that speaks their language. We&apos;re experts in what matters.
+            When business is good, marketing takes a back seat, it becomes an ever-growing list of
+            tasks, and no one has time for the big picture. One day you&apos;ll be outdated.
           </p>
         </div>
 

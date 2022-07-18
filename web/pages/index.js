@@ -5,7 +5,10 @@ import CTA from '../components/sections/CTA';
 import LogoCloud from '../components/sections/LogoCloud';
 import Testimony from '../components/sections/Testimonies';
 import TechCloud from '../components/sections/TechCloud';
-import {NextSeo, LocalBusinessJsonLd} from 'next-seo';
+import CTA2 from '../components/sections/CTA2';
+import {NextSeo, LocalBusinessJsonLd, FAQPageJsonLd} from 'next-seo';
+import FAQ from '../components/sections/FAQ';
+import Team from '../components/sections/Team';
 
 export default function Home() {
   return (
@@ -86,7 +89,7 @@ export default function Home() {
             datePublished: '2020-05-04',
             name: 'Digital Marketing Services',
             reviewBody:
-              'TMV has an extremely detail-oriented support system for digital marketing services. I love bouncing ideas and going to them for the most updated analytics and marketing tools. I have been highly impressed by their business setup.',
+              'TMV has a detail-oriented support system for marketing services. I love bouncing ideas and going to them for the most updated analytics and marketing tools. I have been highly impressed by their business setup.',
             reviewRating: {
               bestRating: '5',
               worstRating: '1',
@@ -109,12 +112,44 @@ export default function Home() {
           },
         ]}
       />
+      <FAQPageJsonLd
+        mainEntity={[
+          {
+            questionName: 'What can we expect when working with you?',
+            acceptedAnswerText:
+              'First, we gather direction from business leaders and stakeholders, then meet with the marketing team. We address any roadblocks by providing training and developing technology. After completion, we provide ongoing support as needed.',
+          },
+          {
+            questionName: 'How is pricing calculated? What is the payment structure?',
+            acceptedAnswerText:
+              'Projects we estimate will take over six weeks are quoted. We request a 60% milestone deposit before starting. We bill hourly for consulting, marketing work, and development. Ongoing support is retainer based.',
+          },
+          {
+            questionName: 'Does TMV provide Fractional CMOs?',
+            acceptedAnswerText:
+              'Yes, our founder Cody Tucker offers a part-time Cheif Marketing Officer add-on. Currently, he is our only fractional CMO, and availability is limited.',
+          },
+          {
+            questionName: "What if we don't have a marketing team?",
+            acceptedAnswerText:
+              'We specialize in building marketing teams. We will create the job descriptions, post them, run the interviews, and help you pick the best candidates.',
+          },
+          {
+            questionName:
+              "We don't want to hire a marketing team. Can we hire you to do the work?",
+            acceptedAnswerText:
+              'We are available for project-based engagements, campaign creation, web design, and marketing consulting. Day-to-day marketing needs require an in-house or remote marketing team.',
+          },
+        ]}
+      />
       <HeroSection />
       <FeatureSection />
       <CTA />
       <TechCloud />
-      <LogoCloud />
       <Testimony />
+      <Team />
+      <FAQ />
+      <CTA2 />
     </Layout>
   );
 }
