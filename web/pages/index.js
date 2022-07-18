@@ -2,7 +2,6 @@ import HeroSection from '../components/sections/HeroSection';
 import FeatureSection from '../components/sections/FeatureSection';
 import Layout from '../components/layout';
 import CTA from '../components/sections/CTA';
-import LogoCloud from '../components/sections/LogoCloud';
 import Testimony from '../components/sections/Testimonies';
 import TechCloud from '../components/sections/TechCloud';
 import CTA2 from '../components/sections/CTA2';
@@ -15,12 +14,12 @@ export default function Home() {
     <Layout>
       <NextSeo
         title="" //intentionally blank as work-around to not use titleTemplate in app.js. to change, edit defaultTitle in app.js.
-        description="TMV Social empowers marketing and creative teams by providing support and mentorship."
+        description="TMV Social modernizes marketing flows by augmenting marketing teams with experts in the latest, most innovative technologies."
         canonical="https://tmvsocial.com/"
         openGraph={{
           url: 'https://tmvsocial.com/',
-          title: 'Marketing support for marketers and creatives',
-          description: 'Support and mentorship for marketing and creative teams.',
+          title: 'Modern Marketing Solutions',
+          description: 'Martech experts for marketing teams.',
           images: [
             {
               url: '/images/tim-van-der-kuip-CPs2X8JYmS8-unsplash.jpg',
@@ -115,7 +114,7 @@ export default function Home() {
       <FAQPageJsonLd
         mainEntity={[
           {
-            questionName: 'What can we expect when working with you?',
+            questionName: 'What can we expect when working with TMV?',
             acceptedAnswerText:
               'First, we gather direction from business leaders and stakeholders, then meet with the marketing team. We address any roadblocks by providing training and developing technology. After completion, we provide ongoing support as needed.',
           },
@@ -138,7 +137,7 @@ export default function Home() {
             questionName:
               "We don't want to hire a marketing team. Can we hire you to do the work?",
             acceptedAnswerText:
-              'We are available for project-based engagements, campaign creation, web design, and marketing consulting. Day-to-day marketing needs require an in-house or remote marketing team.',
+              'We are available for project-based engagements, campaign creation, web design, and marketing consulting. However, day-to-day marketing needs require an in-house or remote marketing team.',
           },
         ]}
       />

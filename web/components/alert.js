@@ -25,7 +25,7 @@ export default function Alert({preview}) {
             </>
           ) : (
             <>
-              We're rebranding! www.themastermindvision.com is now tmvsocial.com -{' '}
+              We&apos;re rebranding! www.themastermindvision.com is now tmvsocial.com -{' '}
               <Link href={`https://codywtucker.com`}>
                 <a className="underline hover:text-success duration-200 transition-colors">
                   read more here

@@ -24,7 +24,7 @@ function MyApp({Component, pageProps}) {
     <>
       <DefaultSeo
         titleTemplate="%s - TMV"
-        defaultTitle="TMV Social - Marketing Support for Marketers and Creatives"
+        defaultTitle="TMV Social - Modern Marketing Solutions"
         openGraph={{
           type: 'website',
           images: [

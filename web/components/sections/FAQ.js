@@ -3,28 +3,28 @@ import {ChevronDownIcon} from '@heroicons/react/outline';
 
 const faqs = [
   {
-    question: 'What can we expect when working with you?',
-    answer:
+    questionName: 'What can we expect when working with TMV?',
+    acceptedAnswerText:
       'First, we gather direction from business leaders and stakeholders, then meet with the marketing team. We address any roadblocks by providing training and developing technology. After completion, we provide ongoing support as needed.',
   },
   {
-    question: 'How is pricing calculated? What is the payment structure?',
-    answer:
+    questionName: 'How is pricing calculated? What is the payment structure?',
+    acceptedAnswerText:
       'Projects we estimate will take over six weeks are quoted. We request a 60% milestone deposit before starting. We bill hourly for consulting, marketing work, and development. Ongoing support is retainer based.',
   },
   {
-    question: 'Does TMV provide Fractional CMOs?',
-    answer:
+    questionName: 'Does TMV provide Fractional CMOs?',
+    acceptedAnswerText:
       'Yes, our founder Cody Tucker offers a part-time Cheif Marketing Officer add-on. Currently, he is our only fractional CMO, and availability is limited.',
   },
   {
-    question: "What if we don't have a marketing team?",
-    answer:
+    questionName: "What if we don't have a marketing team?",
+    acceptedAnswerText:
       'We specialize in building marketing teams. We will create the job descriptions, post them, run the interviews, and help you pick the best candidates.',
   },
   {
-    question: "We don't want to hire a marketing team. Can we hire you to do the work?",
-    answer:
+    questionName: "We don't want to hire a marketing team. Can we hire you to do the work?",
+    acceptedAnswerText:
       'We are available for project-based engagements, campaign creation, web design, and marketing consulting. However, day-to-day marketing needs require an in-house or remote marketing team.',
   },
 ];
@@ -43,13 +43,13 @@ export default function FAQ() {
           </h2>
           <dl className="mt-6 space-y-6 divide-y dark:divide-gray-700 divide-gray-200">
             {faqs.map((faq) => (
-              <Disclosure as="div" key={faq.question} className="pt-6">
+              <Disclosure as="div" key={faq.questionName} className="pt-6">
                 {({open}) => (
                   <>
                     <dt className="text-lg">
                       <Disclosure.Button className="text-left w-full flex justify-between items-start text-gray-400">
                         <span className="dark:text-gray-100 font-medium text-gray-900">
-                          {faq.question}
+                          {faq.questionName}
                         </span>
                         <span className="ml-6 h-7 flex items-center">
                           <ChevronDownIcon
@@ -63,7 +63,9 @@ export default function FAQ() {
                       </Disclosure.Button>
                     </dt>
                     <Disclosure.Panel as="dd" className="mt-2 pr-12">
-                      <p className="text-base dark:text-gray-400 text-gray-500">{faq.answer}</p>
+                      <p className="text-base dark:text-gray-400 text-gray-500">
+                        {faq.acceptedAnswerText}
+                      </p>
                     </Disclosure.Panel>
                   </>
                 )}
