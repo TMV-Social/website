@@ -25,13 +25,13 @@ export default function Alert({preview}) {
             </>
           ) : (
             <>
-              TMV is currently rebranding, thus some links will not yet work.{' '}
-              {/* <Link href={`https://github.com/vercel/next.js/tree/canary/examples/`}>
+              We're rebranding! www.themastermindvision.com is now tmvsocial.com -{' '}
+              <Link href={`https://codywtucker.com`}>
                 <a className="underline hover:text-success duration-200 transition-colors">
                   read more here
                 </a>
               </Link>
-              . */}
+              .
             </>
           )}
         </div>

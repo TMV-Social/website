@@ -23,10 +23,10 @@ export default function CTA2() {
             We&apos;re here to help
           </p>
           <p className="mt-3 text-lg text-gray-300">
-            Over the past seven years, TMV helped over two hundred businesses reach their
+            Over the past seven years, TMV has helped over two hundred businesses reach their
             marketing goals. We&apos;ve cut costs, increased efficiency, and tripled sales. More
-            importantly, we re-ignited business owners&apos; and marketers&apos; passion for their
-            craft.
+            importantly, we&apos;ve re-ignited business owners&apos; and marketers&apos; passion
+            for their craft.
           </p>
           <div className="mt-8">
             <div className="inline-flex rounded-md shadow">

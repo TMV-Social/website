@@ -23,7 +23,7 @@ export default function CTA() {
             </div>
             <div className="ml-3 inline-flex rounded-md shadow">
               <Link href="#faq">
-                <a className="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-indigo-50">
+                <a className="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md dark:border-slate-700 dark:text-violet-400 dark:bg-slate-800 dark:hover:bg-slate-700 text-indigo-600 bg-white hover:bg-indigo-50">
                   Learn more
                 </a>
               </Link>

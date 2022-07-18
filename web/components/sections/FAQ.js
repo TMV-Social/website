@@ -25,7 +25,7 @@ const faqs = [
   {
     question: "We don't want to hire a marketing team. Can we hire you to do the work?",
     answer:
-      'We are available for project-based engagements, campaign creation, web design, and marketing consulting. Day-to-day marketing needs require an in-house or remote marketing team.',
+      'We are available for project-based engagements, campaign creation, web design, and marketing consulting. However, day-to-day marketing needs require an in-house or remote marketing team.',
   },
 ];
 

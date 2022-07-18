@@ -42,9 +42,9 @@ export default function FeatureSection() {
           <p className="mt-2 text-3xl leading-8 font-bold tracking-tight dark:text-slate-200 text-gray-900 sm:text-4xl">
             Growth causes marketing lag. We create modern solutions.
           </p>
-          <p className="mt-4 max-w-2xl text-lg dark:text-gray-400 text-gray-500 lg:mx-auto">
-            When business is good, marketing takes a back seat, it becomes an ever-growing list of
-            tasks, and no one has time for the big picture. One day you&apos;ll be outdated.
+          <p className="mt-4 pb-4 max-w-2xl text-lg dark:text-gray-400 text-gray-500 lg:mx-auto">
+            When business is good, marketing takes a back seat, it becomes a task list, and no one
+            thinks big picture. We modernize marketing solutions to destroy bottlenecks.
           </p>
         </div>
 

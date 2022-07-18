@@ -6,7 +6,7 @@ const people = [
     role: 'Founder / CEO',
     imageUrl: '/images/Cody-Tucker.jpg',
     imageAlt: 'image of Cody Tucker founder of TMV Social',
-    bio: 'Cody is a creative professional with a decade of experience in web design, advertising, sales, and marketing.',
+    bio: 'Cody is a creative professional with over a decade of experience in web design, advertising, sales, and marketing.',
     twitterUrl: 'https://twitter.com/theCodyWTucker',
     linkedinUrl: 'https://www.linkedin.com/in/codywtucker/',
     websiteURL: 'https://codywtucker.com/about/',
@@ -26,7 +26,7 @@ export default function Team() {
             <p className="text-lg dark:text-gray-400 text-gray-500">
               TMV Social is a marketing agency located in central Nebraska. We help small to
               medium businesses increase revenue by empowering sales, marketing, and support
-              teams, allowing them to achieve previously unattainable goals.
+              teams, allowing them to reach previously unattainable goals.
             </p>
           </div>
           <div className="lg:col-span-2">
