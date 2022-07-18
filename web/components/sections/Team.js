@@ -42,7 +42,9 @@ export default function Team() {
                         className="object-cover shadow-lg rounded-lg"
                         src={person.imageUrl}
                         alt={person.imageAlt}
-                        layout="fill"
+                        layout="responsive"
+                        width={500}
+                        height={500}
                       />
                     </div>
                     <div className="sm:col-span-2">
