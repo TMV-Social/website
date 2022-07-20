@@ -1,4 +1,3 @@
-import Layout from '../components/layout';
 import {NextSeo, LocalBusinessJsonLd} from 'next-seo';
 import Form from '../components/form';
 import Image from 'next/image';
@@ -128,7 +127,7 @@ export default function Contact() {
           },
         ]}
       />
-      <Layout>
+      <>
         <div className="dark:bg-zinc-900 relative">
           <div className="lg:absolute lg:inset-0">
             <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
@@ -218,7 +217,7 @@ export default function Contact() {
           </div>
         </div>
         <Testimony />
-      </Layout>
+      </>
     </>
   );
 }

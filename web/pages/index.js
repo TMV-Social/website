@@ -1,6 +1,5 @@
 import HeroSection from '../components/sections/HeroSection';
 import FeatureSection from '../components/sections/FeatureSection';
-import Layout from '../components/layout';
 import CTA from '../components/sections/CTA';
 import Testimony from '../components/sections/Testimonies';
 import TechCloud from '../components/sections/TechCloud';
@@ -11,7 +10,7 @@ import Team from '../components/sections/Team';
 
 export default function Home() {
   return (
-    <Layout>
+    <>
       <NextSeo
         title="" //intentionally blank as work-around to not use titleTemplate in app.js. to change, edit defaultTitle in app.js.
         description="TMV Social modernizes marketing flows by augmenting marketing teams with experts in the latest, most innovative technologies."
@@ -149,6 +148,6 @@ export default function Home() {
       <Team />
       <FAQ />
       <CTA2 />
-    </Layout>
+    </>
   );
 }
