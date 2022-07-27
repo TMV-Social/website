@@ -31,6 +31,8 @@ export default function Testimony() {
                     src={mariahTestimonyPic}
                     alt="image of Mariah Brunz"
                     placeholder="blur"
+                    width={48}
+                    height={48}
                   />
                 </div>
                 <div className="ml-4">
@@ -67,6 +69,8 @@ export default function Testimony() {
                     src={victorTestimonyPic}
                     alt="image of Victor Jenkins"
                     placeholder="blur"
+                    width={48}
+                    height={48}
                   />
                 </div>
                 <div className="ml-4">
