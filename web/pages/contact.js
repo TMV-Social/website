@@ -1,6 +1,6 @@
 import {NextSeo, LocalBusinessJsonLd} from 'next-seo';
 import Form from '../components/form';
-import Image from 'next/image';
+import Image from 'next/future/image';
 import Head from 'next/head';
 import Testimony from '../components/sections/Testimonies';
 
@@ -34,14 +34,14 @@ export default function Contact() {
             'We are here to help. Contact sales and tech support via phone or email. Fill out the discovery form for a call-back to start a project.',
           images: [
             {
-              url: '/images/headway-5QgIuuBxKwM-unsplash.jpg',
+              url: '/headway-5QgIuuBxKwM-unsplash.jpg',
               width: 1200,
               height: 800,
               alt: 'image of a person gesturing infront of computer',
               type: 'image/jpg',
             },
-            {url: '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg'},
-            {url: '/images/kaleidico-26MJGnCM0Wc-unsplash.jpg'},
+            {url: '/campaign-creators-8F4EX4Nw1yY-unsplash.jpg'},
+            {url: '/kaleidico-26MJGnCM0Wc-unsplash.jpg'},
           ],
         }}
       />
@@ -65,9 +65,9 @@ export default function Contact() {
           longitude: '-99.010313',
         }}
         images={[
-          '/images/headway-5QgIuuBxKwM-unsplash.jpg',
-          '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
-          '/images/kaleidico-26MJGnCM0Wc-unsplash.jpg',
+          '/headway-5QgIuuBxKwM-unsplash.jpg',
+          '/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
+          '/kaleidico-26MJGnCM0Wc-unsplash.jpg',
         ]}
         sameAs={[
           'https://www.facebook.com/TMVSocial',

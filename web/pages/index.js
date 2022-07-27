@@ -21,11 +21,11 @@ export default function Home() {
           description: 'Martech experts for marketing teams.',
           images: [
             {
-              url: '/images/tim-van-der-kuip-CPs2X8JYmS8-unsplash.jpg',
+              url: '/header.webp',
               width: 1200,
               height: 800,
               alt: '2 people coding on laptops',
-              type: 'image/jpg',
+              type: 'image/webp',
             },
           ],
         }}
@@ -59,9 +59,9 @@ export default function Home() {
           },
         ]}
         images={[
-          '/images/headway-5QgIuuBxKwM-unsplash.jpg',
-          '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
-          '/images/kaleidico-26MJGnCM0Wc-unsplash.jpg',
+          '/headway-5QgIuuBxKwM-unsplash.jpg',
+          '/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
+          '/kaleidico-26MJGnCM0Wc-unsplash.jpg',
         ]}
         sameAs={[
           'https://www.facebook.com/TMVSocial',

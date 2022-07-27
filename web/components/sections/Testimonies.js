@@ -1,4 +1,6 @@
-import Image from 'next/image';
+import Image from 'next/future/image';
+import mariahTestimonyPic from '../../public/Mariah-Brunz2.jpg';
+import victorTestimonyPic from '../../public/Victor-Jenkins.jpg';
 
 export default function Testimony() {
   return (
@@ -26,12 +28,8 @@ export default function Testimony() {
                 <div className="flex-shrink-0 inline-flex rounded-full border-2 border-white">
                   <Image
                     className="h-12 w-12 rounded-full"
-                    src="/images/Mariah-Brunz2.jpg"
+                    src={mariahTestimonyPic}
                     alt="image of Mariah Brunz"
-                    layout="intrinsic"
-                    width={48}
-                    height={48}
-                    blurDataURL
                     placeholder="blur"
                   />
                 </div>
@@ -66,13 +64,9 @@ export default function Testimony() {
                 <div className="flex-shrink-0 inline-flex rounded-full border-2 border-white">
                   <Image
                     className="h-12 w-12 rounded-full"
-                    src="/images/Victor-Jenkins.jpg"
+                    src={victorTestimonyPic}
                     alt="image of Victor Jenkins"
-                    layout="intrinsic"
-                    width={48}
-                    height={48}
                     placeholder="blur"
-                    blurDataURL
                   />
                 </div>
                 <div className="ml-4">

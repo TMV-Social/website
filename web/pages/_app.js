@@ -27,11 +27,11 @@ function MyApp({Component, pageProps}) {
           type: 'website',
           images: [
             {
-              url: '/images/tim-van-der-kuip-CPs2X8JYmS8-unsplash.jpg',
+              url: '../public/header.webp',
               width: 1200,
               height: 800,
               alt: '2 people coding on laptops',
-              type: 'image/jpg',
+              type: 'image/webp',
             },
           ],
         }}

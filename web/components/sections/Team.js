@@ -1,10 +1,11 @@
 import Image from 'next/image';
+import codyProfilePic from '../../public/Cody-Tucker.jpg';
 
 const people = [
   {
     name: 'Cody Tucker',
     role: 'Founder / CEO',
-    imageUrl: '/images/Cody-Tucker.jpg',
+    //imageUrl: future dynamic image,
     imageAlt: 'image of Cody Tucker founder of TMV Social',
     bio: 'Cody is a creative professional with over a decade of experience in web design, advertising, sales, and marketing.',
     twitterUrl: 'https://twitter.com/theCodyWTucker',
@@ -40,11 +41,10 @@ export default function Team() {
                     <div className="aspect-w-1 aspect-h-1 sm:aspect-w-3 sm:aspect-h-4">
                       <Image
                         className="object-cover shadow-lg rounded-lg"
-                        src={person.imageUrl}
+                        src={codyProfilePic}
                         alt={person.imageAlt}
-                        layout="raw"
-                        width={500}
-                        height={500}
+                        placeholder="blur"
+                        layout="fill"
                       />
                     </div>
                     <div className="sm:col-span-2">
