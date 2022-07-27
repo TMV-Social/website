@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import Image from 'next/future/image';
 import Link from 'next/link';
 import HeroMenu from './HeroMenu';
 import headerPic from '../../public/header.webp';
@@ -50,13 +50,11 @@ export default function HeroSection() {
           </main>
         </div>
       </div>
-      <div className="inline lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
+      <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
         <Image
           className="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full"
           src={headerPic}
           alt="image of two people coding"
-          width={748}
-          height={590}
           priority
           placeholder="blur"
         />
