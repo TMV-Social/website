@@ -21,11 +21,11 @@ export default function Home() {
           description: 'Martech experts for marketing teams.',
           images: [
             {
-              url: '/header.webp',
+              url: '/coding-pair.jpg',
               width: 1200,
               height: 800,
               alt: '2 people coding on laptops',
-              type: 'image/webp',
+              type: 'image/jpg',
             },
           ],
         }}

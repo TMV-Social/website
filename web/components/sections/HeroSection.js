@@ -1,7 +1,7 @@
 import Image from 'next/future/image';
 import Link from 'next/link';
 import HeroMenu from './HeroMenu';
-import headerPic from '../../public/header.webp';
+import headerPic from '../../public/coding-pair.jpg';
 
 export default function HeroSection() {
   return (
@@ -52,7 +52,7 @@ export default function HeroSection() {
       </div>
       <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
         <Image
-          className="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full"
+          className="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full xl:max-w-3xl"
           src={headerPic}
           alt="image of two people coding"
           priority

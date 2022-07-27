@@ -27,11 +27,11 @@ function MyApp({Component, pageProps}) {
           type: 'website',
           images: [
             {
-              url: '../public/header.webp',
+              url: '/coding-pair.jpg',
               width: 1200,
               height: 800,
               alt: '2 people coding on laptops',
-              type: 'image/webp',
+              type: 'image/jpg',
             },
           ],
         }}
