@@ -21,7 +21,7 @@ export default class CalendlyButton extends React.Component {
         </button>
         {typeof window !== 'undefined' && (
           <PopupModal
-            url="https://calendly.com/tmvsocial/discovery"
+            url="https://calendly.com/codytucker/quick-chat"
             pageSettings={this.props.pageSettings}
             utm={this.props.utm}
             prefill={this.props.prefill}
