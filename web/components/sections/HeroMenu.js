@@ -137,7 +137,7 @@ export default function HeroMenu() {
                 </Popover.Button>
               </div>
             </div>
-            <div className="px-2 pt-2 pb-3 space-y-1">
+            <div className="px-12 pt-2 pb-3 space-y-1 text-right">
               {navigation.map((item) => (
                 <Link href={item.href} key={item.name}>
                   <a className="dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-300 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">
@@ -146,10 +146,11 @@ export default function HeroMenu() {
                 </Link>
               ))}
             </div>
-            <CalendlyButton
-              buttontext="Schedule a Meeting"
-              className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100"
-            />
+            <Link href="/contact">
+              <a className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100">
+                Discovery Form
+              </a>
+            </Link>
           </div>
         </Popover.Panel>
       </Transition>
