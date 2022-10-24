@@ -42,7 +42,7 @@ export default function HeroSection() {
                 </div>
                 <div className="mt-3 sm:mt-0 sm:ml-3">
                   <Link href="#services">
-                    <a className="hidden w-full md:flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md dark:border-slate-700 dark:text-violet-400 dark:bg-slate-800 dark:hover:bg-slate-700 text-indigo-700 bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10">
+                    <a className="hidden w-full sm:flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md dark:border-slate-700 dark:text-violet-400 dark:bg-slate-800 dark:hover:bg-slate-700 text-indigo-700 bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10">
                       What we do
                     </a>
                   </Link>
