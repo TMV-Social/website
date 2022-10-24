@@ -7,6 +7,7 @@ export default class MyDocument extends Document {
         <Head />
         <body className="dark:bg-gradient-to-br from-zinc-900 to-zinc-800">
           <Main />
+          <div id="modal" />
           <NextScript />
         </body>
       </Html>

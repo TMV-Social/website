@@ -12,12 +12,13 @@ export default class CalendlyButton extends React.Component {
 
   render() {
     return (
-      <div>
+      <>
         <button
-          className="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700"
+          className={this.props.className}
+          buttontext={this.props.buttontext}
           onClick={() => this.setState({isOpen: true})}
         >
-          Request Meeting
+          {this.props.buttontext}
         </button>
         {typeof window !== 'undefined' && (
           <PopupModal
@@ -30,7 +31,7 @@ export default class CalendlyButton extends React.Component {
             rootElement={document.getElementById('__next')}
           />
         )}
-      </div>
+      </>
     );
   }
 }

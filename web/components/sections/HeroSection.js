@@ -21,8 +21,10 @@ export default function HeroSection() {
           <main className="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-12 lg:px-8 xl:mt-12">
             <div className="sm:text-center lg:text-left">
               <h1 className="text-6xl tracking-tight leading-tight font-extrabold text-gray-900 md:text-7xl">
-                <span className="block xl:inline dark:text-slate-200">We Modernize</span>{' '}
-                <span className="text-indigo-600 dark:text-transparent bg-clip-text bg-gradient-to-tl from-rose-600 via-fuchsia-400 to-violet-600 inline">
+                <span className="block xl:inline text-zinc-800 dark:text-slate-200">
+                  We Modernize
+                </span>{' '}
+                <span className="text-violet-600 dark:text-transparent bg-clip-text bg-gradient-to-tl from-rose-600 via-fuchsia-400 to-violet-600 inline">
                   Marketing Flows
                 </span>
               </h1>

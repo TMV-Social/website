@@ -1,8 +1,9 @@
+import React from 'react';
 import {Fragment} from 'react';
 import {Popover, Transition} from '@headlessui/react';
 import {MenuIcon, XIcon} from '@heroicons/react/outline';
-import Image from 'next/image';
 import Link from 'next/link';
+import CalendlyButton from './Calendly';
 
 const navigation = [
   // {name: 'Solutions', href: '#'},
@@ -24,14 +25,37 @@ export default function HeroMenu() {
               <span className="sr-only">TMV Social</span>
               <Link href="/">
                 <a>
-                  <Image
-                    className="h-8 w-auto sm:h-10"
-                    src="https://tailwindui.com/img/logos/workflow-mark-indigo-600.svg"
-                    alt="TMV Social Logo"
-                    layout="intrinsic"
-                    width={40}
-                    height={40}
-                  />
+                  <svg
+                    id="Layer_2"
+                    data-name="Layer 2"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 300.62 300.62"
+                    className="h-12 w-auto md:h-16"
+                  >
+                    <g id="Layer_1-2" data-name="Layer 1">
+                      <g>
+                        <rect fill="#2e4cff" width="300.62" height="300.62" />
+                        <g>
+                          <path
+                            fill="#fff"
+                            d="M46.66,167.6v-27.56h-6.37v-15.6h6.37v-17.16h18.2v17.16h16.25v15.6h-16.25v25.87c0,7.54,4.03,10.66,10.4,10.66,1.43,0,2.73-.13,4.03-.65v15.86c-1.69,.65-4.16,1.04-7.02,1.04-16.51,0-25.61-8.45-25.61-25.22Z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="M179.73,191.78h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.42c0-15.34,12.22-26,27.69-26,8.32,0,14.95,3.12,19.24,8.58,4.55-5.46,11.31-8.58,19.5-8.58,15.6,0,26.91,10.66,26.91,26v43.42Z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="M200.73,191.78l-21.06-67.34h19.11l14.04,51.48h.52l13.91-51.48h18.98l-20.93,67.34h-24.57Z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="M239.4,182.94c0-5.72,4.81-10.4,10.53-10.4s10.4,4.68,10.4,10.4-4.81,10.4-10.4,10.4-10.53-4.68-10.53-10.4Z"
+                          />
+                        </g>
+                      </g>
+                    </g>
+                  </svg>
                 </a>
               </Link>
               <div className="-mr-2 flex items-center md:hidden">
@@ -45,16 +69,15 @@ export default function HeroMenu() {
           <div className="hidden md:block md:ml-10 md:pr-4 md:space-x-8">
             {navigation.map((item) => (
               <Link href={item.href} key={item.name}>
-                <a className="font-medium text-slate-500 dark:text-slate-300 dark:hover:text-gray-300 hover:text-gray-900">
+                <a className="font-medium text-slate-500 dark:text-slate-300 dark:hover:text-gray-400 hover:text-gray-900">
                   {item.name}
                 </a>
               </Link>
             ))}
-            <Link href="/contact">
-              <a className="font-medium text-indigo-600 hover:text-indigo-500 dark:text-violet-400 dark:hover:text-violet-500">
-                Discovery
-              </a>
-            </Link>
+            <CalendlyButton
+              buttontext="Schedule a Meeting"
+              className="font-medium text-blue-600 hover:text-blue-800 dark:text-amber-400 dark:hover:text-orange-500"
+            />
           </div>
         </nav>
       </div>
@@ -75,14 +98,37 @@ export default function HeroMenu() {
           <div className="dark:bg-black rounded-lg shadow-md bg-white ring-1 ring-black ring-opacity-5 overflow-hidden">
             <div className="px-5 pt-4 flex items-center justify-between">
               <div>
-                <Image
-                  className="h-8 w-auto"
-                  src="https://tailwindui.com/img/logos/workflow-mark-indigo-600.svg"
-                  alt="TMV Social Logo"
-                  layout="intrinsic"
-                  width={40}
-                  height={40}
-                />
+                <svg
+                  id="Layer_2"
+                  data-name="Layer 2"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 300.62 300.62"
+                  className="h-12 w-auto md:h-16"
+                >
+                  <g id="Layer_1-2" data-name="Layer 1">
+                    <g>
+                      <rect fill="#2e4cff" width="300.62" height="300.62" />
+                      <g>
+                        <path
+                          fill="#fff"
+                          d="M46.66,167.6v-27.56h-6.37v-15.6h6.37v-17.16h18.2v17.16h16.25v15.6h-16.25v25.87c0,7.54,4.03,10.66,10.4,10.66,1.43,0,2.73-.13,4.03-.65v15.86c-1.69,.65-4.16,1.04-7.02,1.04-16.51,0-25.61-8.45-25.61-25.22Z"
+                        />
+                        <path
+                          fill="#fff"
+                          d="M179.73,191.78h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.42c0-15.34,12.22-26,27.69-26,8.32,0,14.95,3.12,19.24,8.58,4.55-5.46,11.31-8.58,19.5-8.58,15.6,0,26.91,10.66,26.91,26v43.42Z"
+                        />
+                        <path
+                          fill="#fff"
+                          d="M200.73,191.78l-21.06-67.34h19.11l14.04,51.48h.52l13.91-51.48h18.98l-20.93,67.34h-24.57Z"
+                        />
+                        <path
+                          fill="#fff"
+                          d="M239.4,182.94c0-5.72,4.81-10.4,10.53-10.4s10.4,4.68,10.4,10.4-4.81,10.4-10.4,10.4-10.53-4.68-10.53-10.4Z"
+                        />
+                      </g>
+                    </g>
+                  </g>
+                </svg>
               </div>
               <div className="-mr-2">
                 <Popover.Button className="dark:bg-black bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
@@ -100,11 +146,10 @@ export default function HeroMenu() {
                 </Link>
               ))}
             </div>
-            <Link href="/contact">
-              <a className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100">
-                Discovery
-              </a>
-            </Link>
+            <CalendlyButton
+              buttontext="Schedule a Meeting"
+              className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100"
+            />
           </div>
         </Popover.Panel>
       </Transition>
