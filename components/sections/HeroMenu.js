@@ -3,7 +3,7 @@ import {Fragment} from 'react';
 import {Popover, Transition} from '@headlessui/react';
 import {MenuIcon, XIcon} from '@heroicons/react/outline';
 import Link from 'next/link';
-import CalendlyButton from './Calendly';
+import CalendlyButton from '../Calendly';
 
 const navigation = [
   // {name: 'Solutions', href: '#'},
@@ -76,7 +76,7 @@ export default function HeroMenu() {
             ))}
             <CalendlyButton
               buttontext="Schedule a Meeting"
-              className="font-medium text-blue-600 hover:text-blue-800 dark:text-amber-400 dark:hover:text-orange-500"
+              className="font-medium text-blue-600 hover:text-blue-800 dark:text-amber-400 dark:hover:text-orange-400"
             />
           </div>
         </nav>

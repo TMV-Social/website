@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Container from '../container';
 import React from 'react';
-import CalendlyButton from './Calendly';
+import CalendlyButton from '../Calendly';
 
 export default function CTA() {
   return (

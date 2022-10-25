@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import CalendlyButton from './Calendly';
+import CalendlyButton from '../Calendly';
 
 export default function TechCloud() {
   return (

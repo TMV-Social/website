@@ -5,7 +5,6 @@ const people = [
   {
     name: 'Cody Tucker',
     role: 'Founder / CEO',
-    //imageUrl: future dynamic image,
     imageAlt: 'image of Cody Tucker founder of TMV Social',
     bio: 'Cody is a creative professional with over a decade of experience in web design, advertising, sales, and marketing.',
     twitterUrl: 'https://twitter.com/theCodyWTucker',
@@ -51,7 +50,7 @@ export default function Team() {
                       <div className="space-y-4">
                         <div className="text-lg leading-6 font-medium space-y-1">
                           <h3>{person.name}</h3>
-                          <p className="dark:text-violet-500 text-indigo-600">{person.role}</p>
+                          <p className="dark:text-violet-400 text-indigo-600">{person.role}</p>
                         </div>
                         <div className="text-lg">
                           <p className="dark:text-gray-400 text-gray-500">{person.bio}</p>
