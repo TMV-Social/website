@@ -1,18 +1,18 @@
 {
-  "name": "3750-marketing-hub",
+  "name": "tmv-website",
   "version": "1.0.1",
   "description": "marketing-site",
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TMV-Social/3750-marketing-hub.git"
+    "url": "git+https://github.com/TMV-Social/website.git"
   },
   "author": "Cody Tucker <cody@tmvsocial.com>",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/TMV-Social/3750-marketing-hub/issues"
+    "url": "https://github.com/TMV-Social/website/issues"
   },
-  "homepage": "https://github.com/TMV-Social/3750-marketing-hub#readme",
+  "homepage": "https://github.com/TMV-Social/website#readme",
   "private": true,
   "scripts": {
     "dev": "next",
@@ -25,7 +25,7 @@
     "@heroicons/react": "^1.0.6",
     "classnames": "2.3.1",
     "mongodb": "^4.8.1",
-    "next": "latest",
+    "next": "^13.0.0",
     "next-seo": "^5.5.0",
     "react": "^18.2.0",
     "react-calendly": "^4.0.1",
@@ -34,8 +34,8 @@
     "sharp": "^0.30.7"
   },
   "devDependencies": {
-    "@tailwindcss/forms": "^0.5.2",
     "@tailwindcss/aspect-ratio": "^0.4.0",
+    "@tailwindcss/forms": "^0.5.2",
     "autoprefixer": "^10.4.7",
     "eslint": "8.20.0",
     "eslint-config-next": "12.2.3",
