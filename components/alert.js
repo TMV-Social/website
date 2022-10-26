@@ -26,10 +26,12 @@ export default function Alert({preview}) {
           ) : (
             <>
               We&apos;re rebranding! www.themastermindvision.com is now tmvsocial.com -{' '}
-              <Link href={`https://codywtucker.com/tmv-social-rebranding-write-up/`}>
-                <a className="underline hover:text-success duration-200 transition-colors">
+              <Link
+                href={`https://codywtucker.com/tmv-social-rebranding-write-up/`}
+                className="underline hover:text-success duration-200 transition-colors">
+                
                   read more here
-                </a>
+                
               </Link>
               .
             </>

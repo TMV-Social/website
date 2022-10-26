@@ -1,4 +1,4 @@
-import Image from 'next/future/image';
+import Image from 'next/image';
 import mariahTestimonyPic from '../../public/Mariah-Brunz2.jpg';
 import victorTestimonyPic from '../../public/Victor-Jenkins.jpg';
 

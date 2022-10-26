@@ -1,5 +1,5 @@
 import {ExternalLinkIcon} from '@heroicons/react/solid';
-import Image from 'next/future/image';
+import Image from 'next/image';
 import ctaHelpingPic from '../../public/cta-image.webp';
 
 export default function CTA2() {
