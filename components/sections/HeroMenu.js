@@ -24,10 +24,10 @@ export default function HeroMenu() {
             <div className="flex items-center justify-between w-full md:w-auto">
               <span className="sr-only">TMV Social</span>
               <Link href="/">
-
                 <svg
                   id="Layer_2"
                   data-name="Layer 2"
+                  title="TMV Logo - home page"
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 300.62 300.62"
                   className="h-12 w-auto md:h-16"
@@ -56,7 +56,6 @@ export default function HeroMenu() {
                     </g>
                   </g>
                 </svg>
-
               </Link>
               <div className="-mr-2 flex items-center md:hidden">
                 <Popover.Button className="dark:bg-black bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
@@ -68,14 +67,13 @@ export default function HeroMenu() {
           </div>
           <div className="hidden md:block md:ml-10 md:pr-4 md:space-x-8">
             {navigation.map((item) => (
-              (<Link
+              <Link
                 href={item.href}
                 key={item.name}
-                className="font-medium text-slate-500 dark:text-slate-300 dark:hover:text-gray-400 hover:text-gray-900">
-
+                className="font-medium text-slate-500 dark:text-slate-300 dark:hover:text-gray-400 hover:text-gray-900"
+              >
                 {item.name}
-
-              </Link>)
+              </Link>
             ))}
             <CalendlyButton
               buttontext="Schedule a Meeting"
@@ -142,22 +140,20 @@ export default function HeroMenu() {
             </div>
             <div className="px-12 pt-2 pb-3 space-y-1 text-right">
               {navigation.map((item) => (
-                (<Link
+                <Link
                   href={item.href}
                   key={item.name}
-                  className="dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-300 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50">
-
+                  className="dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-300 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
+                >
                   {item.name}
-
-                </Link>)
+                </Link>
               ))}
             </div>
             <Link
               href="/contact"
-              className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100">
-              
-                Discovery Form
-              
+              className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100"
+            >
+              Discovery Form
             </Link>
           </div>
         </Popover.Panel>

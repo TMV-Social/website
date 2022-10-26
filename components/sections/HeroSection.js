@@ -60,8 +60,6 @@ export default function HeroSection() {
           src={headerPic}
           alt="image of two people coding"
           priority
-          width={768}
-          height={583}
           placeholder="blur"
         />
       </div>
