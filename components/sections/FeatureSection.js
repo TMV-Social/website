@@ -1,9 +1,9 @@
 import {
-  AnnotationIcon,
+  BoltIcon,
+  BuildingStorefrontIcon,
   GlobeAltIcon,
-  LightningBoltIcon,
   ScaleIcon,
-} from '@heroicons/react/outline';
+} from '@heroicons/react/24/outline'
 
 export default function FeatureSection() {
   const features = [
@@ -23,44 +23,45 @@ export default function FeatureSection() {
       title: 'BI, CRM, and Martech',
       description:
         'Understand more with Business Intelligence, and do more with your CRM. We understand Martech acronyms and develop marketing tech.',
-      icon: AnnotationIcon,
+      icon: BuildingStorefrontIcon,
     },
     {
       title: 'Performance Based Advertising',
       description:
         'Gain market share and only pay when you get results. We lead in the planning and implementation of conversion objective paid campaigns.',
-      icon: LightningBoltIcon,
+      icon: BoltIcon,
     },
-  ];
+  ]
   return (
     <div id="services" className="py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 sm:m lg:px-8">
+      <div className="sm:m mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="lg:text-center">
-          <h2 className="text-base dark:text-violet-400 text-indigo-600 font-semibold tracking-wide uppercase">
+          <h2 className="text-base font-semibold uppercase tracking-wide text-indigo-600 dark:text-violet-400">
             We Are Marketing Consultants for Hire
           </h2>
-          <p className="mt-2 text-3xl leading-8 font-bold tracking-tight dark:text-slate-200 text-gray-900 sm:text-4xl">
+          <p className="mt-2 text-3xl font-bold leading-8 tracking-tight text-gray-900 dark:text-slate-200 sm:text-4xl">
             Growth causes marketing lag. We create modern solutions.
           </p>
-          <p className="mt-4 pb-4 max-w-2xl text-lg dark:text-gray-400 text-gray-500 lg:mx-auto">
-            When business is good, marketing takes a back seat, it becomes a task list, and no one
-            thinks big picture. We modernize marketing solutions to destroy bottlenecks.
+          <p className="mt-4 max-w-2xl pb-4 text-lg text-gray-500 dark:text-gray-400 lg:mx-auto">
+            When business is good, marketing takes a back seat, it becomes a
+            task list, and no one thinks big picture. We modernize marketing
+            solutions to destroy bottlenecks.
           </p>
         </div>
 
         <div className="mt-10">
-          <dl className="space-y-24 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+          <dl className="space-y-24 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10 md:space-y-0">
             {features.map((feature) => (
               <div key={feature.title} className="relative">
                 <dt>
-                  <div className="absolute flex items-center justify-center h-12 w-12 rounded-md bg-indigo-600 text-white">
+                  <div className="absolute flex h-12 w-12 items-center justify-center rounded-md bg-indigo-600 text-white">
                     <feature.icon className="h-6 w-6" aria-hidden="true" />
                   </div>
-                  <h3 className="ml-16 text-2xl leading-6 font-medium text-gray-900 dark:text-slate-200">
+                  <h3 className="ml-16 text-2xl font-medium leading-6 text-gray-900 dark:text-slate-200">
                     {feature.title}
                   </h3>
                 </dt>
-                <dd className="mt-2 ml-16 text-base dark:text-gray-400 text-gray-500">
+                <dd className="mt-2 ml-16 text-base text-gray-500 dark:text-gray-400">
                   {feature.description}
                 </dd>
               </div>
@@ -69,5 +70,5 @@ export default function FeatureSection() {
         </div>
       </div>
     </div>
-  );
+  )
 }

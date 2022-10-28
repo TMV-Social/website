@@ -1,20 +1,20 @@
-import {useState} from 'react';
-import {useRouter} from 'next/router';
+import { useRouter } from 'next/router'
+import { useState } from 'react'
 
 function Form() {
-  const [firstName, setFirstName] = useState('');
-  const [lastName, setLastName] = useState('');
-  const [email, setEmail] = useState('');
-  const [company, setCompany] = useState('');
-  const [phone, setPhone] = useState('');
-  const [message, setMessage] = useState('');
-  const [budget, setBudget] = useState('');
-  const [referredBy, setReferredBy] = useState('');
-  const router = useRouter();
+  const [firstName, setFirstName] = useState('')
+  const [lastName, setLastName] = useState('')
+  const [email, setEmail] = useState('')
+  const [company, setCompany] = useState('')
+  const [phone, setPhone] = useState('')
+  const [message, setMessage] = useState('')
+  const [budget, setBudget] = useState('')
+  const [referredBy, setReferredBy] = useState('')
+  const router = useRouter()
 
   const handleSubmit = async (event) => {
-    event.preventDefault();
-    router.push(`/thank-you`);
+    event.preventDefault()
+    router.push(`/thank-you`)
 
     const lead = {
       firstName,
@@ -25,7 +25,7 @@ function Form() {
       message,
       budget,
       referredBy,
-    };
+    }
 
     const response = await fetch('/api/db', {
       method: 'POST',
@@ -34,20 +34,20 @@ function Form() {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify(lead),
-    });
-    const data = await response.json();
-    console.log(data);
+    })
+    const data = await response.json()
+    console.log(data)
 
     //clearing the form
-    setFirstName('');
-    setLastName('');
-    setEmail('');
-    setCompany('');
-    setPhone('');
-    setMessage('');
-    setBudget('');
-    setReferredBy('');
-  };
+    setFirstName('')
+    setLastName('')
+    setEmail('')
+    setCompany('')
+    setPhone('')
+    setMessage('')
+    setBudget('')
+    setReferredBy('')
+  }
   return (
     <form
       id="contactForm"
@@ -58,7 +58,7 @@ function Form() {
       <div>
         <label
           htmlFor="firstName"
-          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          className="block text-lg font-medium text-gray-700 dark:text-gray-400"
         >
           First name
         </label>
@@ -71,14 +71,14 @@ function Form() {
             onChange={(e) => setFirstName(e.target.value)}
             autoComplete="given-name"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
+            className="mb-3 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
       <div>
         <label
           htmlFor="lastName"
-          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          className="block text-lg font-medium text-gray-700 dark:text-gray-400"
         >
           Last name
         </label>
@@ -91,14 +91,14 @@ function Form() {
             onChange={(e) => setLastName(e.target.value)}
             autoComplete="family-name"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
+            className="mb-3 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
       <div className="sm:col-span-2">
         <label
           htmlFor="email"
-          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          className="block text-lg font-medium text-gray-700 dark:text-gray-400"
         >
           Email
         </label>
@@ -111,14 +111,14 @@ function Form() {
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
+            className="mb-3 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
       <div className="sm:col-span-2">
         <label
           htmlFor="company"
-          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          className="block text-lg font-medium text-gray-700 dark:text-gray-400"
         >
           Company
         </label>
@@ -131,7 +131,7 @@ function Form() {
             onChange={(e) => setCompany(e.target.value)}
             autoComplete="organization"
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
+            className="mb-3 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
@@ -139,7 +139,7 @@ function Form() {
         <div className="flex justify-between">
           <label
             htmlFor="phone"
-            className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+            className="block text-lg font-medium text-gray-700 dark:text-gray-400"
           >
             Phone
           </label>
@@ -154,7 +154,7 @@ function Form() {
             autoComplete="tel"
             required
             aria-describedby="phone-description"
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border-gray-300 rounded-md mb-3"
+            className="mb-3 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
@@ -162,7 +162,7 @@ function Form() {
         <div className="flex justify-between">
           <label
             htmlFor="message"
-            className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+            className="block text-lg font-medium text-gray-700 dark:text-gray-400"
           >
             How can we help?
           </label>
@@ -176,12 +176,12 @@ function Form() {
             aria-describedby="how-can-we-help-description"
             rows={4}
             required
-            className="block w-full shadow-sm sm:text-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 border border-gray-300 rounded-md mb-3"
+            className="mb-3 block w-full rounded-md border border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
-      <fieldset className="sm:col-span-2 mb-3">
-        <legend className="block text-lg font-medium dark:text-gray-400 text-gray-700">
+      <fieldset className="mb-3 sm:col-span-2">
+        <legend className="block text-lg font-medium text-gray-700 dark:text-gray-400">
           Expected budget
         </legend>
         <div className="mt-4 grid grid-cols-1 gap-y-4">
@@ -192,10 +192,10 @@ function Form() {
               onChange={(e) => setBudget(e.target.value)}
               defaultValue="under_5k"
               type="radio"
-              className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
+              className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500 dark:border-neutral-600 dark:bg-neutral-900"
             />
             <label htmlFor="budget-under-5k" className="ml-3">
-              <span className="block text-lg dark:text-gray-400 text-gray-700">
+              <span className="block text-lg text-gray-700 dark:text-gray-400">
                 Less than $5K
               </span>
             </label>
@@ -207,10 +207,12 @@ function Form() {
               onChange={(e) => setBudget(e.target.value)}
               defaultValue="5k-10k"
               type="radio"
-              className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
+              className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500 dark:border-neutral-600 dark:bg-neutral-900"
             />
             <label htmlFor="budget-5k-10k" className="ml-3">
-              <span className="block text-lg dark:text-gray-400 text-gray-700">$5K – $10K</span>
+              <span className="block text-lg text-gray-700 dark:text-gray-400">
+                $5K – $10K
+              </span>
             </label>
           </div>
           <div className="flex items-center">
@@ -220,10 +222,12 @@ function Form() {
               onChange={(e) => setBudget(e.target.value)}
               defaultValue="10k-25k"
               type="radio"
-              className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
+              className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500 dark:border-neutral-600 dark:bg-neutral-900"
             />
             <label htmlFor="budget-10k-25k" className="ml-3">
-              <span className="block text-lg dark:text-gray-400 text-gray-700">$10K – $25K</span>
+              <span className="block text-lg text-gray-700 dark:text-gray-400">
+                $10K – $25K
+              </span>
             </label>
           </div>
           <div className="flex items-center">
@@ -233,10 +237,12 @@ function Form() {
               onChange={(e) => setBudget(e.target.value)}
               defaultValue="over_25k"
               type="radio"
-              className="focus:ring-indigo-500 h-4 w-4 text-indigo-600 dark:border-neutral-600 dark:bg-neutral-900 border-gray-300"
+              className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500 dark:border-neutral-600 dark:bg-neutral-900"
             />
             <label htmlFor="budget-over-25k" className="ml-3">
-              <span className="block text-lg dark:text-gray-400 text-gray-700">$25K+</span>
+              <span className="block text-lg text-gray-700 dark:text-gray-400">
+                $25K+
+              </span>
             </label>
           </div>
         </div>
@@ -244,7 +250,7 @@ function Form() {
       <div className="sm:col-span-2">
         <label
           htmlFor="referredBy"
-          className="block text-lg font-medium dark:text-gray-400 text-gray-700"
+          className="block text-lg font-medium text-gray-700 dark:text-gray-400"
         >
           How did you hear about us?
         </label>
@@ -255,19 +261,19 @@ function Form() {
             id="referredBy"
             value={referredBy}
             onChange={(e) => setReferredBy(e.target.value)}
-            className="shadow-sm dark:text-gray-300 dark:bg-neutral-900 dark:border-gray-600 focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border-gray-300 rounded-md"
+            className="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 dark:border-gray-600 dark:bg-neutral-900 dark:text-gray-300 sm:text-sm"
           />
         </div>
       </div>
       <div className="text-right sm:col-span-2">
         <button
           type="submit"
-          className="inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+          className="inline-flex justify-center rounded-md border border-transparent bg-indigo-600 py-2 px-4 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2"
         >
           Submit
         </button>
       </div>
     </form>
-  );
+  )
 }
-export default Form;
+export default Form

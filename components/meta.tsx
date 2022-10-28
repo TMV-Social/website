@@ -1,9 +1,13 @@
-import Head from 'next/head';
+import Head from 'next/head'
 
 export default function Meta() {
   return (
     <Head>
-      <meta name="msapplication-TileColor" content="#000000" key="msapplication-TileColor" />
+      <meta
+        name="msapplication-TileColor"
+        content="#000000"
+        key="msapplication-TileColor"
+      />
       <meta
         name="msapplication-config"
         content="/favicon/browserconfig.xml"
@@ -37,7 +41,11 @@ export default function Meta() {
         color="#000000"
         key="mask-icon"
       />
-      <link rel="shortcut icon" href="/favicon/favicon.ico" key="shortcut icon" />
+      <link
+        rel="shortcut icon"
+        href="/favicon/favicon.ico"
+        key="shortcut icon"
+      />
     </Head>
-  );
+  )
 }

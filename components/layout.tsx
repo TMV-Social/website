@@ -1,9 +1,10 @@
-import Alert from './alert';
-import Footer from './footer';
-import Meta from './meta';
-import React from 'react';
+import React from 'react'
 
-export default function Layout({preview, children}) {
+import Alert from './blog/alert'
+import Footer from './footer'
+import Meta from './meta'
+
+export default function Layout({ preview, children }) {
   return (
     <>
       <Meta />
@@ -13,5 +14,5 @@ export default function Layout({preview, children}) {
       </div>
       <Footer />
     </>
-  );
+  )
 }

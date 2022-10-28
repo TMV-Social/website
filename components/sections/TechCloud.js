@@ -1,39 +1,39 @@
-import Link from 'next/link';
-import CalendlyButton from '../Calendly';
+import Link from 'next/link'
+
+import CalendlyButton from '../Calendly'
 
 export default function TechCloud() {
   return (
     <div className="">
-      <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
-        <div className="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
+      <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
+        <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
           <div>
-            <h2 className="text-3xl font-extrabold dark:text-white text-gray-900 sm:text-4xl">
+            <h2 className="text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
               Need tech stack advice?
             </h2>
-            <p className="mt-3 max-w-3xl text-lg dark:text-gray-400 text-gray-500">
-              Request guides, training, and comparisons, or contact us for on-site training and
-              documentation.
+            <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
+              Request guides, training, and comparisons, or contact us for
+              on-site training and documentation.
             </p>
             <div className="mt-8 sm:flex">
               <div className="rounded-md shadow">
                 <CalendlyButton
-                  className="hidden sm:flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700"
+                  className="hidden items-center justify-center rounded-md border border-transparent bg-indigo-600 px-5 py-3 text-base font-medium text-white hover:bg-indigo-700 sm:flex"
                   buttontext="Let's Talk"
                 />
               </div>
               <div className="mt-3 sm:mt-0 sm:ml-3">
                 <Link
                   href="/contact"
-                  className="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md dark:border-slate-700 dark:text-violet-400 dark:bg-slate-800 dark:hover:bg-slate-700 text-indigo-700 bg-white hover:bg-indigo-200">
-                  
-                    Contact Us
-                  
+                  className="flex items-center justify-center rounded-md border border-transparent bg-white px-5 py-3 text-base font-medium text-indigo-700 hover:bg-indigo-200 dark:border-slate-700 dark:bg-slate-800 dark:text-violet-400 dark:hover:bg-slate-700"
+                >
+                  Contact Us
                 </Link>
               </div>
             </div>
           </div>
           <div className="mt-8 grid grid-cols-2 gap-0.5 md:grid-cols-3 lg:mt-0 lg:grid-cols-2">
-            <div className="col-span-1 flex justify-center py-6 px-6 dark:bg-zinc-900 bg-gray-50">
+            <div className="col-span-1 flex justify-center bg-gray-50 py-6 px-6 dark:bg-zinc-900">
               <svg className="sanity h-16" viewBox="0 0 512 104">
                 <polygon
                   fill="#F37368"
@@ -77,14 +77,17 @@ export default function TechCloud() {
                 ></path>
               </svg>
             </div>
-            <div className="col-span-1 flex justify-center py-6 px-6 dark:bg-zinc-900 bg-gray-50">
-              <svg className="nextjs fill-current dark:text-zinc-300 h-16" viewBox="0 0 512 309">
+            <div className="col-span-1 flex justify-center bg-gray-50 py-6 px-6 dark:bg-zinc-900">
+              <svg
+                className="nextjs h-16 fill-current dark:text-zinc-300"
+                viewBox="0 0 512 309"
+              >
                 <path d="M120.81043,80.5613102 L217.378325,80.5613102 L217.378325,88.2366589 L129.662487,88.2366589 L129.662487,146.003758 L212.147564,146.003758 L212.147564,153.679106 L129.662487,153.679106 L129.662487,217.101725 L218.384241,217.101725 L218.384241,224.777073 L120.81043,224.777073 L120.81043,80.5613102 Z M226.0292,80.5613102 L236.289538,80.5613102 L281.756922,143.983929 L328.230222,80.5613102 L391.441486,0 L287.591232,150.649363 L341.105941,224.777073 L330.443237,224.777073 L281.756922,157.314798 L232.869425,224.777073 L222.407904,224.777073 L276.324978,150.649363 L226.0292,80.5613102 Z M344.928421,88.2366588 L344.928421,80.5613102 L454.975585,80.5613102 L454.975585,88.2366589 L404.27744,88.2366589 L404.27744,224.777073 L395.425382,224.777073 L395.425382,88.2366589 L344.928421,88.2366588 Z M1.42108547e-14,80.5613102 L11.0650714,80.5613102 L163.64593,308.884007 L100.591558,224.777073 L9.25442331,91.4683847 L8.85205708,224.777073 L1.42108547e-14,224.777073 L1.42108547e-14,80.5613102 Z M454.083705,214.785469 C452.275167,214.785469 450.918762,213.38418 450.918762,211.573285 C450.918762,209.762388 452.275167,208.361099 454.083705,208.361099 C455.913774,208.361099 457.248648,209.762388 457.248648,211.573285 C457.248648,213.38418 455.913774,214.785469 454.083705,214.785469 Z M462.781915,206.334618 L467.518563,206.334618 C467.583153,208.900055 469.456284,210.624719 472.212151,210.624719 C475.290972,210.624719 477.03492,208.770705 477.03492,205.29982 L477.03492,183.310363 L481.85769,183.310363 L481.85769,205.321379 C481.85769,211.573285 478.240613,215.173518 472.255212,215.173518 C466.635824,215.173518 462.781915,211.681076 462.781915,206.334618 Z M488.166045,206.054362 L492.945754,206.054362 C493.354828,209.007848 496.239878,210.883419 500.395211,210.883419 C504.270652,210.883419 507.11264,208.878498 507.11264,206.119036 C507.11264,203.747625 505.304102,202.324777 501.191828,201.354653 L497.187209,200.384531 C491.56782,199.069474 489.005723,196.353129 489.005723,191.782772 C489.005723,186.24229 493.527071,182.555823 500.30909,182.555823 C506.617445,182.555823 511.224912,186.24229 511.504805,191.480955 L506.811217,191.480955 C506.359083,188.613703 503.861576,186.824365 500.244499,186.824365 C496.43365,186.824365 493.893085,188.656819 493.893085,191.459398 C493.893085,193.679901 495.52938,194.95184 499.577063,195.900406 L503.000368,196.741178 C509.373314,198.228702 512,200.815695 512,205.493846 C512,211.443935 507.392533,215.173518 500.029197,215.173518 C493.139526,215.173518 488.51053,211.6164 488.166045,206.054362 Z"></path>
               </svg>
             </div>
-            <div className="col-span-1 flex justify-center py-6 px-6 dark:bg-zinc-900 bg-gray-50">
+            <div className="col-span-1 flex justify-center bg-gray-50 py-6 px-6 dark:bg-zinc-900">
               <svg
-                className="hubspot h-16 fill-current dark:text-zinc-300 text-zinc-600"
+                className="hubspot h-16 fill-current text-zinc-600 dark:text-zinc-300"
                 viewBox="0 0 512 149"
               >
                 <path d="M0.06,27.679 L17.912,27.679 L17.912,67.341 L55.563,67.341 L55.563,27.679 L73.438,27.679 L73.438,125.037 L55.563,125.037 L55.563,84.542 L17.912,84.542 L17.912,125.037 L0.06,125.037 L0.06,27.679 L0.06,27.679 Z"></path>
@@ -99,7 +102,7 @@ export default function TechCloud() {
                 ></path>
               </svg>
             </div>
-            <div className="col-span-1 flex justify-center py-6 px-6 dark:bg-zinc-900 bg-gray-50">
+            <div className="col-span-1 flex justify-center bg-gray-50 py-6 px-6 dark:bg-zinc-900">
               <svg className="zoho h-16" viewBox="0 0 512 177">
                 <defs>
                   <linearGradient
@@ -222,7 +225,7 @@ export default function TechCloud() {
                 </g>
               </svg>
             </div>
-            <div className="col-span-1 flex justify-center py-6 px-6 dark:bg-zinc-900 bg-gray-50">
+            <div className="col-span-1 flex justify-center bg-gray-50 py-6 px-6 dark:bg-zinc-900">
               <svg
                 className="google-analytics h-16 fill-current text-zinc-500 dark:text-zinc-300"
                 viewBox="26 -29 310 60"
@@ -260,7 +263,7 @@ export default function TechCloud() {
                 </g>
               </svg>
             </div>
-            <div className="col-span-1 flex justify-center py-6 px-6 dark:bg-zinc-900 bg-gray-50">
+            <div className="col-span-1 flex justify-center bg-gray-50 py-6 px-6 dark:bg-zinc-900">
               <svg className="segment h-16" viewBox="0 0 360 78">
                 <defs>
                   <path id="a" d="M78.802 32.94H0V.495h78.802z" />
@@ -304,5 +307,5 @@ export default function TechCloud() {
         </div>
       </div>
     </div>
-  );
+  )
 }

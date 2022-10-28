@@ -1,0 +1,92 @@
+import { ArticleJsonLd, NextSeo } from 'next-seo'
+
+import HeroPost from '../../components/blog/hero-post'
+import Intro from '../../components/blog/intro'
+import MoreStories from '../../components/blog/more-stories'
+import Container from '../../components/container'
+import Layout from '../../components/layout'
+import { indexQuery, settingsQuery } from '../../lib/queries'
+import { usePreviewSubscription } from '../../lib/sanity'
+import { getClient, overlayDrafts } from '../../lib/sanity.server'
+
+export default function Index({
+  allPosts: initialAllPosts,
+  preview,
+  blogSettings,
+}) {
+  const { data: allPosts } = usePreviewSubscription(indexQuery, {
+    initialData: initialAllPosts,
+    enabled: preview,
+  })
+  const [heroPost, ...morePosts] = allPosts || []
+  const { title = 'Blog.' } = blogSettings || {}
+
+  return (
+    <>
+      <NextSeo
+        title="Resources"
+        description="TMV's Blog on MarTech, development and culture."
+        canonical="https://tmvsocial.com/blog"
+        openGraph={{
+          url: 'https://tmvsocial.com/blog',
+          title: 'Resources',
+          description: "TMV's Blog on MarTech, development and culture.",
+          images: [
+            {
+              url: '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
+              width: 1200,
+              height: 800,
+              alt: 'image of a person infront of a whiteboard',
+              type: 'image/jpg',
+            },
+          ],
+        }}
+      />
+      <ArticleJsonLd
+        type="Blog"
+        url="https://tmvsocial.com/blog"
+        title="Resources"
+        images={['/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg']}
+        authorName="Cody W Tucker"
+        description="TMV's Blog on MarTech, development and culture."
+        datePublished={heroPost.date}
+      />
+      <Layout preview={preview}>
+        <Container>
+          <Intro />
+          {heroPost && (
+            <HeroPost
+              title={heroPost.title}
+              coverImage={heroPost.coverImage}
+              date={heroPost.date}
+              author={heroPost.author}
+              slug={heroPost.slug}
+              excerpt={heroPost.excerpt}
+            />
+          )}
+          {morePosts.length > 0 && <MoreStories posts={morePosts} />}
+        </Container>
+      </Layout>
+    </>
+  )
+}
+
+export async function getStaticProps({ preview = false }) {
+  /* check if the project id has been defined by fetching the vercel envs */
+  if (process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) {
+    const allPosts = overlayDrafts(await getClient(preview).fetch(indexQuery))
+    const blogSettings = await getClient(preview).fetch(settingsQuery)
+
+    return {
+      props: { allPosts, preview, blogSettings },
+      // If webhooks isn't setup then attempt to re-generate in 1 minute intervals
+      revalidate: process.env.SANITY_REVALIDATE_SECRET ? undefined : 60,
+    }
+  }
+
+  /* when the client isn't set up */
+  return {
+    props: {},
+    revalidate: undefined,
+  }
+}

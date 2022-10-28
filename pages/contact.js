@@ -1,8 +1,10 @@
-import {NextSeo, LocalBusinessJsonLd} from 'next-seo';
-import Form from '../components/form';
-import Image from 'next/image';
-import Head from 'next/head';
-import Testimony from '../components/sections/Testimonies';
+import Head from 'next/head'
+import Image from 'next/image'
+import { LocalBusinessJsonLd, NextSeo } from 'next-seo'
+
+import Footer from '../components/footer'
+import Form from '../components/form'
+import Testimony from '../components/sections/Testimonies'
 
 export default function Contact() {
   return (
@@ -14,9 +16,21 @@ export default function Contact() {
           content="5400 Coal Chute Rd"
           key="street_address"
         />
-        <meta property="business:contact_data:locality" content="Kearney" key="locality" />
-        <meta property="business:contact_data:region" content="NE" key="region" />
-        <meta property="business:contact_data:postal_code" content="68847" key="postal_code" />
+        <meta
+          property="business:contact_data:locality"
+          content="Kearney"
+          key="locality"
+        />
+        <meta
+          property="business:contact_data:region"
+          content="NE"
+          key="region"
+        />
+        <meta
+          property="business:contact_data:postal_code"
+          content="68847"
+          key="postal_code"
+        />
         <meta
           property="business:contact_data:country_name"
           content="United States"
@@ -40,8 +54,8 @@ export default function Contact() {
               alt: 'image of a person gesturing infront of computer',
               type: 'image/jpg',
             },
-            {url: '/campaign-creators-8F4EX4Nw1yY-unsplash.jpg'},
-            {url: '/kaleidico-26MJGnCM0Wc-unsplash.jpg'},
+            { url: '/campaign-creators-8F4EX4Nw1yY-unsplash.jpg' },
+            { url: '/kaleidico-26MJGnCM0Wc-unsplash.jpg' },
           ],
         }}
       />
@@ -128,14 +142,13 @@ export default function Contact() {
         ]}
       />
       <>
-        <div className="dark:bg-zinc-900 relative">
+        <div className="relative dark:bg-zinc-900">
           <div className="lg:absolute lg:inset-0">
             <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
               <Image
                 className="h-56 w-full object-cover lg:absolute lg:h-full"
                 src="https://images.unsplash.com/photo-1556761175-4b46a572b786?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1567&q=80"
                 alt=""
-                layout="raw"
                 width={1567}
                 height={1175}
                 priority
@@ -144,29 +157,32 @@ export default function Contact() {
               />
             </div>
           </div>
-          <div className="relative py-16 px-4 sm:py-24 sm:px-6 lg:px-8 lg:max-w-7xl lg:mx-auto lg:py-32 lg:grid lg:grid-cols-2">
+          <div className="relative py-16 px-4 sm:py-24 sm:px-6 lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:px-8 lg:py-32">
             <div className="lg:pr-8">
-              <div className="max-w-md mx-auto sm:max-w-lg lg:mx-0">
-                <h2 className="dark:text-white text-3xl font-extrabold tracking-tight sm:text-4xl">
+              <div className="mx-auto max-w-md sm:max-w-lg lg:mx-0">
+                <h2 className="text-3xl font-extrabold tracking-tight dark:text-white sm:text-4xl">
                   Let&apos;s work together
                 </h2>
-                <p className="mt-4 text-lg dark:text-gray-400 text-gray-500 sm:mt-3">
-                  We&apos;d love to hear from you! Send us a message using the form, or email us.
+                <p className="mt-4 text-lg text-gray-500 dark:text-gray-400 sm:mt-3">
+                  We&apos;d love to hear from you! Send us a message using the
+                  form, or email us.
                 </p>
                 <Form />
-                <hr className="dark:border-zinc-700 border-accent-2 mt-16" />
+                <hr className="border-accent-2 mt-16 dark:border-zinc-700" />
               </div>
             </div>
           </div>
         </div>
         <div className="bg-indigo-700">
-          <div className="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:py-24 lg:px-8">
+          <div className="mx-auto max-w-7xl py-16 px-4 sm:px-6 lg:py-24 lg:px-8">
             <div className="divide-y-2 divide-gray-200">
               <div className="lg:grid lg:grid-cols-3 lg:gap-8">
-                <h2 className="text-2xl font-extrabold sm:text-3xl text-white">Get in touch</h2>
-                <div className="mt-8 grid grid-cols-1 gap-12 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-12 lg:mt-0 lg:col-span-2">
+                <h2 className="text-2xl font-extrabold text-white sm:text-3xl">
+                  Get in touch
+                </h2>
+                <div className="mt-8 grid grid-cols-1 gap-12 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-12 lg:col-span-2 lg:mt-0">
                   <div>
-                    <h3 className="text-xl font-bold md:font-extrabold sm:text-2xl text-white">
+                    <h3 className="text-xl font-bold text-white sm:text-2xl md:font-extrabold">
                       Sales Questions
                     </h3>
                     <dl className="mt-2 text-base text-gray-300">
@@ -183,7 +199,7 @@ export default function Contact() {
                     </dl>
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold md:font-extrabold sm:text-2xl text-white">
+                    <h3 className="text-xl font-bold text-white sm:text-2xl md:font-extrabold">
                       Technical Support
                     </h3>
                     <dl className="mt-2 text-base text-gray-300">
@@ -202,10 +218,14 @@ export default function Contact() {
                 </div>
               </div>
               <div className="mt-16 pt-16 lg:grid lg:grid-cols-3 lg:gap-8">
-                <h2 className="text-2xl font-extrabold sm:text-3xl text-white">Locations</h2>
-                <div className="mt-8 grid grid-cols-1 gap-12 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-12 lg:mt-0 lg:col-span-2">
+                <h2 className="text-2xl font-extrabold text-white sm:text-3xl">
+                  Locations
+                </h2>
+                <div className="mt-8 grid grid-cols-1 gap-12 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-12 lg:col-span-2 lg:mt-0">
                   <div>
-                    <h3 className="text-lg leading-6 font-medium text-white">Nebraksa</h3>
+                    <h3 className="text-lg font-medium leading-6 text-white">
+                      Nebraksa
+                    </h3>
                     <div className="mt-2 text-base text-gray-300">
                       <p>5400 Coal Chute Rd</p>
                       <p className="mt-1">Kearney, NE 68847</p>
@@ -217,7 +237,8 @@ export default function Contact() {
           </div>
         </div>
         <Testimony />
+        <Footer />
       </>
     </>
-  );
+  )
 }

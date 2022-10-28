@@ -1,27 +1,28 @@
-import React from 'react';
-import {Fragment} from 'react';
-import {Popover, Transition} from '@headlessui/react';
-import {MenuIcon, XIcon} from '@heroicons/react/outline';
-import Link from 'next/link';
-import CalendlyButton from '../Calendly';
+import { Popover, Transition } from '@headlessui/react'
+import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
+import Link from 'next/link'
+import React from 'react'
+import { Fragment } from 'react'
+
+import CalendlyButton from '../Calendly'
 
 const navigation = [
   // {name: 'Solutions', href: '#'},
-  {name: 'Services', href: '#services'},
-  {name: 'Contact', href: '/contact'},
-  {name: 'Founder Blog', href: 'https://codywtucker.com/'},
-];
+  { name: 'Services', href: '#services' },
+  { name: 'Contact', href: '/contact' },
+  { name: 'Resources', href: '/resources' },
+]
 
 export default function HeroMenu() {
   return (
     <Popover>
-      <div className="relative pt-6 px-4 sm:px-6 lg:px-8">
+      <div className="relative px-4 pt-6 sm:px-6 lg:px-8">
         <nav
           className="relative flex items-center justify-between sm:h-10 lg:justify-start"
           aria-label="Global"
         >
-          <div className="flex items-center flex-grow flex-shrink-0 lg:flex-grow-0">
-            <div className="flex items-center justify-between w-full md:w-auto">
+          <div className="flex flex-shrink-0 flex-grow items-center lg:flex-grow-0">
+            <div className="flex w-full items-center justify-between md:w-auto">
               <span className="sr-only">TMV Social</span>
               <Link href="/">
                 <svg
@@ -58,19 +59,19 @@ export default function HeroMenu() {
                 </svg>
               </Link>
               <div className="-mr-2 flex items-center md:hidden">
-                <Popover.Button className="dark:bg-black bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
+                <Popover.Button className="inline-flex items-center justify-center rounded-md bg-white p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 dark:bg-black">
                   <span className="sr-only">Open main menu</span>
-                  <MenuIcon className="h-6 w-6" aria-hidden="true" />
+                  <Bars3Icon className="h-6 w-6" aria-hidden="true" />
                 </Popover.Button>
               </div>
             </div>
           </div>
-          <div className="hidden md:block md:ml-10 md:pr-4 md:space-x-8">
+          <div className="hidden md:ml-10 md:block md:space-x-8 md:pr-4">
             {navigation.map((item) => (
               <Link
                 href={item.href}
                 key={item.name}
-                className="font-medium text-slate-500 dark:text-slate-300 dark:hover:text-gray-400 hover:text-gray-900"
+                className="font-medium text-slate-500 hover:text-gray-900 dark:text-slate-300 dark:hover:text-gray-400"
               >
                 {item.name}
               </Link>
@@ -94,10 +95,10 @@ export default function HeroMenu() {
       >
         <Popover.Panel
           focus
-          className="absolute z-10 top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden"
+          className="absolute inset-x-0 top-0 z-10 origin-top-right transform p-2 transition md:hidden"
         >
-          <div className="dark:bg-black rounded-lg shadow-md bg-white ring-1 ring-black ring-opacity-5 overflow-hidden">
-            <div className="px-5 pt-4 flex items-center justify-between">
+          <div className="overflow-hidden rounded-lg bg-white shadow-md ring-1 ring-black ring-opacity-5 dark:bg-black">
+            <div className="flex items-center justify-between px-5 pt-4">
               <div>
                 <svg
                   id="Layer_2"
@@ -132,18 +133,18 @@ export default function HeroMenu() {
                 </svg>
               </div>
               <div className="-mr-2">
-                <Popover.Button className="dark:bg-black bg-white rounded-md p-2 inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
+                <Popover.Button className="inline-flex items-center justify-center rounded-md bg-white p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 dark:bg-black">
                   <span className="sr-only">Close main menu</span>
-                  <XIcon className="h-6 w-6" aria-hidden="true" />
+                  <XMarkIcon className="h-6 w-6" aria-hidden="true" />
                 </Popover.Button>
               </div>
             </div>
-            <div className="px-12 pt-2 pb-3 space-y-1 text-right">
+            <div className="space-y-1 px-12 pt-2 pb-3 text-right">
               {navigation.map((item) => (
                 <Link
                   href={item.href}
                   key={item.name}
-                  className="dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-300 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
+                  className="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-300"
                 >
                   {item.name}
                 </Link>
@@ -151,7 +152,7 @@ export default function HeroMenu() {
             </div>
             <Link
               href="/contact"
-              className="dark:bg-slate-800 dark:hover:bg-indigo-700 dark:text-violet-400 block w-full px-5 py-3 text-center font-medium text-indigo-600 bg-gray-50 hover:bg-gray-100"
+              className="block w-full bg-gray-50 px-5 py-3 text-center font-medium text-indigo-600 hover:bg-gray-100 dark:bg-slate-800 dark:text-violet-400 dark:hover:bg-indigo-700"
             >
               Discovery Form
             </Link>
@@ -159,5 +160,5 @@ export default function HeroMenu() {
         </Popover.Panel>
       </Transition>
     </Popover>
-  );
+  )
 }

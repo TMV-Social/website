@@ -1,29 +1,29 @@
-import Link from 'next/link';
+import Link from 'next/link'
 
 const navigation = {
   solutions: [
-    {name: 'Marketing', href: '#'},
-    {name: 'Analytics', href: '#'},
-    {name: 'Commerce', href: '#'},
-    {name: 'Insights', href: '#'},
+    { name: 'Marketing', href: '#' },
+    { name: 'Analytics', href: '#' },
+    { name: 'Commerce', href: '#' },
+    { name: 'Insights', href: '#' },
   ],
   support: [
-    {name: 'Pricing', href: '#'},
-    {name: 'Documentation', href: '#'},
-    {name: 'Guides', href: '#'},
-    {name: 'API Status', href: '#'},
+    { name: 'Pricing', href: '#' },
+    { name: 'Documentation', href: '#' },
+    { name: 'Guides', href: '#' },
+    { name: 'API Status', href: '#' },
   ],
   company: [
-    {name: 'About', href: '#'},
-    {name: 'Blog', href: '/blog'},
-    {name: 'Jobs', href: '#'},
-    {name: 'Press', href: '#'},
-    {name: 'Partners', href: '#'},
+    { name: 'About', href: '#' },
+    { name: 'Blog', href: '/blog' },
+    { name: 'Jobs', href: '#' },
+    { name: 'Press', href: '#' },
+    { name: 'Partners', href: '#' },
   ],
   legal: [
-    {name: 'Claim', href: '#'},
-    {name: 'Privacy', href: '#'},
-    {name: 'Terms', href: '#'},
+    { name: 'Claim', href: '#' },
+    { name: 'Privacy', href: '#' },
+    { name: 'Terms', href: '#' },
   ],
   social: [
     {
@@ -62,7 +62,7 @@ const navigation = {
       ),
     },
   ],
-};
+}
 
 export default function Footer() {
   return (
@@ -70,7 +70,7 @@ export default function Footer() {
       <h2 id="footer-heading" className="sr-only">
         Footer
       </h2>
-      <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
+      <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
         {/* <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="grid grid-cols-2 gap-8 xl:col-span-2">
             <div className="md:grid md:grid-cols-2 md:gap-8">
@@ -190,11 +190,11 @@ export default function Footer() {
               </a>
             ))}
           </div>
-          <p className="mt-8 text-base text-gray-400 md:mt-0 md:order-1">
+          <p className="mt-8 text-base text-gray-400 md:order-1 md:mt-0">
             &copy; 2022 TMV Social - All rights reserved.
           </p>
         </div>
       </div>
     </footer>
-  );
+  )
 }

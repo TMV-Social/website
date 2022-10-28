@@ -1,46 +1,55 @@
 {
-  "name": "tmv-website",
-  "version": "1.0.1",
-  "description": "marketing-site",
-  "main": "index.js",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/TMV-Social/website.git"
-  },
-  "author": "Cody Tucker <cody@tmvsocial.com>",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/TMV-Social/website/issues"
-  },
-  "homepage": "https://github.com/TMV-Social/website#readme",
   "private": true,
   "scripts": {
-    "dev": "next",
     "build": "next build",
+    "dev": "next",
+    "format": "npx prettier --write . --ignore-path .gitignore",
+    "lint": "next lint -- --ignore-path .gitignore",
+    "lint:fix": "npm run format && npm run lint -- --fix",
     "start": "next start",
-    "lint": "next lint"
+    "type-check": "tsc --noEmit"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true
   },
   "dependencies": {
-    "@headlessui/react": "^1.6.6",
-    "@heroicons/react": "^1.0.6",
-    "classnames": "2.3.1",
-    "mongodb": "^4.8.1",
+    "@headlessui/react": "^1.7.3",
+    "@heroicons/react": "^2.0.12",
+    "@portabletext/react": "^1.0.6",
+    "@sanity/image-url": "^1.0.1",
+    "@sanity/vision": "3.0.0-dev-preview.22",
+    "@sanity/webhook": "^2.0.0",
+    "classnames": "^2.3.2",
+    "date-fns": "^2.29.3",
+    "mongodb": "4.11.0",
     "next": "^13.0.0",
-    "next-seo": "^5.5.0",
+    "next-sanity": "^1.0.0",
+    "next-seo": "^5.8.0",
     "react": "^18.2.0",
-    "react-calendly": "^4.0.1",
+    "react-calendly": "^4.1.0",
     "react-dom": "^18.2.0",
-    "react-inlinesvg": "^3.0.0",
-    "sharp": "^0.30.7"
+    "react-is": "^18.2.0",
+    "sanity": "3.0.0-dev-preview.22",
+    "sanity-plugin-asset-source-unsplash": "3.0.0-v3-studio.10",
+    "styled-components": "^5.3.6"
   },
   "devDependencies": {
-    "@tailwindcss/aspect-ratio": "^0.4.0",
-    "@tailwindcss/forms": "^0.5.2",
-    "autoprefixer": "^10.4.7",
-    "eslint": "8.20.0",
-    "eslint-config-next": "12.2.3",
-    "eslint-config-prettier": "^8.5.0",
-    "postcss": "^8.4.14",
-    "tailwindcss": "^3.1.6"
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.3",
+    "@tailwindcss/typography": "0.5.7",
+    "@types/react": "^18.0.23",
+    "autoprefixer": "^10.4.12",
+    "eslint": "^8.26.0",
+    "eslint-auto-fix": "^1.0.4",
+    "eslint-config-next": "^13.0.0",
+    "eslint-plugin-simple-import-sort": "^8.0.0",
+    "groq": "^2.33.2",
+    "postcss": "^8.4.18",
+    "prettier": "^2.7.1",
+    "prettier-plugin-packagejson": "^2.3.0",
+    "prettier-plugin-tailwindcss": "^0.1.13",
+    "tailwindcss": "^3.2.1",
+    "typescript": "^4.8.4"
   }
 }

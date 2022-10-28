@@ -1,5 +1,5 @@
-import {Disclosure} from '@headlessui/react';
-import {ChevronDownIcon} from '@heroicons/react/outline';
+import { Disclosure } from '@headlessui/react'
+import { ChevronDownIcon } from '@heroicons/react/24/outline'
 
 const faqs = [
   {
@@ -23,35 +23,36 @@ const faqs = [
       'We specialize in building marketing teams. We will create the job descriptions, post them, run the interviews, and help you pick the best candidates.',
   },
   {
-    questionName: "We don't want to hire a marketing team. Can we hire you to do the work?",
+    questionName:
+      "We don't want to hire a marketing team. Can we hire you to do the work?",
     acceptedAnswerText:
       'We are available for project-based engagements, campaign creation, web design, and marketing consulting. However, day-to-day marketing needs require an in-house or remote marketing team.',
   },
-];
+]
 
 function classNames(...classes) {
-  return classes.filter(Boolean).join(' ');
+  return classes.filter(Boolean).join(' ')
 }
 
 export default function FAQ() {
   return (
-    <div id="faq" className="dark:bg-neutral-900 bg-gray-50">
-      <div className="max-w-7xl mx-auto py-12 px-4 sm:py-16 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mx-auto divide-y-2 dark:divide-gray-700 divide-gray-200">
-          <h2 className="dark:text-gray-50 text-center text-3xl font-extrabold text-gray-900 sm:text-4xl">
+    <div id="faq" className="bg-gray-50 dark:bg-neutral-900">
+      <div className="mx-auto max-w-7xl py-12 px-4 sm:py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-3xl divide-y-2 divide-gray-200 dark:divide-gray-700">
+          <h2 className="text-center text-3xl font-extrabold text-gray-900 dark:text-gray-50 sm:text-4xl">
             Frequently asked questions
           </h2>
-          <dl className="mt-6 space-y-6 divide-y dark:divide-gray-700 divide-gray-200">
+          <dl className="mt-6 space-y-6 divide-y divide-gray-200 dark:divide-gray-700">
             {faqs.map((faq) => (
               <Disclosure as="div" key={faq.questionName} className="pt-6">
-                {({open}) => (
+                {({ open }) => (
                   <>
                     <dt className="text-lg">
-                      <Disclosure.Button className="text-left w-full flex justify-between items-start text-gray-400">
-                        <span className="dark:text-gray-100 font-medium text-gray-900">
+                      <Disclosure.Button className="flex w-full items-start justify-between text-left text-gray-400">
+                        <span className="font-medium text-gray-900 dark:text-gray-100">
                           {faq.questionName}
                         </span>
-                        <span className="ml-6 h-7 flex items-center">
+                        <span className="ml-6 flex h-7 items-center">
                           <ChevronDownIcon
                             className={classNames(
                               open ? '-rotate-180' : 'rotate-0',
@@ -63,7 +64,7 @@ export default function FAQ() {
                       </Disclosure.Button>
                     </dt>
                     <Disclosure.Panel as="dd" className="mt-2 pr-12">
-                      <p className="text-base dark:text-gray-400 text-gray-500">
+                      <p className="text-base text-gray-500 dark:text-gray-400">
                         {faq.acceptedAnswerText}
                       </p>
                     </Disclosure.Panel>
@@ -75,5 +76,5 @@ export default function FAQ() {
         </div>
       </div>
     </div>
-  );
+  )
 }

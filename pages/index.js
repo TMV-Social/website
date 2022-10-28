@@ -1,14 +1,16 @@
-import HeroSection from '../components/sections/HeroSection';
-import FeatureSection from '../components/sections/FeatureSection';
-import CTA from '../components/sections/CTA';
-import Testimony from '../components/sections/Testimonies';
-import TechCloud from '../components/sections/TechCloud';
-import CTA2 from '../components/sections/CTA2';
-import {NextSeo, LocalBusinessJsonLd, FAQPageJsonLd} from 'next-seo';
-import FAQ from '../components/sections/FAQ';
-import Team from '../components/sections/Team';
+import { FAQPageJsonLd, LocalBusinessJsonLd, NextSeo } from 'next-seo'
 
-export default function Home() {
+import Layout from '../components/layout'
+import CTA from '../components/sections/CTA'
+import CTA2 from '../components/sections/CTA2'
+import FAQ from '../components/sections/FAQ'
+import FeatureSection from '../components/sections/FeatureSection'
+import HeroSection from '../components/sections/HeroSection'
+import Team from '../components/sections/Team'
+import TechCloud from '../components/sections/TechCloud'
+import Testimony from '../components/sections/Testimonies'
+
+export default function Home({ preview }) {
   return (
     <>
       <NextSeo
@@ -118,7 +120,8 @@ export default function Home() {
               'First, we gather direction from business leaders and stakeholders, then meet with the marketing team. We address any roadblocks by providing training and developing technology. After completion, we provide ongoing support as needed.',
           },
           {
-            questionName: 'How is pricing calculated? What is the payment structure?',
+            questionName:
+              'How is pricing calculated? What is the payment structure?',
             acceptedAnswerText:
               'Projects we estimate will take over six weeks are quoted. We request a 60% milestone deposit before starting. We bill hourly for consulting, marketing work, and development. Ongoing support is retainer based.',
           },
@@ -140,14 +143,16 @@ export default function Home() {
           },
         ]}
       />
-      <HeroSection />
-      <FeatureSection />
-      <CTA />
-      <TechCloud />
-      <Testimony />
-      <Team />
-      <FAQ />
-      <CTA2 />
+      <Layout preview={preview}>
+        <HeroSection />
+        <FeatureSection />
+        <CTA />
+        <TechCloud />
+        <Testimony />
+        <Team />
+        <FAQ />
+        <CTA2 />
+      </Layout>
     </>
-  );
+  )
 }

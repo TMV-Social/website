@@ -1,5 +1,6 @@
-import Image from 'next/image';
-import codyProfilePic from '../../public/Cody-Tucker.jpg';
+import Image from 'next/image'
+
+import codyProfilePic from '../../public/Cody-Tucker.jpg'
 
 const people = [
   {
@@ -12,34 +13,35 @@ const people = [
     websiteURL: 'https://codywtucker.com/about/',
   },
   // More people...
-];
+]
 
 export default function Team() {
   return (
     <div>
-      <div className="mx-auto py-12 px-4 max-w-7xl sm:px-6 lg:px-8 lg:pt-24">
+      <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:px-8 lg:pt-24">
         <div className="space-y-12 lg:grid lg:grid-cols-3 lg:gap-4 lg:space-y-0">
           <div className="space-y-5 sm:space-y-4">
-            <h2 className="dark:text-white text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <h2 className="text-3xl font-extrabold tracking-tight dark:text-white sm:text-4xl">
               Our Leadership
             </h2>
-            <p className="text-lg dark:text-gray-400 text-gray-500">
-              TMV Social is a marketing agency located in central Nebraska. We help small to
-              medium businesses increase revenue by empowering sales, marketing, and support
-              teams, allowing them to reach previously unattainable goals.
+            <p className="text-lg text-gray-500 dark:text-gray-400">
+              TMV Social is a marketing agency located in central Nebraska. We
+              help small to medium businesses increase revenue by empowering
+              sales, marketing, and support teams, allowing them to reach
+              previously unattainable goals.
             </p>
           </div>
           <div className="lg:col-span-2">
             <ul
               role="list"
-              className="space-y-12 sm:divide-y sm:divide-gray-200 sm:space-y-0 sm:-mt-8 lg:gap-x-8 lg:space-y-0"
+              className="space-y-12 sm:-mt-8 sm:space-y-0 sm:divide-y sm:divide-gray-200 lg:gap-x-8 lg:space-y-0"
             >
               {people.map((person) => (
                 <li key={person.name} className="dark:text-gray-50 sm:py-8">
                   <div className="space-y-4 sm:grid sm:grid-cols-3 sm:items-start sm:gap-6 sm:space-y-0">
                     <div className="aspect-w-1 aspect-h-1 sm:aspect-w-3 sm:aspect-h-4">
                       <Image
-                        className="object-cover shadow-lg rounded-lg"
+                        className="rounded-lg object-cover shadow-lg"
                         src={codyProfilePic}
                         alt={person.imageAlt}
                         placeholder="blur"
@@ -48,12 +50,16 @@ export default function Team() {
                     </div>
                     <div className="sm:col-span-2">
                       <div className="space-y-4">
-                        <div className="text-lg leading-6 font-medium space-y-1">
+                        <div className="space-y-1 text-lg font-medium leading-6">
                           <h3>{person.name}</h3>
-                          <p className="dark:text-violet-400 text-indigo-600">{person.role}</p>
+                          <p className="text-indigo-600 dark:text-violet-400">
+                            {person.role}
+                          </p>
                         </div>
                         <div className="text-lg">
-                          <p className="dark:text-gray-400 text-gray-500">{person.bio}</p>
+                          <p className="text-gray-500 dark:text-gray-400">
+                            {person.bio}
+                          </p>
                         </div>
                         <ul role="list" className="flex space-x-5">
                           <li>
@@ -64,7 +70,7 @@ export default function Team() {
                             >
                               <span className="sr-only">Twitter</span>
                               <svg
-                                className="w-5 h-5"
+                                className="h-5 w-5"
                                 aria-hidden="true"
                                 fill="currentColor"
                                 viewBox="0 0 20 20"
@@ -81,7 +87,7 @@ export default function Team() {
                             >
                               <span className="sr-only">LinkedIn</span>
                               <svg
-                                className="w-5 h-5"
+                                className="h-5 w-5"
                                 aria-hidden="true"
                                 fill="currentColor"
                                 viewBox="0 0 20 20"
@@ -126,5 +132,5 @@ export default function Team() {
         </div>
       </div>
     </div>
-  );
+  )
 }
