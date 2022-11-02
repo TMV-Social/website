@@ -32,7 +32,7 @@ export default function CTA2() {
           <div className="mt-8">
             <div className="inline-flex rounded-md shadow">
               <a
-                href="https://www.polywork.com/codytucker"
+                href="https://www.polywork.com/codytucker/collections/1131495"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-md border border-transparent bg-white px-5 py-3 text-base font-medium text-gray-900 hover:bg-gray-50"
