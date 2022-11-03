@@ -12,3 +12,9 @@ export interface PostProps {
   slug?: string
   content?: any
 }
+
+export interface faqProps {
+  _id: string
+  answer: string
+  question: string
+}

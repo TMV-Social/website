@@ -16,14 +16,23 @@ export default defineType({
     {
       name: 'answer',
       title: 'Answer',
-      type: 'string',
+      type: 'text',
       validation: (Rule) => Rule.required(),
+    },
+    {
+      name: 'category',
+      title: 'Category',
+      type: 'string',
+      options: {
+        list: ['development', 'general', 'operation', 'pricing', 'sales'],
+        layout: 'radio',
+      },
     },
   ],
   preview: {
     select: {
       title: 'question',
-      subtitle: 'faqCategory.name',
+      subtitle: 'category',
     },
   },
 })

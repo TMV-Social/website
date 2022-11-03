@@ -39,3 +39,7 @@ export const postBySlugQuery = groq`
   ${postFields}
 }
 `
+
+export const faqItemQuery = groq`
+*[_type == 'faqItem']| order(category asc){answer, question, _id}
+`
