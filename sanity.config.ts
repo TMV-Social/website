@@ -12,6 +12,7 @@ import authorType from './schemas/author'
 import postType from './schemas/post'
 import settingsType from './schemas/settings'
 import faqType from './schemas/faqItem'
+import policyType from './schemas/policy'
 
 // @TODO: update next-sanity/studio to automatically set this when needed
 const basePath = '/studio'
@@ -23,7 +24,7 @@ export default createConfig({
   title: process.env.NEXT_PUBLIC_SANITY_PROJECT_TITLE || 'TMV Social',
   schema: {
     // If you want more content types, you can add them to this array
-    types: [settingsType, postType, authorType, faqType],
+    types: [settingsType, postType, authorType, faqType, policyType],
   },
   plugins: [
     deskTool({
