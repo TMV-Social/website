@@ -9,7 +9,7 @@ export default function Intro() {
             Home
           </Link>
         </li>
-        <li className="text-lg dark:text-slate-200 md:text-left">
+        <h1 className="text-lg dark:text-slate-200 md:text-left">
           Future of marketing blog by{' '}
           <Link
             href="/"
@@ -25,7 +25,7 @@ export default function Intro() {
             Cody Tucker
           </a>
           .
-        </li>
+        </h1>
       </ul>
     </nav>
   )

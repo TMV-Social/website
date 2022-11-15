@@ -24,7 +24,6 @@ Our website is a statically generated site that uses [Next.js][nextjs] for the f
   - [It doesn't work! Where can I get help?](#it-doesnt-work-where-can-i-get-help)
   - [How can I set up Incremental Static Revalidation?](#how-can-i-set-up-incremental-static-revalidation)
 
-
 ### Important files and folders
 
 | File(s)                                     | Description                                      |

@@ -17,7 +17,7 @@ export default function HeroPost(props: PostProps) {
         <div>
           <h3 className="mb-4 mr-4 text-4xl font-semibold leading-tight dark:text-white lg:text-6xl">
             <Link href={`/resources/${slug}`} className="hover:underline">
-              <PostTitle>{title}</PostTitle>
+              {title}
             </Link>
           </h3>
           <div className="mb-4 flex flex-wrap gap-1">

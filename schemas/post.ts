@@ -25,7 +25,12 @@ export default defineType({
       name: 'title',
       title: 'Title',
       type: 'string',
-      validation: (Rule) => Rule.required(),
+      description:
+        'Title on blog pages and meta & social sharing, between 15 and 70 characters.',
+      validation: (Rule) =>
+        Rule.min(15)
+          .max(70)
+          .warning(`A title should be between 15 and 70 characters.`),
     },
     {
       name: 'slug',
@@ -33,7 +38,7 @@ export default defineType({
       type: 'slug',
       options: {
         source: 'title',
-        maxLength: 96,
+        maxLength: 70,
       },
       validation: (Rule) => Rule.required(),
     },
@@ -47,6 +52,12 @@ export default defineType({
       name: 'excerpt',
       title: 'Excerpt',
       type: 'text',
+      description:
+        'Summary on blog pages and meta & social sharing, between 70 and 160 characters.',
+      validation: (Rule) =>
+        Rule.min(70)
+          .max(160)
+          .warning(`Except should be between 70 and 160 characters.`),
     },
     {
       name: 'coverImage',
