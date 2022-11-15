@@ -26,9 +26,9 @@ export default function Index({
       <NextSeo
         title="Resources"
         description="TMV's Blog on MarTech, development and culture."
-        canonical="https://tmvsocial.com/blog"
+        canonical="https://tmvsocial.com/resources"
         openGraph={{
-          url: 'https://tmvsocial.com/blog',
+          url: 'https://tmvsocial.com/resources',
           title: 'Resources',
           description: "TMV's Blog on MarTech, development and culture.",
           images: [
@@ -44,7 +44,7 @@ export default function Index({
       />
       <ArticleJsonLd
         type="Blog"
-        url="https://tmvsocial.com/blog"
+        url="https://tmvsocial.com/resources"
         title="Resources"
         images={['/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg']}
         authorName="Cody W Tucker"

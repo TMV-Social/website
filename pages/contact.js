@@ -148,7 +148,7 @@ export default function Contact() {
               <Image
                 className="h-56 w-full object-cover lg:absolute lg:h-full"
                 src="https://images.unsplash.com/photo-1556761175-4b46a572b786?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1567&q=80"
-                alt=""
+                alt="Image of office"
                 width={1567}
                 height={1175}
                 priority
@@ -160,9 +160,9 @@ export default function Contact() {
           <div className="relative py-16 px-4 sm:py-24 sm:px-6 lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:px-8 lg:py-32">
             <div className="lg:pr-8">
               <div className="mx-auto max-w-md sm:max-w-lg lg:mx-0">
-                <h2 className="text-3xl font-extrabold tracking-tight dark:text-white sm:text-4xl">
+                <h1 className="text-3xl font-extrabold tracking-tight dark:text-white sm:text-4xl">
                   Let&apos;s work together
-                </h2>
+                </h1>
                 <p className="mt-4 text-lg text-gray-500 dark:text-gray-400 sm:mt-3">
                   We&apos;d love to hear from you! Send us a message using the
                   form, or email us.
