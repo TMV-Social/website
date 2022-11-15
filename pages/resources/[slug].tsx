@@ -50,11 +50,11 @@ export default function Post(props: Props) {
               <NextSeo
                 title={post.title}
                 description={post.excerpt}
-                canonical={`https://tmvsocial.com/resources/${post.slug}`}
+                canonical={`https://www.tmvsocial.com/resources/${post.slug}`}
                 openGraph={{
                   title: `${post.title}`,
                   description: `${post.excerpt}`,
-                  url: `https://tmvsocial.com/resources/${post.slug}`,
+                  url: `https://www.tmvsocial.com/resources/${post.slug}`,
                   type: 'article',
                   article: {
                     publishedTime: `${post.date}`,
@@ -76,7 +76,7 @@ export default function Post(props: Props) {
                 }}
               />
               <ArticleJsonLd
-                url={`https://tmvsocial.com/resources/${post.slug}`}
+                url={`https://www.tmvsocial.com/resources/${post.slug}`}
                 title={post.title}
                 images={[
                   `${urlForImage(post.coverImage)

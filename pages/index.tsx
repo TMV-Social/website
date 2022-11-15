@@ -24,9 +24,9 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
       <NextSeo
         title="" //intentionally blank as work-around to not use titleTemplate in app.js. to change, edit defaultTitle in app.js.
         description="TMV Social modernizes marketing flows by augmenting marketing teams with experts in the latest, most innovative technologies."
-        canonical="https://tmvsocial.com/"
+        canonical="https://www.tmvsocial.com/"
         openGraph={{
-          url: 'https://tmvsocial.com/',
+          url: 'https://www.tmvsocial.com/',
           title: 'Modern Marketing Solutions',
           description: 'Martech experts for marketing teams.',
           images: [
@@ -42,10 +42,10 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
       />
       <LocalBusinessJsonLd
         type="LocalBusiness"
-        id="https://tmvsocial.com/"
+        id="https://www.tmvsocial.com/"
         name="TMV Social"
         description="Marketing Consultants"
-        url="https://tmvsocial.com/contact"
+        url="https://www.tmvsocial.com/contact"
         telephone="+13082242800"
         priceRange="$$$$$"
         address={{

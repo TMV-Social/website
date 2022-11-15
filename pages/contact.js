@@ -40,9 +40,9 @@ export default function Contact() {
       <NextSeo
         title="Contact US"
         description="TMV is here to help. Contact sales or tech support via phone or email. Fill out the discovery form for a call-back to start a project."
-        canonical="https://tmvsocial.com/contact"
+        canonical="https://www.tmvsocial.com/contact"
         openGraph={{
-          url: 'https://tmvsocial.com/contact',
+          url: 'https://www.tmvsocial.com/contact',
           title: 'Contact US',
           description:
             'We are here to help. Contact sales and tech support via phone or email. Fill out the discovery form for a call-back to start a project.',
@@ -64,7 +64,7 @@ export default function Contact() {
         id="https://tmvsocial.com/"
         name="TMV Social"
         description="MarTech and Full Stack Web Developers"
-        url="https://tmvsocial.com/contact"
+        url="https://www.tmvsocial.com/contact"
         telephone="+13082242800"
         priceRange="$$$$$"
         address={{
