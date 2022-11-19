@@ -1,5 +1,6 @@
 import '../styles/index.css'
 
+import { Analytics } from '@vercel/analytics/react'
 import { useRouter } from 'next/router'
 import Script from 'next/script'
 import { DefaultSeo } from 'next-seo'
@@ -52,6 +53,7 @@ function MyApp({ Component, pageProps }) {
     var s, t; s = document.createElement('script'); s.type = 'text/javascript'; s.src = "https://cdn3l.ink/app.js";
     t = document.getElementsByTagName('script')[0]; t.parentNode.insertBefore(s, t);`}</Script>
       <Component {...pageProps} />
+      <Analytics />
     </>
   )
 }
