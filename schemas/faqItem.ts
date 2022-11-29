@@ -24,7 +24,7 @@ export default defineType({
       title: 'Category',
       type: 'string',
       options: {
-        list: ['development', 'general', 'operation', 'pricing', 'sales'],
+        list: ['consulting', 'development', 'marketing', 'pricing'],
         layout: 'radio',
       },
     },
