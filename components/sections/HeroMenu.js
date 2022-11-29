@@ -78,7 +78,7 @@ export default function HeroMenu() {
             ))}
             <CalendlyButton
               buttontext="Schedule a Meeting"
-              className="font-medium text-blue-600 hover:text-blue-800 dark:text-amber-400 dark:hover:text-orange-400"
+              className="font-medium text-blue-600 hover:text-blue-800 dark:text-amber-500 dark:hover:text-orange-400"
             />
           </div>
         </nav>

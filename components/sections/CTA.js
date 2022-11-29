@@ -10,11 +10,10 @@ export default function CTA() {
       <div className="mb-3 rounded-xl bg-gray-50 shadow-lg ring-1 dark:bg-zinc-900 dark:shadow-orange-300/10 dark:ring-orange-300/25">
         <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:flex lg:items-center lg:justify-between lg:py-16 lg:px-8">
           <h2 className="font-mono text-3xl font-extrabold tracking-tight text-gray-800 dark:text-slate-200 sm:text-4xl">
-            <span className="inline">Does your </span>
-            <span className="inline">sales & marketing</span>
-            <span className="inline"> need help? </span>
+            <span className="inline">Bad tech stacks waste your</span>{' '}
+            <span className="inline underline">time and money</span>{' '}
             <span className="inline-block font-sans font-bold text-indigo-600 dark:text-amber-400">
-              TMV is the Solution.
+              TMV builds tools for profitable growth.
             </span>
           </h2>
           <div className="mt-8 flex lg:mt-0 lg:flex-shrink-0">
