@@ -8,7 +8,7 @@ import CalendlyButton from '../Calendly'
 
 const navigation = [
   // {name: 'Solutions', href: '#'},
-  { name: 'Services', href: '/#services' },
+  { name: 'Learn More', href: '/#learn-more' },
   { name: 'Contact', href: '/contact' },
   { name: 'Resources', href: '/resources' },
 ]
