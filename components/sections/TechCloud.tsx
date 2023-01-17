@@ -5,8 +5,8 @@ import CalendlyButton from '../Calendly'
 export default function TechCloud() {
   return (
     <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
-      <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
-        <div>
+      <div className="flex flex-col-reverse lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
+        <div className="mt-8 lg:mt-0">
           <h2 className="text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
             We&apos;re experts in the latest and most innovative technologies.
           </h2>

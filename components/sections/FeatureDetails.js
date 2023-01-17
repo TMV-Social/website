@@ -127,13 +127,12 @@ export default function FeatureDetails() {
             <p>
               Five good years and then you were forced to make a massive change?
               How do you want to spend those years, who would you want to be
-              responsible for the change, and are they prepared? What if the
-              solution solved everything you hated about marketing? Would you
+              responsible for the change, and are they prepared? Would you
               choose to lose market share each year?
             </p>
           </div>
           <h3 className="mx-auto my-5 max-w-4xl text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
-            Let me show you how we&apos;ve solved marketing.
+            Let us show you how we&apos;ve solved marketing.
           </h3>
         </div>
 
@@ -190,7 +189,7 @@ export default function FeatureDetails() {
                     y={0}
                     width={4}
                     height={4}
-                    className="text-gray-200 dark:text-zinc-800"
+                    className="text-gray-100 dark:text-zinc-800"
                     fill="currentColor"
                   />
                 </pattern>
@@ -247,7 +246,7 @@ export default function FeatureDetails() {
           <div className="lg:grid lg:grid-flow-row-dense lg:grid-cols-2 lg:items-center lg:gap-8">
             <div className="pl-5 lg:col-start-2">
               <h3 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
-                Marketing Automation at Scale
+                Marketing Automation
               </h3>
               <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
                 Connect at the perfect time to get the order.

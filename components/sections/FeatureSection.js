@@ -44,13 +44,13 @@ export default function FeatureSection() {
             missing.
           </p>
           <p className="mt-4 max-w-4xl pb-4 text-lg text-gray-600 dark:text-gray-300 lg:mx-auto">
-            <span className="block font-bold dark:text-gray-200 lg:inline lg:after:content-[':']">
+            <span className="block font-bold text-gray-700 dark:text-gray-200 lg:inline lg:after:content-[':']">
               Before TMV
             </span>{' '}
             Marketers feel overwhelmed, attribution seems impossible, budgets
             are hard to set, tools are disconnected, data entry requires
             multiple screens, and people are stressed.{' '}
-            <span className="block pt-4 font-bold dark:text-gray-200 lg:inline lg:p-0 lg:after:content-[':']">
+            <span className="block pt-4 font-bold text-gray-700 dark:text-gray-200 lg:inline lg:p-0 lg:after:content-[':']">
               After TMV
             </span>{' '}
             Data lives in one place, marketers are on top of things, progress is
@@ -59,7 +59,7 @@ export default function FeatureSection() {
         </div>
 
         <div className="mt-10">
-          <dl className="space-y-24 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10 md:space-y-0">
+          <dl className="space-y-12 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10 md:space-y-0">
             {features.map((feature) => (
               <div key={feature.title} className="relative">
                 <dt>
