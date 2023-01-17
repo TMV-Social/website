@@ -8,24 +8,26 @@ export default function TechCloud() {
       <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
         <div>
           <h2 className="text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
-            A bad implementation can take years to notice, and waste millions in
-            opportunities.
+            We&apos;re experts in the latest and most innovative technologies.
           </h2>
           <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
-            It takes a long time to get comfortable with a new system, and even
-            longer to understand where it falls short. Before agreeing to
-            anything, ensure the consultant you choose provides continuous
-            improvement.
+            We&apos;re a tech-first marketing agency because getting consistent
+            results without a connected sales and marketing infrastructure is
+            nearly impossible.
           </p>
           <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
-            TMV supports and continuously improves, even our competitor&apos;s
-            work. Book a call to see if we&apos;re a good fit, and send a
-            message to ask a question. These are our reccomended MarTechs.
+            It takes time to get comfortable with a new system, but chances are,
+            you&apos;re tired of wasting money. We partner with organizations
+            that are ready for change.
+          </p>
+          <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
+            Book a call to see if we&apos;re a good fit, or send a message for a
+            quote.
           </p>
           <div className="mt-8 sm:flex">
-            <div className="rounded-md shadow">
+            <div className="flex flex-col">
               <CalendlyButton
-                className="hidden items-center justify-center rounded-md border border-transparent bg-indigo-600 px-5 py-3 text-base font-medium text-white hover:bg-indigo-700 sm:flex"
+                className="items-center justify-center rounded-md border border-transparent bg-indigo-600 px-5 py-3 text-base font-medium text-white shadow hover:bg-indigo-700 sm:flex"
                 buttontext="Book a Call"
               />
             </div>

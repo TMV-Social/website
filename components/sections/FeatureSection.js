@@ -8,48 +8,53 @@ import {
 export default function FeatureSection() {
   const features = [
     {
-      title: 'CRM Implementation',
+      title: 'Contact Management',
       description:
-        "One source of truth for every customer's contact info, orders, and interactions. Carry out your sales process to collect and convert leads.",
+        "One source of truth for every customer's contact info, orders, preferences, and interactions.",
       icon: GlobeAltIcon,
+    },
+    {
+      title: 'Multi-Channel Attribution',
+      description:
+        'Understand the value of sales and marketing across multiple channels.',
+      icon: ScaleIcon,
     },
     {
       title: 'Business Intelligence',
       description:
-        'See how sales and marketing activities affect the bottom line. Follow forecasting workflows to ensure profitability and end wasted spending.',
-      icon: ScaleIcon,
-    },
-    {
-      title: 'Sales Process Creation',
-      description:
-        'Standardize how you collect and convert leads. Processes help serve customers better and increase revenue with timely resale/upsell offers.',
+        'Uncover trends and make decisions from real-time dashboards.',
       icon: BuildingStorefrontIcon,
     },
     {
-      title: 'Training and Ongoing Support',
+      title: 'Data-Driven Marketing',
       description:
-        "We train key members in person, and you'll receive a digital manual documenting every process. Any problems, reach out, 24/7.",
+        "Personalize marketing campaigns to speak directly to your customer's preferences and needs.",
       icon: BoltIcon,
     },
   ]
   return (
-    <div id="services" className="py-12">
+    <div id="learn-more" className="py-12">
       <div className="sm:m mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="lg:text-center">
           <h2 className="text-base font-semibold uppercase tracking-wide text-indigo-600 dark:text-violet-400">
-            We are marketing technology consultants
+            Your marketing system needs an upgrade
           </h2>
           <p className="mt-2 text-3xl font-bold leading-8 tracking-tight text-gray-900 dark:text-white sm:text-4xl">
-            Bad tech is like quicksand, good tech is a supportive partner.
+            Technology moves fast, and you may not know what you&apos;re
+            missing.
           </p>
           <p className="mt-4 max-w-4xl pb-4 text-lg text-gray-600 dark:text-gray-300 lg:mx-auto">
-            <span className="font-bold">Before TMV:</span> People obsess over
-            details and opportunities still slip, tools aren&apos;t connected,
-            data entry requires many steps, marketing campaigns are hit or miss,
-            and people are stressed.{' '}
-            <span className="font-bold">After TMV:</span> Data lives in one
-            place, you&apos;re on top of things, progress is clear, and a sense
-            of calm sets in.
+            <span className="block font-bold dark:text-gray-200 lg:inline lg:after:content-[':']">
+              Before TMV
+            </span>{' '}
+            Marketers feel overwhelmed, attribution seems impossible, budgets
+            are hard to set, tools are disconnected, data entry requires
+            multiple screens, and people are stressed.{' '}
+            <span className="block pt-4 font-bold dark:text-gray-200 lg:inline lg:p-0 lg:after:content-[':']">
+              After TMV
+            </span>{' '}
+            Data lives in one place, marketers are on top of things, progress is
+            clear, and a sense of calm sets in.
           </p>
         </div>
 
@@ -58,7 +63,7 @@ export default function FeatureSection() {
             {features.map((feature) => (
               <div key={feature.title} className="relative">
                 <dt>
-                  <div className="absolute flex h-12 w-12 items-center justify-center rounded-md bg-indigo-600 text-white">
+                  <div className="absolute flex h-12 w-12 items-center justify-center rounded-md bg-indigo-500 text-white dark:bg-indigo-600">
                     <feature.icon className="h-6 w-6" aria-hidden="true" />
                   </div>
                   <h3 className="ml-16 text-2xl font-medium leading-6 text-gray-900 dark:text-white">

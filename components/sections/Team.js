@@ -7,7 +7,7 @@ const people = [
     name: 'Cody Tucker',
     role: 'Founder / CEO',
     imageAlt: 'image of Cody Tucker founder of TMV Social',
-    bio: 'Cody is a marketing professional with over a decade of experience in web development, advertising, sales, and marketing.',
+    bio: 'Cody is a full stack web developer and marketing professional with over a decade of experience in web development, advertising, sales, and marketing.',
     twitterUrl: 'https://twitter.com/theCodyWTucker',
     linkedinUrl: 'https://www.linkedin.com/in/codywtucker/',
     websiteURL: 'https://codywtucker.com/about/',
@@ -25,8 +25,8 @@ export default function Team() {
               Our Leadership
             </h2>
             <p className="text-lg text-gray-500 dark:text-gray-400">
-              TMV Social is a MarTech consultancy located in central Nebraska.
-              TMV develops and implements marketing technologies to help SMBs
+              TMV Social is a marketing agency located in central Nebraska. TMV
+              develops and implements marketing technologies to help businesses
               increase sales and retain customers.
             </p>
           </div>

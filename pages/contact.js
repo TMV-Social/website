@@ -65,7 +65,7 @@ export default function Contact() {
         name="TMV Social"
         description="MarTech and Full Stack Web Developers"
         url="https://www.tmvsocial.com/contact"
-        telephone="+13082242800"
+        telephone="+13082938040"
         priceRange="$$$$$"
         address={{
           streetAddress: '5400 Coal Chute Rd',
@@ -193,7 +193,7 @@ export default function Contact() {
                       <div className="mt-1">
                         <dt className="sr-only">Phone number</dt>
                         <dd>
-                          <a href="tel:13082242800">+1 (308) 224 2800</a>
+                          <a href="tel:13082938040">+1 (308) 293 8040</a>
                         </dd>
                       </div>
                     </dl>
@@ -210,7 +210,7 @@ export default function Contact() {
                       <div className="mt-1">
                         <dt className="sr-only">Phone number</dt>
                         <dd>
-                          <a href="tel:13082242800">+1 (308) 224 2800</a>
+                          <a href="tel:13082938040">+1 (308) 293 8040</a>
                         </dd>
                       </div>
                     </dl>
