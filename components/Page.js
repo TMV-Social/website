@@ -1,13 +1,13 @@
-import Router from 'next/router';
-import React from 'react';
+import Router from 'next/router'
+import React from 'react'
 
-import Header from './Header';
+import Header from './Header'
 
 // Track client-side page views with Segment
 Router.events.on('routeChangeComplete', (url) => {
-  window.analytics.page(url);
-});
+  window.analytics.page(url)
+})
 
-const Page = ({ children }) => <div>{children}</div>;
+const Page = ({ children }) => <div>{children}</div>
 
-export default Page;
+export default Page
