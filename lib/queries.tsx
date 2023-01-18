@@ -1,4 +1,4 @@
-import groq from 'groq';
+import groq from 'groq'
 
 const postFields = groq`
   _id,
@@ -9,14 +9,14 @@ const postFields = groq`
   coverImage,
   "slug": slug.current,
   "author": author->{name, picture},
-`;
+`
 
-export const settingsQuery = groq`*[_type == "settings"][0]{title}`;
+export const settingsQuery = groq`*[_type == "settings"][0]{title}`
 
 export const indexQuery = groq`
 *[_type == "post"] | order(date desc, _updatedAt desc) {
   ${postFields}
-}`;
+}`
 
 export const postQuery = groq`
 {
@@ -28,18 +28,18 @@ export const postQuery = groq`
     content,
     ${postFields}
   }
-}`;
+}`
 
 export const postSlugsQuery = groq`
 *[_type == "post" && defined(slug.current)][].slug.current
-`;
+`
 
 export const postBySlugQuery = groq`
 *[_type == "post" && slug.current == $slug][0] {
   ${postFields}
 }
-`;
+`
 
 export const faqItemQuery = groq`
 *[_type == 'faqItem']| order(category asc){answer, question, _id}
-`;
+`

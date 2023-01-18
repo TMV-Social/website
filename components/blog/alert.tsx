@@ -1,7 +1,7 @@
-import cn from 'classnames';
-import Link from 'next/link';
+import cn from 'classnames'
+import Link from 'next/link'
 
-import Container from '../container';
+import Container from '../container'
 
 export default function Alert({ preview }) {
   return (
@@ -10,18 +10,18 @@ export default function Alert({ preview }) {
         'border-b dark:border-gray-900 dark:bg-black dark:text-white',
         {
           'bg-accent-7 border-accent-7 text-white': preview,
-          'bg-accent-1 border-accent-2': !preview
+          'bg-accent-1 border-accent-2': !preview,
         }
       )}
     >
       <Container>
-        <div className='py-2 text-center text-sm'>
+        <div className="py-2 text-center text-sm">
           {preview ? (
             <>
               This page is a preview.{' '}
               <Link
-                href='/api/exit-preview'
-                className='hover:text-cyan underline transition-colors duration-200'
+                href="/api/exit-preview"
+                className="hover:text-cyan underline transition-colors duration-200"
               >
                 Click here
               </Link>{' '}
@@ -33,7 +33,7 @@ export default function Alert({ preview }) {
               tmvsocial.com -{' '}
               <Link
                 href={'https://codywtucker.com/tmv-social-rebranding-write-up/'}
-                className='hover:text-success underline transition-colors duration-200'
+                className="hover:text-success underline transition-colors duration-200"
               >
                 read more here
               </Link>
@@ -43,5 +43,5 @@ export default function Alert({ preview }) {
         </div>
       </Container>
     </div>
-  );
+  )
 }

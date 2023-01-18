@@ -1,26 +1,26 @@
-import Link from 'next/link';
+import Link from 'next/link'
 
 export default function Intro() {
   return (
-    <nav className='my-16 flex flex-col justify-between tracking-tight md:flex-row'>
+    <nav className="my-16 flex flex-col justify-between tracking-tight md:flex-row">
       <ul>
-        <li className='text-2xl font-bold leading-tight tracking-tight dark:text-white md:text-4xl md:tracking-tighter'>
-          <Link href='/' className='hover:underline'>
+        <li className="text-2xl font-bold leading-tight tracking-tight dark:text-white md:text-4xl md:tracking-tighter">
+          <Link href="/" className="hover:underline">
             Home
           </Link>
         </li>
-        <h1 className='text-lg dark:text-slate-200 md:text-left'>
+        <h1 className="text-lg dark:text-slate-200 md:text-left">
           Future of marketing blog by{' '}
           <Link
-            href='/'
-            className='hover:text-success underline transition-colors duration-200'
+            href="/"
+            className="hover:text-success underline transition-colors duration-200"
           >
             TMV Social
           </Link>{' '}
           and{' '}
           <a
-            href='https://codywtucker.com/'
-            className='hover:text-success underline transition-colors duration-200'
+            href="https://codywtucker.com/"
+            className="hover:text-success underline transition-colors duration-200"
           >
             Cody Tucker
           </a>
@@ -28,5 +28,5 @@ export default function Intro() {
         </h1>
       </ul>
     </nav>
-  );
+  )
 }
