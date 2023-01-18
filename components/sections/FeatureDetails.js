@@ -13,22 +13,23 @@ import dashboard from '/public/Dashboard.webp'
 const dataFeatures = [
   {
     id: 1,
-    name: 'Strategy',
+    name: 'CRM Implementation',
     description:
-      'Understand why customers choose you and promote those features.',
+      'A central hub for communications, quoting, forecasting, contact management and segmentation.',
     icon: GlobeAltIcon,
   },
   {
     id: 2,
-    name: 'Forecasting and Budgeting',
+    name: 'Customer Data Platform',
     description:
-      'Use forecasting to ensure profitability, and determine budgets.',
+      'Deliver higher-quality, more thoroughly nurtured leads and a fully fleshed understanding of customer preferences and behavior.',
     icon: ScaleIcon,
   },
   {
     id: 3,
-    name: 'Multi-Channel Attribution',
-    description: 'Measure marketing campaign results across multiple channels.',
+    name: 'BI Dashboards',
+    description:
+      'See how sales and marketing activities affect your bottom line. Quickly understand and react to changes in business performance.',
     icon: BoltIcon,
   },
 ]
