@@ -4,6 +4,7 @@ import {
   EnvelopeIcon,
   GlobeAltIcon,
   ScaleIcon,
+  UserGroupIcon,
 } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 
@@ -36,16 +37,23 @@ const dataFeatures = [
 const communicationFeatures = [
   {
     id: 1,
-    name: 'Mobile notifications',
+    name: 'Audience Actions',
     description:
-      'Use customer data to power in-app notifications and SMS messaging.',
-    icon: ChatBubbleBottomCenterTextIcon,
+      'Segment customers and prospects into audiences, send audiences to paid ad channels for remarketing or send targeted messages. ',
+    icon: UserGroupIcon,
   },
   {
     id: 2,
     name: 'Reminder emails',
     description: 'Send cart-recovery emails or meeting reminders.',
     icon: EnvelopeIcon,
+  },
+  {
+    id: 3,
+    name: 'Mobile notifications',
+    description:
+      'Use customer data to power in-app notifications and SMS messaging.',
+    icon: ChatBubbleBottomCenterTextIcon,
   },
 ]
 
@@ -140,13 +148,12 @@ export default function FeatureDetails() {
         <div className="relative mt-12 lg:mt-24 lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
           <div className="relative">
             <h3 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
-              Complete Data = Informed Choices
+              Marketing Tech Implementation
             </h3>
             <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
-              We automate the data collection and processing from all sources,
-              allowing you to visualize data in real-time dashboards. No more
-              waiting for P&Ls and sales reports before knowing if something
-              worked.
+              We upgrade your marketing tech stack and automate the data
+              collection and processing from all sources, allowing you to
+              visualize data in real-time dashboards.
             </p>
 
             <dl className="mt-10 space-y-10">
@@ -204,7 +211,7 @@ export default function FeatureDetails() {
             <Image
               className="relative mx-auto rounded"
               src={dashboard}
-              alt=""
+              alt="image of business intelligence dashboard"
             />
           </div>
         </div>
@@ -250,7 +257,7 @@ export default function FeatureDetails() {
                 Marketing Automation
               </h3>
               <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
-                Connect at the perfect time to get the order.
+                Connect at the place at the perfect time to get the order.
               </p>
 
               <dl className="mt-10 space-y-10">
@@ -310,7 +317,7 @@ export default function FeatureDetails() {
                 <Image
                   className="relative mx-auto rounded"
                   src={email}
-                  alt=""
+                  alt="Workflow strategy image of person in front of whiteboard"
                 />
               </div>
             </div>
