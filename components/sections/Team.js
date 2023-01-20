@@ -5,7 +5,7 @@ import codyProfilePic from '../../public/Cody-Tucker.jpg'
 const people = [
   {
     name: 'Cody Tucker',
-    role: 'Founder / CEO',
+    role: 'Founder',
     imageAlt: 'image of Cody Tucker founder of TMV Social',
     bio: 'Cody is a full stack web developer and marketing professional with over a decade of experience in web development, advertising, sales, and marketing.',
     twitterUrl: 'https://twitter.com/theCodyWTucker',
@@ -51,7 +51,7 @@ export default function Team() {
                       <div className="space-y-4">
                         <div className="space-y-1 text-lg font-medium leading-6">
                           <h3>{person.name}</h3>
-                          <p className="text-indigo-600 dark:text-violet-400">
+                          <p className="text-violet-600 dark:text-violet-400">
                             {person.role}
                           </p>
                         </div>

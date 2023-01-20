@@ -26,7 +26,7 @@ export default function HeroSection() {
                 <span className="text-zinc-800 dark:text-slate-200 xl:inline">
                   Marketing teams need data to get results.
                 </span>{' '}
-                <span className="bg-gradient-to-r from-amber-500 via-orange-400 to-amber-400 bg-clip-text text-violet-600 dark:text-transparent xl:inline">
+                <span className="bg-gradient-to-r from-amber-500 via-orange-400 to-amber-400 bg-clip-text text-indigo-600 dark:text-transparent xl:inline">
                   We help them get that data and get results.
                 </span>{' '}
               </h1>

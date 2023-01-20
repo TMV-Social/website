@@ -36,13 +36,13 @@ export default function FeatureSection() {
     <div id="learn-more" className="py-12">
       <div className="sm:m mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="lg:text-center">
-          <h2 className="text-base font-semibold uppercase tracking-wide text-indigo-600 dark:text-violet-400">
+          <h2 className="text-base font-semibold uppercase tracking-wide text-violet-600 dark:text-violet-400">
             Your marketing system needs an upgrade
           </h2>
-          <p className="mt-2 text-3xl font-bold leading-8 tracking-tight text-gray-900 dark:text-white sm:text-4xl">
+          <h3 className="mt-2 text-3xl font-bold leading-8 tracking-tight text-gray-900 dark:text-white sm:text-4xl">
             Technology moves fast, and you may not know what you&apos;re
             missing.
-          </p>
+          </h3>
           <p className="mt-4 max-w-4xl pb-4 text-lg text-gray-600 dark:text-gray-300 lg:mx-auto">
             <span className="block font-bold text-gray-700 dark:text-gray-200 lg:inline lg:after:content-[':']">
               Before TMV
@@ -66,9 +66,9 @@ export default function FeatureSection() {
                   <div className="absolute flex h-12 w-12 items-center justify-center rounded-md bg-indigo-500 text-white dark:bg-indigo-600">
                     <feature.icon className="h-6 w-6" aria-hidden="true" />
                   </div>
-                  <h3 className="ml-16 text-2xl font-medium leading-6 text-gray-900 dark:text-white">
+                  <p className="ml-16 text-2xl font-medium leading-6 text-gray-900 dark:text-white">
                     {feature.title}
-                  </h3>
+                  </p>
                 </dt>
                 <dd className="mt-2 ml-16 text-base text-gray-500 dark:text-gray-400">
                   {feature.description}

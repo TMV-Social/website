@@ -9,13 +9,13 @@ export default function CTA() {
     <Container>
       <div className="mb-1 rounded-xl bg-gray-50 shadow-lg ring-1 dark:bg-zinc-900 dark:shadow-orange-300/10 dark:ring-orange-300/25">
         <div className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:flex lg:items-center lg:justify-between lg:py-16 lg:px-8">
-          <h2 className="font-mono text-3xl font-extrabold tracking-tight text-gray-800 dark:text-slate-200 sm:text-4xl">
+          <p className="font-mono text-3xl font-extrabold tracking-tight text-gray-800 dark:text-white sm:text-4xl">
             You own the tech,{' '}
             <span className="inline-flex underline">We make it work.</span>
             <span className="inline-block font-sans text-3xl font-bold tracking-tight text-indigo-600 dark:text-amber-400">
               No marketing admin? We&apos;ll run it for you.
             </span>
-          </h2>
+          </p>
           <div className="mt-8 flex lg:mt-0 lg:flex-shrink-0">
             <div className="inline-flex rounded-md shadow">
               <CalendlyButton

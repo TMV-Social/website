@@ -1,7 +1,7 @@
-import { ArrowTopRightOnSquareIcon } from '@heroicons/react/24/solid'
 import Image from 'next/image'
 
 import ctaHelpingPic from '../../public/cta-image.webp'
+import CalendlyButton from '../Calendly'
 
 export default function CTA2() {
   return (
@@ -30,18 +30,10 @@ export default function CTA2() {
           </p>
           <div className="mt-8">
             <div className="inline-flex rounded-md shadow">
-              <a
-                href="https://www.polywork.com/codytucker/collections/1131495"
-                target="_blank"
-                rel="noreferrer"
+              <CalendlyButton
+                buttontext="Schedule a Free Consultation"
                 className="inline-flex items-center justify-center rounded-md border border-transparent bg-white px-5 py-3 text-base font-medium text-gray-900 hover:bg-gray-50"
-              >
-                View our work
-                <ArrowTopRightOnSquareIcon
-                  className="-mr-1 ml-3 h-5 w-5 text-gray-400"
-                  aria-hidden="true"
-                />
-              </a>
+              />
             </div>
           </div>
         </div>

@@ -34,7 +34,7 @@ export default function TechCloud() {
             <div className="mt-3 sm:mt-0 sm:ml-3">
               <Link
                 href="/contact"
-                className="flex items-center justify-center rounded-md border border-transparent bg-white px-5 py-3 text-base font-medium text-indigo-700 hover:bg-indigo-200 dark:border-slate-700 dark:bg-slate-800 dark:text-violet-400 dark:hover:bg-slate-700"
+                className="flex items-center justify-center rounded-md border border-transparent bg-white px-5 py-3 text-base font-medium text-indigo-700 hover:text-black dark:border-slate-700 dark:bg-slate-800 dark:text-violet-400 dark:hover:bg-transparent dark:hover:text-white"
               >
                 Send a Message
               </Link>

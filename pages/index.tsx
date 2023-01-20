@@ -6,7 +6,6 @@ import CTA2 from '../components/sections/CTA2'
 import Faq from '../components/sections/FAQ'
 import FeatureDetails from '../components/sections/FeatureDetails'
 import FeatureSection from '../components/sections/FeatureSection'
-import Hero from '../components/sections/Hero'
 import HeroSection from '../components/sections/HeroSection'
 import Team from '../components/sections/Team'
 import TechCloud from '../components/sections/TechCloud'
@@ -25,7 +24,7 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
     <>
       <NextSeo
         title="" // intentionally blank as work-around to not use titleTemplate in app.js. to change, edit defaultTitle in app.js.
-        description="TMV Social modernizes marketing flows by augmenting marketing teams with experts in the latest, most innovative technologies."
+        description="TMV implements CRMs, CDPs, and dashboards that supercharge marketing results. No marketing admin? We'll run them for you."
         canonical="https://www.tmvsocial.com/"
         openGraph={{
           url: 'https://www.tmvsocial.com/',
@@ -71,8 +70,8 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
           },
         ]}
         images={[
-          '/headway-5QgIuuBxKwM-unsplash.jpg',
-          '/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
+          '/headway.jpg',
+          '/campaign-creators.jpg',
           '/kaleidico-26MJGnCM0Wc-unsplash.jpg',
         ]}
         sameAs={[
@@ -127,29 +126,23 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
           {
             questionName: 'What can we expect when working with TMV?',
             acceptedAnswerText:
-              'First, we gather direction from business leaders and stakeholders, then meet with the marketing team. We address any roadblocks by providing training and developing technology. After completion, we provide ongoing support as needed.',
+              'First, we gather direction from business leaders and stakeholders, then meet with marketing and sales teams. We provide training and set up tools to measure and attain results. We augment capabilities until marketing efforts meet expectations. After completion, we provide ongoing support and additional work as needed.',
           },
           {
             questionName:
               'How is pricing calculated? What is the payment structure?',
             acceptedAnswerText:
-              'Projects we estimate will take over six weeks are quoted. We request a 60% milestone deposit before starting. We bill hourly for consulting, marketing work, and development. Ongoing support is retainer based.',
+              'Projects are quoted, and we request a retainer before starting. We then bill hourly, drawing from the retainer. Once the retainer is exhausted, we send invoices biweekly or monthly for hours worked in that period. Ongoing support is retainer based.',
           },
           {
             questionName: 'Does TMV provide Fractional CMOs?',
             acceptedAnswerText:
-              'Yes, our founder Cody Tucker offers a part-time Cheif Marketing Officer add-on. Currently, he is our only fractional CMO, and availability is limited.',
+              'Yes, we offer a part-time Chief Marketing Officer add-on.',
           },
           {
             questionName: "What if we don't have a marketing team?",
             acceptedAnswerText:
               'We specialize in building marketing teams. We will create the job descriptions, post them, run the interviews, and help you pick the best candidates.',
-          },
-          {
-            questionName:
-              "We don't want to hire a marketing team. Can we hire you to do the work?",
-            acceptedAnswerText:
-              'We are available for project-based engagements, campaign creation, web design, and marketing consulting. However, day-to-day marketing needs require an in-house or remote marketing team.',
           },
         ]}
       />

@@ -147,9 +147,9 @@ export default function FeatureDetails() {
 
         <div className="relative mt-12 lg:mt-24 lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
           <div className="relative">
-            <h3 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
+            <h4 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
               Marketing Tech Implementation
-            </h3>
+            </h4>
             <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
               We upgrade your marketing tech stack and automate the data
               collection and processing from all sources, allowing you to
@@ -238,7 +238,7 @@ export default function FeatureDetails() {
                 y={0}
                 width={4}
                 height={4}
-                className="text-gray-200 dark:text-zinc-800"
+                className="text-gray-100 dark:text-zinc-800"
                 fill="currentColor"
               />
             </pattern>
@@ -253,9 +253,9 @@ export default function FeatureDetails() {
         <div className="relative mt-12 sm:mt-16 lg:mt-24">
           <div className="lg:grid lg:grid-flow-row-dense lg:grid-cols-2 lg:items-center lg:gap-8">
             <div className="pl-5 lg:col-start-2">
-              <h3 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
+              <h4 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
                 Marketing Automation
-              </h3>
+              </h4>
               <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
                 Connect at the place at the perfect time to get the order.
               </p>
@@ -302,7 +302,7 @@ export default function FeatureDetails() {
                       y={0}
                       width={4}
                       height={4}
-                      className="text-gray-200 dark:text-zinc-800"
+                      className="text-gray-100 dark:text-zinc-800"
                       fill="currentColor"
                     />
                   </pattern>
