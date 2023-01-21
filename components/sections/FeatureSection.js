@@ -10,19 +10,19 @@ export default function FeatureSection() {
     {
       title: 'Contact Management',
       description:
-        "One source of truth for every customer's contact info, orders, preferences, and interactions.",
+        'Segment contacts into audiences for marketing campaigns across multiple channels. Connect via SMS, Email, remarketing, etc.',
       icon: GlobeAltIcon,
     },
     {
       title: 'Multi-Channel Attribution',
       description:
-        'Understand the value of sales and marketing across multiple channels.',
+        'Understand your complete customer journey and see which marketing channels produce the best ROI.',
       icon: ScaleIcon,
     },
     {
       title: 'Business Intelligence',
       description:
-        'Uncover trends and make decisions from real-time dashboards.',
+        'See how sales and marketing activities affect your bottom line. Quickly understand and react to changes in business performance.',
       icon: BuildingStorefrontIcon,
     },
     {

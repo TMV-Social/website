@@ -14,23 +14,23 @@ import dashboard from '/public/Dashboard.webp'
 const dataFeatures = [
   {
     id: 1,
-    name: 'CRM Implementation',
+    name: 'CRM Customization',
     description:
-      'A central hub for communications, quoting, forecasting, contact management and segmentation.',
+      'One source of truth for contact info, orders, preferences, and interactions. Customized to help you run at light-speed, without pointless data-entry.',
     icon: GlobeAltIcon,
   },
   {
     id: 2,
     name: 'Customer Data Platform',
     description:
-      'Deliver higher-quality, more thoroughly nurtured leads and a fully fleshed understanding of customer preferences and behavior.',
+      'A connector and warehouse that collects and standardizes data from every source that matters to your business.',
     icon: ScaleIcon,
   },
   {
     id: 3,
     name: 'BI Dashboards',
     description:
-      'See how sales and marketing activities affect your bottom line. Quickly understand and react to changes in business performance.',
+      'Custom dashboards that present and track your KPIs. Query and run complex analysis on the data in your warehouse.',
     icon: BoltIcon,
   },
 ]
@@ -148,12 +148,11 @@ export default function FeatureDetails() {
         <div className="relative mt-12 lg:mt-24 lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
           <div className="relative">
             <h4 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
-              Marketing Tech Implementation
+              We implement marketing technologies
             </h4>
             <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
-              We upgrade your marketing tech stack and automate the data
-              collection and processing from all sources, allowing you to
-              visualize data in real-time dashboards.
+              We upgrade your tech to allow us to create powerful marketing
+              automation and to help you make data-informed decisions.
             </p>
 
             <dl className="mt-10 space-y-10">
@@ -257,7 +256,8 @@ export default function FeatureDetails() {
                 Marketing Automation
               </h4>
               <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
-                Connect at the place at the perfect time to get the order.
+                Connect at the right place, at the perfect time to get the
+                order.
               </p>
 
               <dl className="mt-10 space-y-10">
