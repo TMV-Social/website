@@ -15,7 +15,7 @@ export default class CalendlyButton extends React.Component {
       <>
         <button
           className={this.props.className}
-          buttontext={this.props.buttontext}
+          data-buttontext={this.props.buttontext}
           onClick={() => this.setState({ isOpen: true })}
         >
           {this.props.buttontext}

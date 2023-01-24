@@ -33,7 +33,7 @@ export default function FeatureSection() {
     },
   ]
   return (
-    <div id="learn-more" className="py-12">
+    <section id="learn-more" className="py-12">
       <div className="sm:m mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="lg:text-center">
           <h2 className="text-base font-semibold uppercase tracking-wide text-violet-600 dark:text-violet-400">
@@ -78,6 +78,6 @@ export default function FeatureSection() {
           </dl>
         </div>
       </div>
-    </div>
+    </section>
   )
 }

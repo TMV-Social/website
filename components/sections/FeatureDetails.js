@@ -59,7 +59,7 @@ const communicationFeatures = [
 
 export default function FeatureDetails() {
   return (
-    <div className="overflow-hidden py-16 lg:py-24">
+    <section className="overflow-hidden py-16 lg:py-24">
       <div className="relative mx-auto max-w-xl px-6 lg:max-w-7xl lg:px-8">
         <svg
           className="absolute left-full hidden -translate-x-1/2 -translate-y-1/4 transform lg:block"
@@ -148,7 +148,7 @@ export default function FeatureDetails() {
         <div className="relative mt-12 lg:mt-24 lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
           <div className="relative">
             <h4 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
-              We implement marketing technologies
+              Connected marketing infrastructure
             </h4>
             <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
               We upgrade your tech to allow us to create powerful marketing
@@ -210,7 +210,7 @@ export default function FeatureDetails() {
             <Image
               className="relative mx-auto rounded"
               src={dashboard}
-              alt="image of business intelligence dashboard"
+              alt="sample business intelligence dashboard"
             />
           </div>
         </div>
@@ -253,7 +253,7 @@ export default function FeatureDetails() {
           <div className="lg:grid lg:grid-flow-row-dense lg:grid-cols-2 lg:items-center lg:gap-8">
             <div className="pl-5 lg:col-start-2">
               <h4 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
-                Marketing Automation
+                Data-driven marketing and automation
               </h4>
               <p className="mt-3 text-lg text-gray-500 dark:text-gray-300">
                 Connect at the right place, at the perfect time to get the
@@ -317,13 +317,13 @@ export default function FeatureDetails() {
                 <Image
                   className="relative mx-auto rounded"
                   src={email}
-                  alt="Workflow strategy image of person in front of whiteboard"
+                  alt="person in front of whiteboard planning marketing automation"
                 />
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   )
 }

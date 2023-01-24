@@ -5,12 +5,12 @@ import CalendlyButton from '../Calendly'
 
 export default function CTA2() {
   return (
-    <div className="relative bg-gray-800">
+    <section className="relative bg-gray-800">
       <div className="h-56 bg-indigo-600 sm:h-72 md:absolute md:left-0 md:h-full md:w-1/2">
         <Image
           className="h-full w-full object-cover"
           src={ctaHelpingPic}
-          alt="image of a consultant helping a marketer"
+          alt="consultant helping a marketer"
           placeholder="blur"
         />
       </div>
@@ -38,6 +38,6 @@ export default function CTA2() {
           </div>
         </div>
       </div>
-    </div>
+    </section>
   )
 }

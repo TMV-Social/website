@@ -5,7 +5,7 @@ import victorTestimonyPic from '/public/Victor-Jenkins.jpg'
 
 export default function Testimony() {
   return (
-    <section className="bg-indigo-800">
+    <div className="bg-indigo-800">
       <div className="mx-auto max-w-7xl md:grid md:grid-cols-2 md:px-6 lg:px-8">
         <div className="py-12 px-4 sm:px-6 md:flex md:flex-col md:border-r md:border-indigo-900 md:py-16 md:pl-0 md:pr-10 lg:pr-16">
           <blockquote className="mt-6 md:flex md:flex-grow md:flex-col">
@@ -25,13 +25,13 @@ export default function Testimony() {
                 their business setup.
               </p>
             </div>
-            <footer className="mt-8">
+            <div className="mt-8">
               <div className="flex items-start">
                 <div className="inline-flex flex-shrink-0 rounded-full border-2 border-white">
                   <Image
                     className="h-12 w-12 rounded-full"
                     src={mariahTestimonyPic}
-                    alt="image of Mariah Brunz"
+                    alt="Mariah Brunz founder at Farm Fresh Content"
                     placeholder="blur"
                     width={48}
                     height={48}
@@ -42,11 +42,11 @@ export default function Testimony() {
                     Mariah Brunz
                   </div>
                   <div className="text-base font-medium text-indigo-200">
-                    CEO, Farm Fresh Content
+                    Farm Fresh Content
                   </div>
                 </div>
               </div>
-            </footer>
+            </div>
           </blockquote>
         </div>
         <div className="border-t-2 border-indigo-900 py-12 px-4 sm:px-6 md:border-t-0 md:border-l md:py-16 md:pr-0 md:pl-10 lg:pl-16">
@@ -65,13 +65,13 @@ export default function Testimony() {
                 and open to suggestions before giving me advice.
               </p>
             </div>
-            <footer className="mt-8">
+            <div className="mt-8">
               <div className="flex items-start">
                 <div className="inline-flex flex-shrink-0 rounded-full border-2 border-white">
                   <Image
                     className="h-12 w-12 rounded-full"
                     src={victorTestimonyPic}
-                    alt="image of Victor Jenkins"
+                    alt="Victor Jenkins founder of View Attitudes"
                     placeholder="blur"
                     width={48}
                     height={48}
@@ -82,14 +82,14 @@ export default function Testimony() {
                     Victor Jenkins
                   </div>
                   <div className="text-base font-medium text-indigo-200">
-                    CEO, View Attitudes
+                    View Attitudes
                   </div>
                 </div>
               </div>
-            </footer>
+            </div>
           </blockquote>
         </div>
       </div>
-    </section>
+    </div>
   )
 }

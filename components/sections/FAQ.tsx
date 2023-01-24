@@ -9,7 +9,7 @@ function classNames(...classes: string[]) {
 
 export default function Faq({ faqItems }: { faqItems: faqProps[] }) {
   return (
-    <div id="faq" className="bg-gray-50 dark:bg-neutral-900">
+    <section id="faq" className="bg-gray-50 dark:bg-neutral-900">
       <div className="mx-auto max-w-7xl py-12 px-4 sm:py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl divide-y-2 divide-gray-200 dark:divide-gray-700">
           <h2 className="text-center text-3xl font-extrabold text-gray-900 dark:text-gray-50 sm:text-4xl">
@@ -48,6 +48,6 @@ export default function Faq({ faqItems }: { faqItems: faqProps[] }) {
           </dl>
         </div>
       </div>
-    </div>
+    </section>
   )
 }

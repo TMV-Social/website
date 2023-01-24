@@ -17,47 +17,47 @@ export default function HeroMenu() {
   return (
     <Popover>
       <div className="relative px-4 pt-6 sm:px-6 lg:px-8">
-        <nav
+        <div
           className="relative flex items-center justify-between sm:h-10 lg:justify-start"
           aria-label="Global"
         >
           <div className="flex flex-shrink-0 flex-grow items-center lg:flex-grow-0">
             <div className="flex w-full items-center justify-between md:w-auto">
-              <span className="sr-only">TMV Social</span>
-              <Link href="/">
-                <svg
-                  id="Layer_2"
-                  data-name="Layer 2"
-                  title="TMV Logo - home page"
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 300.62 300.62"
-                  className="h-12 w-auto md:h-16"
-                >
-                  <g id="Layer_1-2" data-name="Layer 1">
-                    <g>
-                      <rect fill="#2e4cff" width="300.62" height="300.62" />
+              <figure>
+                <figcaption className="sr-only">TMV Social</figcaption>
+                <Link href="/">
+                  <svg
+                    id="tmvLogo"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 300.62 300.62"
+                    className="h-12 w-auto md:h-16"
+                  >
+                    <g id="Layer_1-2" data-name="Layer 1">
                       <g>
-                        <path
-                          fill="#fff"
-                          d="M46.66,167.6v-27.56h-6.37v-15.6h6.37v-17.16h18.2v17.16h16.25v15.6h-16.25v25.87c0,7.54,4.03,10.66,10.4,10.66,1.43,0,2.73-.13,4.03-.65v15.86c-1.69,.65-4.16,1.04-7.02,1.04-16.51,0-25.61-8.45-25.61-25.22Z"
-                        />
-                        <path
-                          fill="#fff"
-                          d="M179.73,191.78h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.42c0-15.34,12.22-26,27.69-26,8.32,0,14.95,3.12,19.24,8.58,4.55-5.46,11.31-8.58,19.5-8.58,15.6,0,26.91,10.66,26.91,26v43.42Z"
-                        />
-                        <path
-                          fill="#fff"
-                          d="M200.73,191.78l-21.06-67.34h19.11l14.04,51.48h.52l13.91-51.48h18.98l-20.93,67.34h-24.57Z"
-                        />
-                        <path
-                          fill="#fff"
-                          d="M239.4,182.94c0-5.72,4.81-10.4,10.53-10.4s10.4,4.68,10.4,10.4-4.81,10.4-10.4,10.4-10.53-4.68-10.53-10.4Z"
-                        />
+                        <rect fill="#2e4cff" width="300.62" height="300.62" />
+                        <g>
+                          <path
+                            fill="#fff"
+                            d="M46.66,167.6v-27.56h-6.37v-15.6h6.37v-17.16h18.2v17.16h16.25v15.6h-16.25v25.87c0,7.54,4.03,10.66,10.4,10.66,1.43,0,2.73-.13,4.03-.65v15.86c-1.69,.65-4.16,1.04-7.02,1.04-16.51,0-25.61-8.45-25.61-25.22Z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="M179.73,191.78h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.68c0-5.72-4.16-9.88-9.75-9.88s-9.62,4.16-9.62,9.88v43.68h-18.2v-43.42c0-15.34,12.22-26,27.69-26,8.32,0,14.95,3.12,19.24,8.58,4.55-5.46,11.31-8.58,19.5-8.58,15.6,0,26.91,10.66,26.91,26v43.42Z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="M200.73,191.78l-21.06-67.34h19.11l14.04,51.48h.52l13.91-51.48h18.98l-20.93,67.34h-24.57Z"
+                          />
+                          <path
+                            fill="#fff"
+                            d="M239.4,182.94c0-5.72,4.81-10.4,10.53-10.4s10.4,4.68,10.4,10.4-4.81,10.4-10.4,10.4-10.53-4.68-10.53-10.4Z"
+                          />
+                        </g>
                       </g>
                     </g>
-                  </g>
-                </svg>
-              </Link>
+                  </svg>
+                </Link>
+              </figure>
               <div className="-mr-2 flex items-center md:hidden">
                 <Popover.Button className="inline-flex items-center justify-center rounded-md bg-white p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 dark:bg-black">
                   <span className="sr-only">Open main menu</span>
@@ -66,7 +66,7 @@ export default function HeroMenu() {
               </div>
             </div>
           </div>
-          <div className="hidden md:ml-10 md:block md:space-x-8 md:pr-4">
+          <nav className="hidden md:ml-10 md:block md:space-x-8 md:pr-4">
             {navigation.map((item) => (
               <Link
                 href={item.href}
@@ -80,8 +80,8 @@ export default function HeroMenu() {
               buttontext="Schedule a Meeting"
               className="font-medium text-blue-600 hover:text-blue-800 dark:text-amber-500 dark:hover:text-orange-400"
             />
-          </div>
-        </nav>
+          </nav>
+        </div>
       </div>
 
       <Transition

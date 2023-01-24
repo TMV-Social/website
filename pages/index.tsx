@@ -147,7 +147,6 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
         ]}
       />
       <Layout preview={preview}>
-        <HeroSection />
         <Testimony />
         <FeatureSection />
         <CTA />

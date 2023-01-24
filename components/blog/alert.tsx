@@ -5,7 +5,7 @@ import Container from '../container'
 
 export default function Alert({ preview }) {
   return (
-    <div
+    <aside
       className={cn(
         'border-b dark:border-gray-900 dark:bg-black dark:text-white',
         {
@@ -42,6 +42,6 @@ export default function Alert({ preview }) {
           )}
         </div>
       </Container>
-    </div>
+    </aside>
   )
 }
