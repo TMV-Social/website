@@ -1,10 +1,10 @@
 import { ArticleJsonLd, NextSeo } from 'next-seo'
 
+import BlogLayout from '../../components/blog/blog-layout'
 import HeroPost from '../../components/blog/hero-post'
 import Intro from '../../components/blog/intro'
 import MoreStories from '../../components/blog/more-stories'
 import Container from '../../components/container'
-import Layout from '../../components/layout'
 import { indexQuery, settingsQuery } from '../../lib/queries'
 import { usePreviewSubscription } from '../../lib/sanity'
 import { getClient, overlayDrafts } from '../../lib/sanity.server'
@@ -36,7 +36,7 @@ export default function Index({
               url: '/images/campaign-creators-8F4EX4Nw1yY-unsplash.jpg',
               width: 1200,
               height: 800,
-              alt: 'image of a person infront of a whiteboard',
+              alt: 'a person in front of a whiteboard',
               type: 'image/jpg',
             },
           ],
@@ -51,7 +51,7 @@ export default function Index({
         description="TMV's Blog on MarTech, development and culture."
         datePublished={heroPost.date}
       />
-      <Layout preview={preview}>
+      <BlogLayout preview={preview}>
         <Container>
           <Intro />
           {heroPost && (
@@ -66,7 +66,7 @@ export default function Index({
           )}
           {morePosts.length > 0 && <MoreStories posts={morePosts} />}
         </Container>
-      </Layout>
+      </BlogLayout>
     </>
   )
 }
