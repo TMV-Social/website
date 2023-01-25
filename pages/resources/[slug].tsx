@@ -2,6 +2,7 @@ import ErrorPage from 'next/error'
 import { useRouter } from 'next/router'
 import { ArticleJsonLd, NextSeo } from 'next-seo'
 
+import BlogLayout from '../../components/blog/blog-layout'
 import Header from '../../components/blog/header'
 import MoreStories from '../../components/blog/more-stories'
 import PostBody from '../../components/blog/post-body'
@@ -9,7 +10,6 @@ import PostHeader from '../../components/blog/post-header'
 import PostTitle from '../../components/blog/post-title'
 import SectionSeparator from '../../components/blog/section-separator'
 import Container from '../../components/container'
-import Layout from '../../components/layout'
 import { postQuery, postSlugsQuery, settingsQuery } from '../../lib/queries'
 import { urlForImage, usePreviewSubscription } from '../../lib/sanity'
 import { getClient, overlayDrafts } from '../../lib/sanity.server'
@@ -39,7 +39,7 @@ export default function Post(props: Props) {
   }
 
   return (
-    <Layout preview={preview}>
+    <BlogLayout preview={preview}>
       <Container>
         <Header />
         {router.isFallback ? (
@@ -106,7 +106,7 @@ export default function Post(props: Props) {
           </>
         )}
       </Container>
-    </Layout>
+    </BlogLayout>
   )
 }
 
