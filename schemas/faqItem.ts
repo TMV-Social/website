@@ -1,5 +1,5 @@
-import { defineType } from 'sanity'
 import { CommentIcon } from '@sanity/icons'
+import { defineType } from 'sanity'
 
 export default defineType({
   name: 'faqItem',
@@ -16,7 +16,7 @@ export default defineType({
     {
       name: 'answer',
       title: 'Answer',
-      type: 'text',
+      type: 'simpleRichText',
       validation: (Rule) => Rule.required(),
     },
     {
