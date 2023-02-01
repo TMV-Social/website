@@ -3,7 +3,7 @@ import { defineType } from 'sanity'
 
 export default defineType({
   name: 'author',
-  title: 'Author',
+  title: 'Team',
   icon: UserIcon,
   type: 'document',
   fields: [
@@ -19,6 +19,16 @@ export default defineType({
       type: 'image',
       options: { hotspot: true },
       validation: (Rule) => Rule.required(),
+    },
+    {
+      name: 'jobTitle',
+      title: 'Job Title',
+      type: 'string',
+    },
+    {
+      name: 'bio',
+      title: 'Bio',
+      type: 'simpleRichText',
     },
   ],
 })

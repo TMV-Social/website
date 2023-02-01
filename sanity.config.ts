@@ -9,10 +9,30 @@ import { unsplashImageAsset } from 'sanity-plugin-asset-source-unsplash'
 
 import { PostsPreview } from './components/Posts/PostsPreview'
 import authorType from './schemas/author'
-import postType from './schemas/post'
-import settingsType from './schemas/settings'
-import faqType from './schemas/faqItem'
+import customerReviewType from './schemas/customerReview'
+import faqItemType from './schemas/faqItem'
+import calendlyLinkType from './schemas/objects/calendlyLink'
+import customerType from './schemas/objects/customer'
+import externalLinkType from './schemas/objects/externalLink'
+import figureType from './schemas/objects/figure'
+import internalLinkType from './schemas/objects/internalLink'
+import portableTextType from './schemas/objects/portableText'
+import simpleRichTextType from './schemas/objects/simpleRichText'
+import pageType from './schemas/page'
+import painPointItemType from './schemas/painPointItem'
 import policyType from './schemas/policy'
+import postType from './schemas/post'
+import callToActionType from './schemas/sections/callToAction'
+import faqType from './schemas/sections/faq'
+import heroType from './schemas/sections/hero'
+import socialProofType from './schemas/sections/socialProof'
+import storyType from './schemas/sections/story'
+import teamType from './schemas/sections/team'
+import settingsType from './schemas/settings'
+import solutionItemType from './schemas/solutionItem'
+import painPointType from './schemas/sections/painPoint'
+import solutionType from './schemas/sections/solution'
+import logoCloudType from './schemas/sections/logoCloud'
 
 // @TODO: update next-sanity/studio to automatically set this when needed
 const basePath = '/studio'
@@ -24,7 +44,33 @@ export default createConfig({
   title: process.env.NEXT_PUBLIC_SANITY_PROJECT_TITLE || 'TMV Social',
   schema: {
     // If you want more content types, you can add them to this array
-    types: [settingsType, postType, authorType, faqType, policyType],
+    types: [
+      settingsType,
+      postType,
+      authorType,
+      policyType,
+      pageType,
+      heroType,
+      callToActionType,
+      figureType,
+      calendlyLinkType,
+      externalLinkType,
+      internalLinkType,
+      simpleRichTextType,
+      portableTextType,
+      customerReviewType,
+      socialProofType,
+      customerType,
+      painPointItemType,
+      solutionItemType,
+      faqItemType,
+      teamType,
+      faqType,
+      storyType,
+      painPointType,
+      solutionType,
+      logoCloudType,
+    ],
   },
   plugins: [
     deskTool({
