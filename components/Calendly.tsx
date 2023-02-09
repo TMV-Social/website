@@ -1,8 +1,24 @@
-import React from 'react'
+import React, { Component } from 'react'
 import { PopupModal } from 'react-calendly'
 
-export default class CalendlyButton extends React.Component {
-  constructor(props) {
+export interface CalendlyButtonProps {
+  className?: string
+  buttontext?: string
+  url?: string
+  pageSettings?: any
+  utm?: any
+  prefill?: any
+}
+
+export interface CalendlyButtonState {
+  isOpen: boolean
+}
+
+export default class CalendlyButton extends Component<
+  CalendlyButtonProps,
+  CalendlyButtonState
+> {
+  constructor(props: CalendlyButtonProps) {
     super(props)
 
     this.state = {
@@ -22,7 +38,7 @@ export default class CalendlyButton extends React.Component {
         </button>
         {typeof window !== 'undefined' && (
           <PopupModal
-            url="https://calendly.com/codytucker/quick-chat"
+            url={this.props.url}
             pageSettings={this.props.pageSettings}
             utm={this.props.utm}
             prefill={this.props.prefill}

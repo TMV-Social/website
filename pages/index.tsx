@@ -1,15 +1,17 @@
 import { FAQPageJsonLd, LocalBusinessJsonLd, NextSeo } from 'next-seo'
 
+import mariahTestimonyPic from '/public/Mariah-Brunz2.jpg'
+import victorTestimonyPic from '/public/Victor-Jenkins.jpg'
+
 import Layout from '../components/layout'
 import CTA from '../components/sections/CTA'
 import CTA2 from '../components/sections/CTA2'
 import Faq from '../components/sections/FAQ'
-import FeatureDetails from '../components/sections/FeatureDetails'
-import FeatureSection from '../components/sections/FeatureSection'
-import HeroSection from '../components/sections/HeroSection'
+import PainPoints from '../components/sections/PainPoints'
+import SocialProof from '../components/sections/SocialProof'
+import Solutions from '../components/sections/Solutions'
 import Team from '../components/sections/Team'
 import TechCloud from '../components/sections/TechCloud'
-import Testimony from '../components/sections/Testimonies'
 import { faqItemQuery } from '../lib/queries'
 import { usePreviewSubscription } from '../lib/sanity'
 import { getClient, overlayDrafts } from '../lib/sanity.server'
@@ -20,6 +22,184 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
     enabled: preview,
   })
 
+  const painPoint = {
+    heading: 'Your marketing system needs an upgrade',
+    tagline: "Technology moves fast, and you may not know what you're missing.",
+    content:
+      'Before TMV Marketers feel overwhelmed, attribution seems impossible, budgets are hard to set, tools are disconnected, data entry requires multiple screens, and people are stressed. After TMV Data lives in one place, marketers are on top of things, progress is clear, and a sense of calm sets in.',
+    painPointItems: [
+      {
+        _id: 1,
+        name: 'Contact Management',
+        content:
+          'Segment contacts into audiences for marketing campaigns across multiple channels. Connect via SMS, Email, remarketing, etc.',
+        icon: 'GlobeAltIcon',
+      },
+      {
+        _id: 2,
+        name: 'Multi-Channel Attribution',
+        content:
+          'Understand your complete customer journey and see which marketing channels produce the best ROI.',
+        icon: 'ScaleIcon',
+      },
+      {
+        _id: 3,
+        name: 'Business Intelligence',
+        content:
+          'See how sales and marketing activities affect your bottom line. Quickly understand and react to changes in business performance.',
+        icon: 'BuildingStorefrontIcon',
+      },
+      {
+        _id: 4,
+        name: 'Data-Driven Marketing',
+        content:
+          "Personalize marketing campaigns to speak directly to your customer's preferences and needs.",
+        icon: 'BoltIcon',
+      },
+    ],
+  }
+
+  const customerReviews = [
+    {
+      _key: '1',
+      name: 'Mariah Brunz',
+      title: 'Farm Fresh Content',
+      content:
+        'TMV has a detail-oriented support system for marketing services. I love bouncing ideas and going to them for the most updated analytics and marketing tools. I have been highly impressed by their business setup.',
+      figure: { image: mariahTestimonyPic, alt: 'Mariah Brunz' },
+    },
+    {
+      _key: '2',
+      name: 'Victor Jenkins',
+      title: 'View Attitudes',
+      content:
+        'There was none of the smarmy, unprofessional conduct we as marketers often exhibit. I found them engaging, knowledgeable, and open to suggestions before giving me advice.',
+      figure: { image: victorTestimonyPic, alt: 'Victor Jenkins' },
+    },
+  ]
+
+  const team = {
+    heading: 'Our Leadership',
+    content:
+      'TMV Social is a marketing agency located in central Nebraska. TMV develops and implements marketing technologies to help businesses increase sales and retain customers.',
+    author: [
+      {
+        _id: '1',
+        name: 'Cody Tucker',
+        role: 'Founder',
+        imageAlt: 'Cody Tucker founder of TMV Social',
+        bio: 'Cody is a full stack web developer and marketing professional with over a decade of experience in web development, advertising, sales, and marketing.',
+        twitterUrl: 'https://twitter.com/theCodyWTucker',
+        linkedinUrl: 'https://www.linkedin.com/in/codywtucker/',
+        websiteURL: 'https://codywtucker.com/about/',
+      },
+    ],
+  }
+
+  const callToAction = {
+    heading: 'You own the tech, we make it work.',
+    tagline: "No marketing admin? We'll run it for you.",
+    links: [
+      {
+        buttonText: 'Schedule Good-Fit Call',
+        _type: 'calendlyLink',
+        calendlyLink: 'https://calendly.com/codytucker/quick-chat',
+      },
+      {
+        href: 'https://www.tmvsocial.com/#faq',
+        linkText: 'FAQs',
+        _type: 'externalLink',
+      },
+    ],
+  }
+
+  const logoCloud = {
+    heading: "We're experts in the latest and most innovative technologies.",
+    content:
+      "We're a tech-first marketing agency because getting consistent results without a connected sales and marketing infrastructure is nearly impossible. It takes time to get comfortable with a new system, but chances are, you're tired of wasting money. We partner with organizations that are ready for change.",
+    links: [
+      {
+        Url: 'https://calendly.com/codytucker/quick-chat',
+        _key: '3ffd58485fee',
+        _type: 'calendlyLink',
+        buttonText: 'Book a Call',
+      },
+      {
+        _key: 'e947dbd0f771',
+        _type: 'externalLink',
+        href: 'https://www.tmvsocial.com/contact',
+        linkText: 'Send a Message',
+      },
+    ],
+  }
+
+  const solution = [
+    {
+      _key: 1,
+      heading: 'Connected marketing infrastructure',
+      tagline:
+        'We upgrade your tech to allow us to create powerful marketing automation and to help you make data-informed decisions.',
+      figure: '/Dashboard.webp',
+      solutionItem: [
+        {
+          _key: 1,
+          name: 'CRM Customization',
+          content: [
+            'One source of truth for contact info, orders, preferences, and interactions. Customized to help you run at light-speed, without pointless data-entry.',
+          ],
+          icon: 'GlobeAltIcon',
+        },
+        {
+          _key: 2,
+          name: 'Customer Data Platform',
+          content: [
+            'A connector and warehouse that collects and standardizes data from every source that matters to your business.',
+          ],
+          icon: 'ScaleIcon',
+        },
+        {
+          _key: 3,
+          name: 'BI Dashboards',
+          content: [
+            'Custom dashboards that present and track your KPIs. Query and run complex analyses on the data in your warehouse.',
+          ],
+          icon: 'BoltIcon',
+        },
+      ],
+    },
+    {
+      _key: 2,
+      heading: 'Data-driven marketing and automation',
+      tagline: 'We use your data to create personalized marketing campaigns.',
+      figure: '/campaign-creators.jpg',
+      solutionItem: [
+        {
+          _key: 1,
+          name: 'Audience Actions',
+          content: [
+            'Segment customers and prospects into audiences, send audiences to paid ad channels for remarketing or send targeted messages.',
+          ],
+          icon: 'UserGroupIcon',
+        },
+        {
+          _key: 2,
+          name: 'Reminder emails',
+          content: [
+            'Send cart-recovery emails or meeting reminders. Use customer data to power in-app notifications and SMS messaging.',
+          ],
+          icon: 'EnvelopeIcon',
+        },
+        {
+          _key: 3,
+          name: 'Mobile notifications',
+          content: [
+            'Use customer data to power in-app notifications and SMS messaging.',
+          ],
+          icon: 'ChatBubbleBottomCenterTextIcon',
+        },
+      ],
+    },
+  ]
   return (
     <>
       <NextSeo
@@ -147,13 +327,13 @@ export default function Home({ faqItems: initialAllPosts, preview }) {
         ]}
       />
       <Layout preview={preview}>
-        <Testimony />
-        <FeatureSection />
-        <CTA />
-        <FeatureDetails />
-        <TechCloud />
+        <SocialProof customerReviews={customerReviews} />
+        <PainPoints painPoint={painPoint} />
+        <CTA callToAction={callToAction} />
+        <Solutions solution={solution} />
+        <TechCloud logoCloud={logoCloud} />
         <Faq faqItems={faqItems} />
-        <Team />
+        <Team team={team} />
         <CTA2 />
       </Layout>
     </>

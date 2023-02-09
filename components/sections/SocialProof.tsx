@@ -1,0 +1,54 @@
+import Image from 'next/image'
+
+export default function SocialProof({ customerReviews }) {
+  return (
+    <div className="bg-indigo-800">
+      <div className="mx-auto max-w-7xl gap-2 py-2 md:grid md:grid-cols-2">
+        {customerReviews.map((review, _key) => (
+          <div
+            key={_key}
+            className="border-t-2 border-indigo-900 py-12 px-4 first:border-transparent sm:px-12 md:flex md:flex-col md:border-t-0 md:border-l-2"
+          >
+            <blockquote className="mt-6 flex-col md:flex md:flex-grow">
+              <div className="relative text-lg font-medium text-white md:flex-grow">
+                <svg
+                  className="absolute top-0 left-0 h-8 w-8 -translate-x-3 -translate-y-2 transform text-indigo-600"
+                  fill="currentColor"
+                  viewBox="0 0 32 32"
+                  aria-hidden="true"
+                >
+                  <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
+                </svg>
+                <p className="prose relative text-white sm:prose-lg">
+                  {review.content}
+                </p>
+              </div>
+              <div className="mt-8">
+                <div className="flex items-start">
+                  <div className="inline-flex flex-shrink-0 rounded-full border-2 border-white">
+                    <Image
+                      className="h-12 w-12 rounded-full"
+                      src={review.figure.image}
+                      alt="Mariah Brunz founder at Farm Fresh Content"
+                      placeholder="blur"
+                      width={48}
+                      height={48}
+                    />
+                  </div>
+                  <div className="ml-4">
+                    <div className="text-base font-medium text-white">
+                      {review.name}
+                    </div>
+                    <div className="text-base font-medium text-indigo-200">
+                      {review.title}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </blockquote>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
