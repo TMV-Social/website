@@ -2,31 +2,16 @@ import Image from 'next/image'
 
 import codyProfilePic from '../../public/Cody-Tucker.jpg'
 
-const people = [
-  {
-    name: 'Cody Tucker',
-    role: 'Founder',
-    imageAlt: 'Cody Tucker founder of TMV Social',
-    bio: 'Cody is a full stack web developer and marketing professional with over a decade of experience in web development, advertising, sales, and marketing.',
-    twitterUrl: 'https://twitter.com/theCodyWTucker',
-    linkedinUrl: 'https://www.linkedin.com/in/codywtucker/',
-    websiteURL: 'https://codywtucker.com/about/',
-  },
-  // More people...
-]
-
-export default function Team() {
+export default function Team({ team }) {
   return (
     <section className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:px-8 lg:pt-24">
       <div className="space-y-12 lg:grid lg:grid-cols-3 lg:gap-4 lg:space-y-0">
         <div className="space-y-5 sm:space-y-4">
           <h2 className="text-3xl font-extrabold tracking-tight dark:text-white sm:text-4xl">
-            Our Leadership
+            {team.heading}
           </h2>
           <p className="text-lg text-gray-500 dark:text-gray-400">
-            TMV Social is a marketing agency located in central Nebraska. TMV
-            develops and implements marketing technologies to help businesses
-            increase sales and retain customers.
+            {team.content}
           </p>
         </div>
         <div className="lg:col-span-2">
@@ -34,35 +19,35 @@ export default function Team() {
             role="list"
             className="space-y-12 sm:-mt-8 sm:space-y-0 sm:divide-y sm:divide-gray-200 lg:gap-x-8 lg:space-y-0"
           >
-            {people.map((person) => (
-              <li key={person.name} className="dark:text-gray-50 sm:py-8">
+            {team.author.map((author) => (
+              <li key={author._id} className="dark:text-gray-50 sm:py-8">
                 <div className="space-y-4 sm:grid sm:grid-cols-3 sm:items-start sm:gap-6 sm:space-y-0">
                   <div className="aspect-w-1 aspect-h-1 sm:aspect-w-3 sm:aspect-h-4">
                     <Image
                       className="rounded-lg object-cover shadow-lg"
                       src={codyProfilePic}
-                      alt={person.imageAlt}
+                      alt={author.imageAlt}
                       placeholder="blur"
-                      layout="fill"
+                      fill
                     />
                   </div>
                   <div className="sm:col-span-2">
                     <div className="space-y-4">
                       <div className="space-y-1 text-lg font-medium leading-6">
-                        <h3>{person.name}</h3>
+                        <h3>{author.name}</h3>
                         <p className="text-violet-600 dark:text-violet-400">
-                          {person.role}
+                          {author.role}
                         </p>
                       </div>
                       <div className="text-lg">
                         <p className="text-gray-500 dark:text-gray-400">
-                          {person.bio}
+                          {author.bio}
                         </p>
                       </div>
                       <ul role="list" className="flex space-x-5">
                         <li>
                           <a
-                            href={person.twitterUrl}
+                            href={author.twitterUrl}
                             rel="me"
                             className="text-gray-400 hover:text-gray-500"
                           >
@@ -79,7 +64,7 @@ export default function Team() {
                         </li>
                         <li>
                           <a
-                            href={person.linkedinUrl}
+                            href={author.linkedinUrl}
                             rel="me"
                             className="text-gray-400 hover:text-gray-500"
                           >
@@ -100,7 +85,7 @@ export default function Team() {
                         </li>
                         <li>
                           <a
-                            href={person.websiteURL}
+                            href={author.websiteURL}
                             rel="me"
                             className="text-gray-400 hover:text-gray-500"
                           >

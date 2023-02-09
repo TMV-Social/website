@@ -1,44 +1,23 @@
-import Link from 'next/link'
+import CTAButtons from '../CTAButtons'
 
-import CalendlyButton from '../Calendly'
-
-export default function TechCloud() {
+export default function TechCloud({ logoCloud }) {
   return (
-    <section className="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
+    <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
       <div className="flex flex-col-reverse lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
         <div className="mt-8 lg:mt-0">
           <h2 className="text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
-            We&apos;re experts in the latest and most innovative technologies.
+            {logoCloud.heading}
           </h2>
           <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
-            We&apos;re a tech-first marketing agency because getting consistent
-            results without a connected sales and marketing infrastructure is
-            nearly impossible.
+            {logoCloud.content}
           </p>
-          <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
-            It takes time to get comfortable with a new system, but chances are,
-            you&apos;re tired of wasting money. We partner with organizations
-            that are ready for change.
-          </p>
-          <p className="mt-3 max-w-3xl text-lg text-gray-500 dark:text-gray-400">
-            Book a call to see if we&apos;re a good fit, or send a message for a
-            quote.
-          </p>
-          <div className="mt-8 sm:flex">
-            <div className="flex flex-col">
-              <CalendlyButton
-                className="items-center justify-center rounded-md border border-transparent bg-indigo-600 px-5 py-3 text-base font-medium text-white shadow hover:bg-indigo-700 sm:flex"
-                buttontext="Book a Call"
-              />
-            </div>
-            <div className="mt-3 sm:mt-0 sm:ml-3">
-              <Link
-                href="/contact"
-                className="flex items-center justify-center rounded-md border border-transparent bg-white px-5 py-3 text-base font-medium text-indigo-700 hover:text-black dark:border-slate-700 dark:bg-slate-800 dark:text-violet-400 dark:hover:bg-transparent dark:hover:text-white"
-              >
-                Send a Message
-              </Link>
-            </div>
+
+          <div className="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+            <CTAButtons
+              links={logoCloud.links}
+              externalClassName="mt-3 sm:mt-0 sm:ml-3 flex w-full items-center justify-center rounded-md border border-transparent bg-indigo-100 px-8 py-3 text-base font-medium text-indigo-700 hover:bg-indigo-200 dark:border-slate-700 dark:bg-slate-800 dark:text-violet-300 dark:hover:bg-slate-700 sm:flex md:py-4 md:px-10 md:text-lg"
+              calendlyClassName="flex w-full items-center justify-center rounded-md border border-transparent bg-indigo-600 px-8 py-3 text-base font-medium text-white hover:bg-indigo-700 md:py-4 md:px-10 md:text-lg"
+            />
           </div>
         </div>
         <div className="mt-8 grid grid-cols-2 gap-0.5 md:grid-cols-3 lg:mt-0 lg:grid-cols-2">

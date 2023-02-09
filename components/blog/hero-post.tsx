@@ -4,7 +4,6 @@ import { PostProps } from '../../types'
 import Avatar from './avatar'
 import CoverImage from './cover-image'
 import Date from './date'
-import PostTitle from './post-title'
 
 export default function HeroPost(props: PostProps) {
   const { title, coverImage, date, excerpt, author, slug } = props

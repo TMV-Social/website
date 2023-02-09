@@ -4,7 +4,6 @@ import { LocalBusinessJsonLd, NextSeo } from 'next-seo'
 
 import Footer from '../components/footer'
 import Form from '../components/form'
-import Testimony from '../components/sections/Testimonies'
 
 export default function Contact() {
   return (
@@ -236,7 +235,6 @@ export default function Contact() {
             </div>
           </div>
         </div>
-        <Testimony />
         <Footer />
       </>
     </>
