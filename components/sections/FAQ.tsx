@@ -1,5 +1,6 @@
 import { Disclosure } from '@headlessui/react'
 import { ChevronDownIcon } from '@heroicons/react/24/outline'
+import { PortableText } from '@portabletext/react'
 
 import { faqProps } from '../../types'
 
@@ -38,7 +39,7 @@ export default function Faq({ faqItems }: { faqItems: faqProps[] }) {
                     </dt>
                     <Disclosure.Panel as="dd" className="mt-2 pr-12">
                       <p className="text-base text-gray-500 dark:text-gray-400">
-                        {faqItem.answer}
+                        <PortableText value={faqItem.answer} />
                       </p>
                     </Disclosure.Panel>
                   </>

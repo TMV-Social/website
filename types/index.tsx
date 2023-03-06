@@ -15,6 +15,6 @@ export interface PostProps {
 
 export interface faqProps {
   _id: string
-  answer: string
+  answer: any
   question: string
 }
