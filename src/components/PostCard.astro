@@ -1,0 +1,44 @@
+---
+import { getEntry, type CollectionEntry } from 'astro:content';
+interface Props {
+  post: CollectionEntry<'articles'>;
+  featured?: boolean;
+}
+const { post, featured } = Astro.props;
+const { title, date, cover, excerpt } = post.data;
+const {
+  data: { title: author, picture },
+} = await getEntry(post.data.author);
+const href = `/articles/${post.id}`;
+---
+
+<article class="space-y-5">
+  <a href={href} tabindex="-1" aria-hidden="true" class="block">
+    <img
+      src={cover}
+      alt=""
+      class="aspect-video w-full rounded-lg object-cover shadow-md"
+      loading={featured ? 'eager' : 'lazy'}
+    />
+  </a>
+  <h2
+    class:list={[
+      'font-bold tracking-tight',
+      featured ? 'text-4xl md:text-6xl' : 'text-3xl',
+    ]}
+  >
+    <a class="hover:underline" href={href}>
+      {title}
+    </a>
+  </h2>
+  <time class="block" datetime={date.toISOString()}>
+    {date.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}
+  </time>
+  <p class="text-lg">{excerpt}</p>
+  <div class="flex items-center gap-3 font-bold">
+    {picture && (
+      <img src={picture} alt="" class="size-12 rounded-full object-cover" />
+    )}
+    {author}
+  </div>
+</article>

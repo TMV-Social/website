@@ -1,56 +1,63 @@
 {
-  "private": true,
-  "scripts": {
-    "build": "next build",
-    "dev": "next",
-    "format": "npx prettier --write . --ignore-path .gitignore",
-    "lint": "next lint -- --ignore-path .gitignore",
-    "lint:fix": "npm run format && npm run lint -- --fix",
-    "start": "next start",
-    "type-check": "tsc --noEmit"
+  "name": "tmvsocial.com",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": "24.x"
   },
-  "prettier": {
-    "semi": false,
-    "singleQuote": true
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "lint": "eslint . && stylelint \"src/**/*.{css,astro}\" --allow-empty-input",
+    "typecheck": "astro check",
+    "lint:fix": "eslint . --fix && stylelint \"src/**/*.{css,astro}\" --allow-empty-input --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky"
   },
   "dependencies": {
-    "@headlessui/react": "^1.7.3",
-    "@heroicons/react": "^2.0.12",
-    "@portabletext/react": "^1.0.6",
-    "@sanity/image-url": "^1.0.1",
-    "@sanity/vision": "3.0.0-dev-preview.22",
-    "@sanity/webhook": "^2.0.0",
-    "@vercel/analytics": "^0.1.5",
-    "classnames": "^2.3.2",
-    "date-fns": "^2.29.3",
-    "mongodb": "4.11.0",
-    "next": "^13.0.0",
-    "next-sanity": "^1.0.0",
-    "next-seo": "^5.8.0",
-    "react": "^18.2.0",
-    "react-calendly": "^4.1.0",
-    "react-dom": "^18.2.0",
-    "react-is": "^18.2.0",
-    "sanity": "3.0.0-dev-preview.22",
-    "sanity-plugin-asset-source-unsplash": "3.0.0-v3-studio.10",
-    "styled-components": "^5.3.6"
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@eslint/js": "^10.0.1",
     "@tailwindcss/aspect-ratio": "^0.4.2",
-    "@tailwindcss/forms": "^0.5.3",
-    "@tailwindcss/typography": "0.5.7",
-    "@types/react": "^18.0.23",
-    "autoprefixer": "^10.4.12",
-    "eslint": "^8.26.0",
-    "eslint-auto-fix": "^1.0.4",
-    "eslint-config-next": "^13.0.0",
-    "eslint-plugin-simple-import-sort": "^8.0.0",
-    "groq": "^2.33.2",
-    "postcss": "^8.4.18",
-    "prettier": "^2.7.1",
-    "prettier-plugin-packagejson": "^2.3.0",
-    "prettier-plugin-tailwindcss": "^0.1.13",
-    "tailwindcss": "^3.2.1",
-    "typescript": "^4.8.4"
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/typography": "^0.5.20",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "postcss-html": "^2.0.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "stylelint": "^18.2.0",
+    "systomic": "^0.6.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.astro": [
+      "eslint --fix",
+      "stylelint --fix",
+      "prettier --write"
+    ],
+    "*.css": [
+      "stylelint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md}": [
+      "prettier --write"
+    ]
   }
 }
