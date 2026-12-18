@@ -29,6 +29,11 @@ The Vercel project was created for Next.js.
 `site` in `astro.config.mjs` is `https://www.tmvsocial.com`, and output uses `trailingSlash: 'never'` with `build.format: 'file'` so the addresses the Next.js site published stay the same.
 `@astrojs/sitemap` generates the sitemap from the same URL.
 
+## Analytics carried over from the Next.js site
+
+`PUBLIC_GA_ID` enables Google Analytics, with the existing Vercel `NEXT_PUBLIC_GA_ID` accepted at build time as a fallback so production keeps its measurement ID without a dashboard rename.
+Vercel Analytics renders through `@vercel/analytics/astro` in the layout, as the old `_app.tsx` rendered it, and the Ortto tracker stays production-only.
+
 ## `systomic/prefer-temporal` is off
 
 Node releases this project supports do not all ship `Temporal`, and Astro content collections return `Date`.
