@@ -1,0 +1,20 @@
+---
+import { getEntry, render } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const privacy = await getEntry('policies', 'privacy');
+if (!privacy) throw new Error('Missing privacy notice');
+const { Content } = await render(privacy);
+---
+
+<Layout
+  title={privacy.data.title}
+  description="How TMV Social collects, uses and protects personal information."
+>
+  <main class="prose mx-auto px-5 py-12 dark:prose-invert [overflow-wrap:anywhere]">
+    <nav class="mb-10">
+      <a href="/">Home</a>
+    </nav>
+    <Content />
+  </main>
+</Layout>

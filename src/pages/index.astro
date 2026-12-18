@@ -1,0 +1,137 @@
+---
+import Faq from '../components/Faq.astro';
+import CTA from '../components/home/CTA.astro';
+import CTA2 from '../components/home/CTA2.astro';
+import FeatureDetails from '../components/home/FeatureDetails.astro';
+import FeatureSection from '../components/home/FeatureSection.astro';
+import HeroSection from '../components/home/HeroSection.astro';
+import Team from '../components/home/Team.astro';
+import TechCloud from '../components/home/TechCloud.astro';
+import Testimonies from '../components/home/Testimonies.astro';
+import Layout from '../layouts/Layout.astro';
+
+const title = 'TMV Social - Modern Marketing Solutions';
+const description =
+  "TMV implements CRMs, CDPs, and dashboards that supercharge marketing results. No marketing admin? We'll run them for you.";
+
+const localBusinessJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': 'https://www.tmvsocial.com/',
+  name: 'TMV Social',
+  description: 'Marketing Consultants',
+  url: 'https://www.tmvsocial.com/',
+  telephone: '+13082242800',
+  priceRange: '$$$$$',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '5400 Coal Chute Rd',
+    addressLocality: 'Kearney',
+    addressRegion: 'NE',
+    postalCode: '68847',
+    addressCountry: 'US',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: '40.699604',
+    longitude: '-99.010313',
+  },
+  areaServed: [
+    {
+      '@type': 'GeoCircle',
+      geoMidpoint: {
+        '@type': 'GeoCoordinates',
+        latitude: '40.699604',
+        longitude: '-99.010313',
+      },
+      geoRadius: '160934',
+    },
+  ],
+  image: [
+    '/headway.jpg',
+    '/campaign-creators.jpg',
+    '/kaleidico-26MJGnCM0Wc-unsplash.jpg',
+  ],
+  sameAs: [
+    'https://www.facebook.com/TMVSocial',
+    'https://www.linkedin.com/company/tmv-social',
+    'https://twitter.com/tmvsocial',
+    'https://www.youtube.com/channel/UCtxV71Em_Bu9YYTVap-N_vA',
+    'https://maps.google.com/?cid=11293463233304598960',
+  ],
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      opens: '09:00',
+      closes: '17:00',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    },
+  ],
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: '5',
+    ratingCount: '2',
+  },
+  review: [
+    {
+      '@type': 'Review',
+      author: { '@type': 'Person', name: 'Mariah Brunz' },
+      datePublished: '2020-05-04',
+      name: 'Digital Marketing Services',
+      reviewBody:
+        'TMV has a detail-oriented support system for marketing services. I love bouncing ideas and going to them for the most updated analytics and marketing tools. I have been highly impressed by their business setup.',
+      reviewRating: {
+        '@type': 'Rating',
+        bestRating: '5',
+        worstRating: '1',
+        reviewAspect: 'Services',
+        ratingValue: '5',
+      },
+    },
+    {
+      '@type': 'Review',
+      author: { '@type': 'Person', name: 'Victor Jenkins' },
+      datePublished: '2020-06-15',
+      name: 'Digital Marketers',
+      reviewBody:
+        'There was none of the smarmy, unprofessional conduct we as digital marketers often exhibit. I found them engaging, knowledgeable, and open to suggestions before giving me advice.',
+      reviewRating: {
+        '@type': 'Rating',
+        bestRating: '5',
+        worstRating: '1',
+        reviewAspect: 'Services',
+        ratingValue: '5',
+      },
+    },
+  ],
+};
+---
+
+<Layout title={title} description={description}>
+  <Fragment slot="head">
+    <meta name="twitter:creator" content="@cody_tmv" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="800" />
+    <meta property="og:image:alt" content="2 people coding on laptops" />
+    <meta property="og:image:type" content="image/jpg" />
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(localBusinessJsonLd)}
+    />
+  </Fragment>
+
+  <div class="min-h-dvh">
+    <HeroSection />
+    <main>
+      <Testimonies />
+      <FeatureSection />
+      <CTA />
+      <FeatureDetails />
+      <TechCloud />
+      <Faq />
+      <Team />
+      <CTA2 />
+    </main>
+  </div>
+</Layout>
