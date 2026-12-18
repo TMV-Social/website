@@ -95,9 +95,9 @@ export default [
         stylesheets: ['src/styles/*.css'],
       },
     },
-    rules: systomicRules,
+    rules: { ...systomicRules, 'systomic/prefer-temporal': 'off' },
   },
-  { ignores: ['dist/', 'node_modules/', '.astro/'] },
+  { ignores: ['dist/', 'node_modules/', '.astro/', '.agents/', '.claude/'] },
 ];
 EOF
 
@@ -117,6 +117,9 @@ dist/
 node_modules/
 .astro/
 *.lock
+.agents/
+.claude/
+skills-lock.json
 EOF
 
 node -e '
