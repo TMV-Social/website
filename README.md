@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Run `npm run typecheck` and `npm run build` before publishing. Serve `dist/` as a static site. Set `PUBLIC_GA_ID` at build time to enable Google Analytics; the existing Vercel `NEXT_PUBLIC_GA_ID` variable is accepted as a fallback. Vercel Analytics is included in the layout and the Ortto tracker runs only in production builds.
+Run `npm run lint`, `npm run typecheck` and `npm run build` before publishing. Serve `dist/` as a static site. Set `PUBLIC_GA_ID` at build time to enable Google Analytics; the existing Vercel `NEXT_PUBLIC_GA_ID` variable is accepted as a fallback. Vercel Analytics is included in the layout and the Ortto tracker runs only in production builds.
 
 ## Editing content
 

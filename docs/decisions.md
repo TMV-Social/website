@@ -36,4 +36,4 @@ Vercel Analytics renders through `@vercel/analytics/astro` in the layout, as the
 
 ## `systomic/prefer-temporal` is off
 
-Node releases this project supports do not all ship `Temporal`, and Astro content collections return `Date`.
+Node 24, the one major version this project supports, does not ship `Temporal`, and Astro content collections return `Date`.
