@@ -1,0 +1,45 @@
+---
+interface Props {
+  id: string;
+  width: number;
+  height: number;
+  class: string;
+  dotClass?: string;
+}
+const {
+  id,
+  width,
+  height,
+  dotClass = 'text-gray-200 dark:text-zinc-800',
+} = Astro.props;
+---
+
+<svg
+  class={Astro.props.class}
+  width={width}
+  height={height}
+  fill="none"
+  viewBox={`0 0 ${width} ${height}`}
+  aria-hidden="true"
+>
+  <defs>
+    <pattern
+      id={id}
+      x="0"
+      y="0"
+      width="20"
+      height="20"
+      patternUnits="userSpaceOnUse"
+    >
+      <rect
+        x="0"
+        y="0"
+        width="4"
+        height="4"
+        class={dotClass}
+        fill="currentColor"
+      />
+    </pattern>
+  </defs>
+  <rect width={width} height={height} fill={`url(#${id})`} />
+</svg>

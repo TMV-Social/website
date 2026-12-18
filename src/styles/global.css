@@ -5,12 +5,22 @@
 
 @theme {
   --spacing-28: 7rem;
-  --tracking-tighter: -0.04em;
+  --tracking-heading: -0.02em;
   --leading-tight: 1.2;
   --text-5xl: 2.5rem;
   --text-6xl: 2.75rem;
   --text-7xl: 4.5rem;
   --text-8xl: 6.25rem;
+  --color-tmv-mark: #2e4cff;
+  --color-sanity-coral: #f37368;
+  --color-sanity-blush: #f7a199;
+  --color-sanity-red: #f04939;
+  --color-salesforce-cloud: #00a1e0;
+  --color-salesforce-wordmark: #fffffe;
+  --color-analytics-yellow: #f9ab00;
+  --color-analytics-orange: #e37400;
+  --color-segment-green: #43af79;
+  --color-segment-mint: #93c8a2;
   --shadow-small: 0 5px 10px rgb(0 0 0 / 0.12);
   --shadow-medium: 0 8px 30px rgb(0 0 0 / 0.12);
 }

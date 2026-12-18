@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import DotGrid from './DotGrid.astro';
 
 const dataFeatures = [
   {
@@ -51,39 +52,13 @@ const communicationFeatures = [
 
 <section class="overflow-hidden py-16 lg:py-24">
   <div class="relative mx-auto max-w-xl px-6 lg:max-w-7xl lg:px-8">
-    <svg
+    <DotGrid
+      id="b1e6e422-73f8-40a6-b5d9-c8586e37e0e7"
+      width={404}
+      height={784}
       class="absolute left-full hidden -translate-x-1/2 -translate-y-1/4 transform lg:block"
-      width="404"
-      height="784"
-      fill="none"
-      viewBox="0 0 404 784"
-      aria-hidden="true"
-    >
-      <defs>
-        <pattern
-          id="b1e6e422-73f8-40a6-b5d9-c8586e37e0e7"
-          x="0"
-          y="0"
-          width="20"
-          height="20"
-          patternUnits="userSpaceOnUse"
-        >
-          <rect
-            x="0"
-            y="0"
-            width="4"
-            height="4"
-            class="text-gray-200 dark:text-zinc-800"
-            fill="currentColor"
-          />
-        </pattern>
-      </defs>
-      <rect
-        width="404"
-        height="784"
-        fill="url(#b1e6e422-73f8-40a6-b5d9-c8586e37e0e7)"
-      />
-    </svg>
+      dotClass="text-gray-200 dark:text-zinc-800"
+    />
 
     <div class="relative">
       <h2 class="mx-auto max-w-4xl text-2xl font-bold text-gray-900 dark:text-gray-300">
@@ -137,7 +112,7 @@ const communicationFeatures = [
 
     <div class="relative mt-12 lg:mt-24 lg:grid lg:grid-cols-2 lg:items-center lg:gap-8">
       <div class="relative">
-        <h4 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
+        <h4 class="text-2xl font-bold tracking-heading text-gray-900 dark:text-white sm:text-3xl">
           Connected marketing infrastructure
         </h4>
         <p class="mt-3 text-lg text-gray-500 dark:text-gray-300">
@@ -165,38 +140,13 @@ const communicationFeatures = [
       </div>
 
       <div class="relative -mx-4 mt-10 lg:mt-0" aria-hidden="true">
-        <svg
+        <DotGrid
+          id="ca9667ae-9f92-4be7-abcb-9e3d727f2941"
+          width={784}
+          height={404}
           class="absolute left-1/2 -translate-x-1/2 translate-y-16 transform lg:hidden"
-          width="784"
-          height="404"
-          fill="none"
-          viewBox="0 0 784 404"
-        >
-          <defs>
-            <pattern
-              id="ca9667ae-9f92-4be7-abcb-9e3d727f2941"
-              x="0"
-              y="0"
-              width="20"
-              height="20"
-              patternUnits="userSpaceOnUse"
-            >
-              <rect
-                x="0"
-                y="0"
-                width="4"
-                height="4"
-                class="text-gray-100 dark:text-zinc-800"
-                fill="currentColor"
-              />
-            </pattern>
-          </defs>
-          <rect
-            width="784"
-            height="404"
-            fill="url(#ca9667ae-9f92-4be7-abcb-9e3d727f2941)"
-          />
-        </svg>
+          dotClass="text-gray-100 dark:text-zinc-800"
+        />
         <img
           class="relative mx-auto rounded"
           src="/Dashboard.webp"
@@ -206,44 +156,18 @@ const communicationFeatures = [
       </div>
     </div>
 
-    <svg
+    <DotGrid
+      id="64e643ad-2176-4f86-b3d7-f2c5da3b6a6d"
+      width={404}
+      height={784}
       class="absolute right-full hidden translate-x-1/2 translate-y-12 transform lg:block"
-      width="404"
-      height="784"
-      fill="none"
-      viewBox="0 0 404 784"
-      aria-hidden="true"
-    >
-      <defs>
-        <pattern
-          id="64e643ad-2176-4f86-b3d7-f2c5da3b6a6d"
-          x="0"
-          y="0"
-          width="20"
-          height="20"
-          patternUnits="userSpaceOnUse"
-        >
-          <rect
-            x="0"
-            y="0"
-            width="4"
-            height="4"
-            class="text-gray-100 dark:text-zinc-800"
-            fill="currentColor"
-          />
-        </pattern>
-      </defs>
-      <rect
-        width="404"
-        height="784"
-        fill="url(#64e643ad-2176-4f86-b3d7-f2c5da3b6a6d)"
-      />
-    </svg>
+      dotClass="text-gray-100 dark:text-zinc-800"
+    />
 
     <div class="relative mt-12 sm:mt-16 lg:mt-24">
       <div class="lg:grid lg:grid-flow-row-dense lg:grid-cols-2 lg:items-center lg:gap-8">
         <div class="pl-5 lg:col-start-2">
-          <h4 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
+          <h4 class="text-2xl font-bold tracking-heading text-gray-900 dark:text-white sm:text-3xl">
             Data-driven marketing and automation
           </h4>
           <p class="mt-3 text-lg text-gray-500 dark:text-gray-300">
@@ -270,39 +194,13 @@ const communicationFeatures = [
         </div>
 
         <div class="relative -mx-4 mt-10 lg:col-start-1 lg:mt-0">
-          <svg
+          <DotGrid
+            id="e80155a9-dfde-425a-b5ea-1f6fadd20131"
+            width={784}
+            height={404}
             class="absolute left-1/2 -translate-x-1/2 translate-y-16 transform lg:hidden"
-            width="784"
-            height="404"
-            fill="none"
-            viewBox="0 0 784 404"
-            aria-hidden="true"
-          >
-            <defs>
-              <pattern
-                id="e80155a9-dfde-425a-b5ea-1f6fadd20131"
-                x="0"
-                y="0"
-                width="20"
-                height="20"
-                patternUnits="userSpaceOnUse"
-              >
-                <rect
-                  x="0"
-                  y="0"
-                  width="4"
-                  height="4"
-                  class="text-gray-100 dark:text-zinc-800"
-                  fill="currentColor"
-                />
-              </pattern>
-            </defs>
-            <rect
-              width="784"
-              height="404"
-              fill="url(#e80155a9-dfde-425a-b5ea-1f6fadd20131)"
-            />
-          </svg>
+            dotClass="text-gray-100 dark:text-zinc-800"
+          />
           <div class="relative mx-auto">
             <img
               class="relative mx-auto rounded"
