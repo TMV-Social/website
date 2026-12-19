@@ -1,0 +1,52 @@
+---
+interface Props {
+  buttontext: string;
+  class?: string;
+}
+---
+
+<a
+  class={Astro.props.class}
+  data-calendly
+  href="https://calendly.com/codytucker/quick-chat"
+>
+  {Astro.props.buttontext}
+</a>
+
+<script>
+  interface Scheduler {
+    initPopupWidget(options: { url: string }): void;
+  }
+
+  let ready: Promise<Scheduler> | undefined;
+  function loadScheduler() {
+    return new Promise<Scheduler>((resolve, reject) => {
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = 'https://assets.calendly.com/assets/external/widget.css';
+      const script = document.createElement('script');
+      script.src = 'https://assets.calendly.com/assets/external/widget.js';
+      script.onload = () =>
+        resolve((window as unknown as { Calendly: Scheduler }).Calendly);
+      script.onerror = reject;
+      document.head.append(css, script);
+    });
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>(
+    'a[data-calendly]'
+  )) {
+    link.addEventListener('click', async (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
+        return;
+      event.preventDefault();
+      try {
+        ready ??= loadScheduler();
+        const scheduler = await ready;
+        scheduler.initPopupWidget({ url: link.href });
+      } catch {
+        window.location.assign(link.href);
+      }
+    });
+  }
+</script>

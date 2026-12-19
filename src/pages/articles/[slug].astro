@@ -1,0 +1,84 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import type { InferGetStaticPropsType } from 'astro';
+import Layout from '../../layouts/Layout.astro';
+import PostCard from '../../components/PostCard.astro';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('articles')).sort(
+    (a, b) => b.data.date.getTime() - a.data.date.getTime()
+  );
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: {
+      post,
+      more: posts.filter((other) => other.id !== post.id).slice(0, 2),
+    },
+  }));
+}
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { post, more } = Astro.props;
+const { Content } = await render(post);
+const { title, excerpt, date, cover } = post.data;
+const {
+  data: { title: author, picture },
+} = await getEntry(post.data.author);
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description: excerpt,
+  image: new URL(cover, Astro.site),
+  datePublished: date,
+  author: { '@type': 'Person', name: author },
+  publisher: { '@type': 'Organization', name: 'TMV Social' },
+};
+---
+
+<Layout title={title} description={excerpt} image={cover} published={date}>
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(article).replaceAll('<', '\\u003c')}
+  />
+  <main class="mx-auto max-w-7xl px-5 py-12">
+    <nav class="mb-12 flex gap-5 text-xl font-bold">
+      <a href="/">Home</a>
+      <a href="/articles">Articles</a>
+    </nav>
+    <article>
+      <h1 class="text-4xl font-bold tracking-heading md:text-6xl">{title}</h1>
+      <p class="my-6 text-xl">{excerpt}</p>
+      <div class="flex flex-wrap items-center gap-3">
+        {picture && (
+          <img class="size-12 rounded-full object-cover" src={picture} alt="" />
+        )}
+        <strong>{author}</strong>
+        <time datetime={date.toISOString()}>
+          {date.toLocaleDateString('en-US', {
+            dateStyle: 'long',
+            timeZone: 'UTC',
+          })}
+        </time>
+      </div>
+      <img
+        class="my-10 aspect-video w-full rounded-lg object-cover"
+        src={cover}
+        alt=""
+      />
+      <div class="prose prose-zinc mx-auto max-w-3xl break-words prose-a:text-blue-600 dark:prose-invert md:prose-lg lg:prose-xl">
+        <Content />
+      </div>
+    </article>
+    {more.length > 0 && (
+      <aside class="mt-16 border-t pt-12">
+        <h2 class="mb-10 text-4xl font-bold">More Stories</h2>
+        <div class="grid gap-12 md:grid-cols-2">
+          {more.map((item) => (
+            <PostCard post={item} />
+          ))}
+        </div>
+      </aside>
+    )}
+  </main>
+</Layout>

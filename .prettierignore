@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.astro/
+*.lock
+.agents/
+.claude/
+skills-lock.json

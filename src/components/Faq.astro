@@ -1,0 +1,56 @@
+---
+import { getCollection, render } from 'astro:content';
+
+const entries = (await getCollection('faq')).sort(
+  (a, b) =>
+    a.data.category.localeCompare(b.data.category) ||
+    a.data.order - b.data.order
+);
+const questions = await Promise.all(
+  entries.map(async (entry) => ({
+    question: entry.data.question,
+    ...(await render(entry)),
+  }))
+);
+---
+
+<section
+  id="faq"
+  class="bg-gray-50 px-4 py-16 dark:bg-neutral-900"
+  itemscope
+  itemtype="https://schema.org/FAQPage"
+>
+  <div class="mx-auto max-w-3xl">
+    <h2 class="text-center text-3xl font-extrabold sm:text-4xl">
+      Frequently asked questions
+    </h2>
+    <div class="mt-6 divide-y divide-gray-200 dark:divide-gray-700">
+      {questions.map(({ question, Content }) => (
+        <details
+          itemscope
+          itemprop="mainEntity"
+          itemtype="https://schema.org/Question"
+        >
+          <summary
+            class="cursor-pointer select-none py-6 text-lg font-medium"
+            itemprop="name"
+          >
+            {question}
+          </summary>
+          <div
+            itemscope
+            itemprop="acceptedAnswer"
+            itemtype="https://schema.org/Answer"
+          >
+            <div
+              itemprop="text"
+              class="prose max-w-none pb-6 pr-8 dark:prose-invert"
+            >
+              <Content />
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

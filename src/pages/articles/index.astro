@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import PostCard from '../../components/PostCard.astro';
+
+const [latest, ...older] = (await getCollection('articles')).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime()
+);
+---
+
+<Layout
+  title="Articles"
+  description="TMV's Blog on MarTech, development and culture."
+  image="/campaign-creators.jpg"
+>
+  <main class="mx-auto max-w-7xl space-y-12 px-5 py-16">
+    <header>
+      <a class="text-4xl font-bold hover:underline" href="/">
+        Home
+      </a>
+      <h1 class="mt-2 text-lg">
+        Articles on the future of marketing by{' '}
+        <a class="underline" href="/">
+          TMV Social
+        </a>{' '}
+        and{' '}
+        <a class="underline" href="https://codywtucker.com/">
+          Cody Tucker
+        </a>
+        .
+      </h1>
+    </header>
+    {latest && <PostCard post={latest} featured />}
+    {older.length > 0 && (
+      <section>
+        <h2 class="mb-10 text-5xl font-bold">More Stories</h2>
+        <div class="grid gap-16 md:grid-cols-2">
+          {older.map((post) => (
+            <PostCard post={post} />
+          ))}
+        </div>
+      </section>
+    )}
+  </main>
+</Layout>
