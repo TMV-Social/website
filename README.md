@@ -1,10 +1,10 @@
 # TMV Social
 
-Static Astro site for [www.tmvsocial.com](https://www.tmvsocial.com), based on the playbook Astro template. Content and images live in the repository. Building the site requires no Sanity account or network access to the CMS.
+Static Astro site for [www.tmvsocial.com](https://www.tmvsocial.com), based on the Kiwari Astro template. Content and images live in the repository. Building the site requires no Sanity account or network access to the CMS.
 
 ## Development
 
-Enter the playbook development shell with `nix develop`, then run:
+Enter the Kiwari development shell with `nix develop`, then run:
 
 ```sh
 npm ci

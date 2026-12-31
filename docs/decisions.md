@@ -1,8 +1,8 @@
 # Decisions
 
-## The site is Astro from the playbook template
+## The site is Astro from the Kiwari template
 
-The site moved off Next.js and Sanity to the playbook `astro` template, with MDX content in `src/content` and images in `public/media`.
+The site moved off Next.js and Sanity to the Kiwari `astro` template, with MDX content in `src/content` and images in `public/media`.
 The live site and Sanity contain different homepage versions. The public route preserves the live layout; both imported compositions remain available in the MDX library.
 
 ## Article URLs
